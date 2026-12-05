@@ -469,8 +469,10 @@
 </style>
 
 <style>
-  :root,[data-theme="red"]{ --red:#ff1f40; --rgb:255,31,64; --acc2:#ff1f40; --on:#fff; --ink:#0b0d11; --line:#2b3242; --red-glow:rgba(var(--rgb),.5); }
-  [data-theme="orange"]{ --red:#ff6a00; --rgb:255,106,0; --acc2:#ff6a00; --on:#120600; }
+  :root,[data-theme="ironman"]{ --red:#ff2a12; --rgb:255,42,18; --acc2:#ffb41f; --on:#fff; --ink:#070605; --line:#2c2622; --red-glow:rgba(var(--rgb),.55);
+    --bg:#090807; --surface:#14110f; --surface-2:#1c1815; --border:#352f2a; --border-soft:#26211e; --text:#f3ede6; --text-dim:#aaa196; --text-faint:#6f675f; --steel:#b3aaa0; }
+  [data-theme="fire"]{ --red:#ff6a00; --rgb:255,106,0; --acc2:#ffa31a; --on:#140700; }
+  [data-theme="xmas"]{ --red:#e8132b; --rgb:232,19,43; --acc2:#ffc933; --on:#fff; }
   [data-theme="blue"]{ --red:#0a6cff; --rgb:10,108,255; --acc2:#2b82ff; --on:#fff; }
   [data-theme="green"]{ --red:#00d65a; --rgb:0,214,90; --acc2:#00d65a; --on:#00140a; }
   html{ scroll-behavior:smooth; }
@@ -485,7 +487,7 @@
   .topbar{ position:fixed; z-index:30; top:0; left:0; right:0; display:flex; align-items:center; gap:18px; padding:16px 28px; background:linear-gradient(var(--ink) 55%,transparent); }
   .brandmark{ display:flex; align-items:center; gap:11px; font-family:"Big Shoulders Display",sans-serif; font-weight:800; letter-spacing:.12em; font-size:1.2rem; margin-right:auto; }
   .brandmark .logo{ width:30px; height:30px; display:grid; place-items:center; background:var(--red); color:var(--on); font-size:.9rem; letter-spacing:0; clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%); }
-  .tsearch{ display:flex; align-items:center; gap:10px; border:1px solid var(--line); background:rgba(14,17,22,.8); padding:0 6px 0 14px; width:min(380px,46vw); height:40px; transition:border-color .2s; }
+  .tsearch{ display:flex; align-items:center; gap:10px; border:1px solid var(--line); background:rgba(12,10,9,.82); padding:0 6px 0 14px; width:min(380px,46vw); height:40px; transition:border-color .2s; }
   .tsearch:focus-within{ border-color:var(--red); box-shadow:0 0 0 3px rgba(var(--rgb),.12); }
   .tsearch svg{ color:var(--text-faint); flex:none; }
   .tsearch input{ flex:1; min-width:0; background:none; border:0; outline:0; color:var(--text); font:500 .9rem "IBM Plex Mono",monospace; }
@@ -520,7 +522,7 @@
   .menu-foot kbd{ border:1px solid var(--line); padding:1px 6px; color:var(--text-dim); margin-right:5px; }
 
   /* ===== STAGE ===== */
-  .stage{ position:sticky; top:0; height:100vh; border-left:1px solid var(--line); overflow:hidden; background:rgba(8,10,13,.55); }
+  .stage{ position:sticky; top:0; height:100vh; border-left:1px solid var(--line); overflow:hidden; background:rgba(6,5,4,.5); }
   .stage .corner{ position:absolute; width:22px; height:22px; border:0 solid var(--red); z-index:3; }
   .corner.tl{ top:78px; left:22px; border-top-width:2px; border-left-width:2px; }
   .corner.tr{ top:78px; right:22px; border-top-width:2px; border-right-width:2px; }
@@ -534,8 +536,8 @@
   .bp svg{ width:100%; height:100%; max-height:100%; overflow:visible; }
   .draw{ display:none; width:100%; height:100%; }
   .draw.on{ display:block; }
-  .draw .ln{ fill:none; stroke:#dfe4ee; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; }
-  .draw .ln.thin{ stroke:#6c778c; stroke-width:1; }
+  .draw .ln{ fill:none; stroke:#f1e9df; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:1; stroke-dashoffset:1; }
+  .draw .ln.thin{ stroke:#857a6f; stroke-width:1; }
   .draw .ln.red{ stroke:var(--acc2); stroke-width:1.8; }
   .draw .ln.dash{ stroke-dasharray:.02 .015; stroke-dashoffset:0; }
   .draw.on .ln{ animation:dash 1.2s cubic-bezier(.4,0,.2,1) forwards; animation-delay:calc(var(--d,0)*55ms); }
@@ -547,12 +549,12 @@
   .draw .flame{ fill:var(--gas); opacity:0; transform-box:fill-box; transform-origin:50% 100%; }
   .draw.on .flame{ animation:flick .5s ease-in-out infinite alternate, fade .4s 1s forwards; }
   @keyframes flick{ from{ transform:scaleY(.7) } to{ transform:scaleY(1.15) } }
-  .draw .dot3{ fill:#dfe4ee; animation:blink 1.2s infinite; } .draw .dot3:nth-of-type(2){ animation-delay:.2s } .draw .dot3:nth-of-type(3){ animation-delay:.4s }
+  .draw .dot3{ fill:#f1e9df; animation:blink 1.2s infinite; } .draw .dot3:nth-of-type(2){ animation-delay:.2s } .draw .dot3:nth-of-type(3){ animation-delay:.4s }
   @keyframes blink{ 0%,80%,100%{opacity:.2} 40%{opacity:1} }
   .draw .spin{ transform-box:fill-box; transform-origin:center; animation:spin 6s linear infinite; }
   @keyframes spin{ to{ transform:rotate(360deg) } }
 
-  .tblock{ position:absolute; left:22px; right:22px; bottom:22px; z-index:4; display:grid; grid-template-columns:1fr auto; gap:0; border:1px solid var(--line); background:rgba(11,13,17,.92); font-family:"IBM Plex Mono",monospace; }
+  .tblock{ position:absolute; left:22px; right:22px; bottom:22px; z-index:4; display:grid; grid-template-columns:1fr auto; gap:0; border:1px solid var(--line); background:rgba(8,7,6,.93); font-family:"IBM Plex Mono",monospace; }
   .tblock > div{ padding:12px 16px; }
   .tblock .t1{ border-right:1px solid var(--line); }
   .tblock h2{ margin:0; font:800 1.6rem/1 "Big Shoulders Display",sans-serif; letter-spacing:.04em; text-transform:uppercase; }
@@ -561,12 +563,12 @@
   .tblock .t2 b{ color:var(--text); font-weight:600; }
   .st-on{ color:#3ddc84 !important; } .st-soon{ color:var(--red) !important; }
 
-  .below{ position:relative; z-index:1; border-top:1px solid var(--line); background:rgba(11,13,17,.92); padding:70px 28px 50px; }
+  .below{ position:relative; z-index:1; border-top:1px solid var(--line); background:rgba(8,7,6,.93); padding:70px 28px 50px; }
   .below-in{ max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.2fr .8fr; gap:60px; }
   .below h3{ font:800 1.8rem "Big Shoulders Display",sans-serif; letter-spacing:.06em; text-transform:uppercase; margin:0 0 22px; }
   .below h3 small{ font:500 .68rem "IBM Plex Mono",monospace; color:var(--red); letter-spacing:.2em; margin-left:10px; }
   .bar{ display:grid; grid-template-columns:150px 1fr 54px; gap:14px; align-items:center; padding:9px 0; font:500 .8rem "IBM Plex Mono",monospace; color:var(--text-dim); }
-  .bar .tr{ height:6px; background:#1c212b; position:relative; overflow:hidden; }
+  .bar .tr{ height:6px; background:#221d19; position:relative; overflow:hidden; }
   .bar .tr i{ position:absolute; inset:0; background:#4a5468; transform:scaleX(0); transform-origin:left; transition:transform 1.3s cubic-bezier(.2,.8,.2,1); transition-delay:calc(var(--i)*90ms); }
   .bar.live .tr i{ background:var(--red); }
   .bar.live{ color:#fff; }
@@ -590,7 +592,7 @@
   #toast.show{ opacity:1; transform:translate(-50%,0); }
 
   /* modul */
-  .backbar{ position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:14px; padding:10px 24px; background:rgba(14,16,21,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border-soft); font-size:.84rem; }
+  .backbar{ position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:14px; padding:10px 24px; background:rgba(10,8,7,.92); backdrop-filter:blur(10px); border-bottom:1px solid var(--border-soft); font-size:.84rem; }
   .backbar a{ display:inline-flex; align-items:center; gap:8px; color:var(--text); font-family:"Big Shoulders Display",sans-serif; font-weight:800; letter-spacing:.1em; font-size:1rem; padding:5px 12px 5px 8px; border:1px solid var(--border); transition:all .2s; }
   .backbar a:hover{ text-decoration:none; border-color:var(--red); color:#fff; box-shadow:0 0 18px var(--red-glow); }
   .backbar a .logo{ width:22px; height:22px; display:grid; place-items:center; background:var(--red); font-size:.62rem; color:var(--on); }
@@ -616,7 +618,7 @@
 </style>
 <style>
   .sw{ display:flex; align-items:center; gap:7px; }
-  .sw button{ width:20px; height:20px; padding:0; border:1px solid #3a4356; background:var(--c); cursor:pointer; position:relative; transition:transform .2s, border-color .2s; }
+  .sw button{ width:20px; height:20px; padding:0; border:1px solid #4a423b; background:var(--c); cursor:pointer; position:relative; transition:transform .2s, border-color .2s; }
     .sw button:hover{ transform:translateY(-2px); }
   .sw button[aria-pressed="true"]{ border-color:#fff; outline:1px solid #fff; outline-offset:2px; }
   .backbar .sw{ margin-left:auto; }
@@ -632,21 +634,52 @@
   .dr-add:hover{ background:rgba(var(--rgb),.14); }
   .dr-msg{ font-size:.74rem; color:var(--text-dim); line-height:1.4; }
 </style>
+<style>
+  :root{ --grad:linear-gradient(100deg,var(--red),color-mix(in srgb,var(--red) 45%,var(--acc2))); }
+  #hub{ background:transparent; } html,body{ background:var(--bg); }
+  .row::before{ background:var(--grad); }
+  .row::after{ content:""; position:absolute; top:0; bottom:0; width:70px; left:-100px; transform:skewX(-20deg); pointer-events:none; opacity:0; background:linear-gradient(90deg,transparent,rgba(255,255,255,.38),transparent); }
+  .row.act::after{ opacity:1; animation:sweep 2.6s ease-in-out infinite; }
+  @keyframes sweep{ 0%{ left:-100px } 55%,100%{ left:calc(100% + 40px) } }
+  .brandmark .logo,.backbar a .logo{ background:var(--grad); animation:arc 2.4s ease-in-out infinite; }
+  @keyframes arc{ 0%,100%{ box-shadow:0 0 10px rgba(var(--rgb),.45) } 50%{ box-shadow:0 0 26px rgba(var(--rgb),.95) } }
+  .backbar .edit-toggle[aria-pressed="true"]{ background:var(--grad); }
+  .heat{ position:fixed; left:0; right:0; bottom:0; height:55vh; z-index:0; pointer-events:none; transform-origin:50% 100%;
+    background:radial-gradient(ellipse 70% 100% at 50% 100%,rgba(var(--rgb),.30),rgba(var(--rgb),.08) 45%,transparent 72%); animation:heat 3.4s ease-in-out infinite alternate; }
+  @keyframes heat{ 0%{ opacity:.55; transform:scaleY(.85) } 100%{ opacity:1; transform:scaleY(1.08) } }
+  #fx{ position:fixed; inset:0; width:100%; height:100%; z-index:0; pointer-events:none; }
+  .hud{ position:absolute; left:50%; top:calc(50% - 26px); width:min(88%,600px); aspect-ratio:1; transform:translate(-50%,-50%); pointer-events:none; opacity:.55; z-index:0; }
+  .hud g{ transform-box:view-box; transform-origin:50% 50%; fill:none; stroke:var(--acc2); }
+  .hud .r1{ animation:spin1 70s linear infinite; } .hud .r2{ animation:spin1 38s linear infinite reverse; } .hud .r3{ animation:spin1 24s linear infinite; }
+  @keyframes spin1{ to{ transform:rotate(360deg) } }
+  .hud .core{ fill:rgba(var(--rgb),.10); stroke:var(--red); stroke-width:1.2; animation:core 2.2s ease-in-out infinite; transform-box:view-box; transform-origin:50% 50%; }
+  @keyframes core{ 0%,100%{ opacity:.5; transform:scale(.96) } 50%{ opacity:1; transform:scale(1.04) } }
+  .scan{ position:absolute; left:0; right:0; top:80px; height:2px; z-index:2; pointer-events:none; opacity:.55; background:linear-gradient(90deg,transparent,rgba(var(--rgb),.95),transparent); box-shadow:0 0 18px 3px rgba(var(--rgb),.45); animation:scan 6.5s linear infinite; }
+  @keyframes scan{ 0%{ top:80px; opacity:0 } 10%{ opacity:.6 } 90%{ opacity:.6 } 100%{ top:calc(100% - 140px); opacity:0 } }
+  #garland{ position:fixed; top:0; left:0; width:100%; height:60px; z-index:40; pointer-events:none; display:none; }
+  [data-theme="xmas"] #garland{ display:block; }
+  #garland .bulb{ animation:twinkle 1.7s ease-in-out infinite; filter:drop-shadow(0 0 5px currentColor); }
+  @keyframes twinkle{ 0%,100%{ opacity:1 } 50%{ opacity:.35 } }
+  [data-theme="xmas"] .topbar{ padding-top:30px; }
+  [data-theme="xmas"] .menu{ padding-top:112px; }
+  @media (prefers-reduced-motion:reduce){ .heat,.hud g,.hud .core,.scan,.row.act::after,.brandmark .logo,#garland .bulb,.backbar a .logo{ animation:none !important; } }
+</style>
+<style>header.top{ background:linear-gradient(180deg,#14110f 0%,var(--bg) 100%) !important; } .controls{ background:rgba(10,8,7,.94) !important; }</style>
 <div id="hub" hidden>
-<canvas id="dots"></canvas>
+<div class="heat"></div><canvas id="dots"></canvas><canvas id="fx"></canvas><svg id="garland" aria-hidden="true"></svg>
 <div class="hub-in">
  <header class="topbar"><div class="brandmark"><span class="logo">T</span>TECHNICKÁ KANCELÁRIA</div>
   <div class="stat-pill"><i></i>Interný nástroj</div><div class="sw" role="group" aria-label="Farba"></div>
   <form class="tsearch" id="hubForm" autocomplete="off"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg><input id="hubQ" type="text" placeholder="Hľadať model digestora…" spellcheck="false" aria-label="Hľadať model"><kbd>/</kbd></form></header>
  <div class="shell">
   <nav class="menu" aria-label="Hlavné menu"><div class="menu-in">
-   <p class="kick">Technická kancelária</p>
+   <p class="kick" id="kick">Technická kancelária</p>
    <div class="grp">Spotrebiče</div><ul class="rows"><li><a class="row live" data-i="0" style="--i:0" href="#/digestory"><span class="num">01</span><span class="name" data-t="Digestory">Digestory</span><span class="tag"><span id="hubCount">…</span> MODELOV</span><span class="arr">→</span></a></li><li><div class="row soon" data-i="1" style="--i:1" role="button" tabindex="0"><span class="num">02</span><span class="name" data-t="Chladničky">Chladničky</span><span class="tag">174 ZÁZNAMOV</span><span class="arr">→</span></div></li><li><div class="row soon" data-i="2" style="--i:2" role="button" tabindex="0"><span class="num">03</span><span class="name" data-t="Rúry">Rúry</span><span class="tag">320 ZÁZNAMOV</span><span class="arr">→</span></div></li><li><div class="row soon" data-i="3" style="--i:3" role="button" tabindex="0"><span class="num">04</span><span class="name" data-t="Varné dosky">Varné dosky</span><span class="tag">367 ZÁZNAMOV</span><span class="arr">→</span></div></li><li><div class="row soon" data-i="4" style="--i:4" role="button" tabindex="0"><span class="num">05</span><span class="name" data-t="Dosky s odsávačom">Dosky s odsávačom</span><span class="tag">98 ZÁZNAMOV</span><span class="arr">→</span></div></li><li><div class="row soon" data-i="5" style="--i:5" role="button" tabindex="0"><span class="num">06</span><span class="name" data-t="Umývačky">Umývačky</span><span class="tag">219 ZÁZNAMOV</span><span class="arr">→</span></div></li><li><div class="row soon" data-i="6" style="--i:6" role="button" tabindex="0"><span class="num">07</span><span class="name" data-t="Mikrovlnky">Mikrovlnky</span><span class="tag">146 ZÁZNAMOV</span><span class="arr">→</span></div></li></ul>
    <div class="grp">Nástroje</div><ul class="rows"><li><div class="row soon" data-i="7" style="--i:7" role="button" tabindex="0"><span class="num">08</span><span class="name" data-t="Chatbot">Chatbot</span><span class="tag">AI</span><span class="arr">→</span></div></li><li><div class="row soon" data-i="8" style="--i:8" role="button" tabindex="0"><span class="num">09</span><span class="name" data-t="Reklamácie">Reklamácie</span><span class="tag">PREPOJENÉ S AI</span><span class="arr">→</span></div></li></ul>
    <div class="menu-foot"><span><kbd>↑</kbd><kbd>↓</kbd>pohyb</span><span><kbd>Enter</kbd>otvoriť</span><span><kbd>/</kbd>hľadať</span></div>
   </div></nav>
   <aside class="stage" id="stage" aria-live="polite">
-   <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+   <svg class="hud" viewBox="-300 -300 600 600" aria-hidden="true"><g class="r1"><circle r="280" stroke-width="1" stroke-dasharray="2 14"/><circle r="262" stroke-width="2" stroke-dasharray="90 40 10 40" opacity=".7"/></g><g class="r2"><circle r="232" stroke-width="1" stroke-dasharray="1 7"/><circle r="214" stroke-width="1.5" stroke-dasharray="40 24" opacity=".6"/></g><g class="r3"><circle r="176" stroke-width="1" stroke-dasharray="6 10" opacity=".7"/></g><circle class="core" r="26"/></svg><div class="scan"></div><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
    <div class="xh-x" id="xhx"></div><div class="xh-y" id="xhy"></div><div class="xh-read" id="xhr"></div>
    <div class="bp" id="bp"><div class="draw" data-k="hood"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M130 150 L350 150 L310 96 L170 96 Z" /><path class="ln " pathLength="1" d="M215 96 L215 30 L265 30 L265 96" /><path class="ln thin" pathLength="1" d="M215 30 L265 30" /><path class="ln thin" pathLength="1" d="M236 30 L236 14 M244 30 L244 14" /><path class="ln red" pathLength="1" d="M130 150 L350 150" /><path class="ln " pathLength="1" d="M95 306 L385 306 L385 322 L95 322 Z" /><path class="ln thin" pathLength="1" d="M130 306 L130 296 M185 306 L185 296 M295 306 L295 296 M350 306 L350 296" /><path class="flame" d="M232 306 q-6 -14 0 -26 q3 8 8 8 q4 -6 2 -14 q10 14 4 32 z"/><path class="ln red" pathLength="1" d="M420 150 L420 306" /><path class="ln red" pathLength="1" d="M410 150 L430 150 M410 306 L430 306 M414 158 L420 150 L426 158 M414 298 L420 306 L426 298" /><path class="ln red" pathLength="1" d="M420 262 L440 262" /><path class="ln thin dash" pathLength="1" d="M130 150 L130 306" /><text class="lbl" x="432" y="208" text-anchor="start">MIN.</text><text class="lbl" x="432" y="224" text-anchor="start">65 CM</text><text class="lbl" x="446" y="266" text-anchor="start">50 CM (EL.)</text><text class="lbl" x="180" y="70" text-anchor="start">Ø 120–150</text><path class="ln thin" pathLength="1" d="M170 96 L130 150" /><path class="ln thin" pathLength="1" d="M310 96 L350 150" /></svg></div><div class="draw" data-k="fridge"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M150 40 H330 V372 H150 Z" /><path class="ln thin" pathLength="1" d="M150 140 H330" /><path class="ln red" pathLength="1" d="M170 100 V122 M170 160 V196" /><path class="ln thin dash" pathLength="1" d="M330 372 A180 180 0 0 1 150 372" /><path class="ln thin" pathLength="1" d="M150 372 H330 V382 H150 Z" /><path class="ln red" pathLength="1" d="M108 40 V372" /><path class="ln red" pathLength="1" d="M100 40 H116 M100 372 H116" /><path class="ln red" pathLength="1" d="M150 24 H330" /><path class="ln red" pathLength="1" d="M150 16 V32 M330 16 V32" /><path class="ln thin" pathLength="1" d="M330 40 H360 M330 100 H360" /><text class="lbl" x="240" y="14" text-anchor="middle">ŠÍRKA</text><text class="lbl" x="70" y="210" text-anchor="middle">VÝŠKA</text><text class="lbl" x="345" y="392" text-anchor="start">VETRANIE MIN. 50 MM</text><path class="ln red" pathLength="1" d="M342 56 V90" /></svg></div><div class="draw" data-k="oven"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M90 60 H390 V350 H90 Z" /><path class="ln thin" pathLength="1" d="M90 120 H390" /><path class="ln " pathLength="1" d="M120 150 H360 V300 H120 Z" /><path class="ln thin" pathLength="1" d="M130 172 H350" /><path class="ln " pathLength="1" d="M135 90 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M200 90 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M345 90 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0" /><path class="ln thin" pathLength="1" d="M240 78 H300 V102 H240 Z" /><path class="ln thin" pathLength="1" d="M170 322 H310" /><path class="ln red" pathLength="1" d="M90 380 H390" /><path class="ln red" pathLength="1" d="M90 372 V388 M390 372 V388" /><path class="ln red" pathLength="1" d="M60 60 V350" /><path class="ln red" pathLength="1" d="M52 60 H68 M52 350 H68" /><path class="ln thin dash" pathLength="1" d="M120 150 H360 V300 H120 Z" /><text class="lbl" x="240" y="396" text-anchor="middle">595 MM</text><text class="lbl" x="48" y="206" text-anchor="end">595</text></svg></div><div class="draw" data-k="hob"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M80 120 H400 V300 H80 Z" /><path class="ln thin dash" pathLength="1" d="M95 135 H385 V285 H95 Z" /><path class="ln " pathLength="1" d="M170 165 m-34 0 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0" /><path class="ln thin" pathLength="1" d="M170 165 m-16 0 a16 16 0 1 0 32 0 a16 16 0 1 0 -32 0" /><path class="ln " pathLength="1" d="M310 165 m-34 0 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0" /><path class="ln " pathLength="1" d="M170 250 m-26 0 a26 26 0 1 0 52 0 a26 26 0 1 0 -52 0" /><path class="ln " pathLength="1" d="M310 250 m-30 -12 h60 v24 h-60 Z" /><path class="ln red" pathLength="1" d="M440 120 V300" /><path class="ln red" pathLength="1" d="M432 120 H448 M432 300 H448" /><path class="ln red" pathLength="1" d="M80 330 H400" /><path class="ln red" pathLength="1" d="M80 322 V338 M400 322 V338" /><text class="lbl" x="240" y="352" text-anchor="middle">ŠÍRKA 590 · VÝREZ 560</text><text class="lbl" x="452" y="214" text-anchor="start">520</text></svg></div><div class="draw" data-k="hobx"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M80 150 H400 V290 H80 Z" /><path class="ln red" pathLength="1" d="M205 175 H275 V265 H205 Z" /><path class="ln thin" pathLength="1" d="M215 190 H265 M215 205 H265 M215 220 H265 M215 235 H265" /><path class="ln " pathLength="1" d="M140 220 m-28 0 a28 28 0 1 0 56 0 a28 28 0 1 0 -56 0" /><path class="ln " pathLength="1" d="M340 220 m-28 0 a28 28 0 1 0 56 0 a28 28 0 1 0 -56 0" /><path class="ln red" pathLength="1" d="M240 290 V344" /><path class="ln red" pathLength="1" d="M232 336 L240 346 L248 336" /><path class="ln red" pathLength="1" d="M240 344 V372 H300" /><path class="ln thin" pathLength="1" d="M170 150 V120 M310 150 V120" /><path class="ln thin dash" pathLength="1" d="M200 120 C220 90 260 90 280 120" /><text class="lbl" x="310" y="368" text-anchor="start">ODŤAH Ø</text><text class="lbl" x="240" y="142" text-anchor="middle">ODSÁVANIE V DOSKE</text></svg></div><div class="draw" data-k="dish"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M130 40 H350 V360 H130 Z" /><path class="ln thin" pathLength="1" d="M130 100 H350" /><path class="ln thin" pathLength="1" d="M150 60 H190 M290 70 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0 M320 70 m-8 0 a8 8 0 1 0 16 0 a8 8 0 1 0 -16 0" /><path class="ln thin" pathLength="1" d="M150 130 H330 M150 190 H330 M150 250 H330" /><path class="ln thin" pathLength="1" d="M170 130 V176 M210 130 V176 M250 130 V176 M290 130 V176" /><path class="ln thin" pathLength="1" d="M150 320 H330" /><path class="ln thin" pathLength="1" d="M130 360 V378 H350 V360" /><path class="ln red" pathLength="1" d="M92 40 V360" /><path class="ln red" pathLength="1" d="M84 40 H100 M84 360 H100" /><path class="ln red" pathLength="1" d="M130 24 H350" /><path class="ln red" pathLength="1" d="M130 16 V32 M350 16 V32" /><path class="ln red" pathLength="1" d="M350 330 H398 M350 346 H398" /><text class="lbl" x="240" y="12" text-anchor="middle">600</text><text class="lbl" x="72" y="206" text-anchor="end">815</text><text class="lbl" x="364" y="326" text-anchor="start">VODA</text><text class="lbl" x="364" y="362" text-anchor="start">ODPAD</text></svg></div><div class="draw" data-k="micro"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M70 120 H410 V300 H70 Z" /><path class="ln " pathLength="1" d="M95 145 H320 V275 H95 Z" /><path class="ln thin" pathLength="1" d="M345 145 H388 V275 H345 Z" /><path class="ln thin" pathLength="1" d="M366 165 m-6 0 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0 M366 195 m-6 0 a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0" /><path class="ln thin" pathLength="1" d="M350 240 H384 V262 H350 Z" /><g class="spin"><path class="ln thin" pathLength="1" d="M207 262 m-44 0 a44 14 0 1 0 88 0 a44 14 0 1 0 -88 0"/></g><path class="ln red" pathLength="1" d="M70 330 H410" /><path class="ln red" pathLength="1" d="M70 322 V338 M410 322 V338" /><path class="ln red" pathLength="1" d="M40 120 V300" /><path class="ln red" pathLength="1" d="M32 120 H48 M32 300 H48" /><text class="lbl" x="240" y="352" text-anchor="middle">ŠÍRKA</text><text class="lbl" x="28" y="214" text-anchor="end">V</text><path class="ln thin dash" pathLength="1" d="M110 160 L300 160" /></svg></div><div class="draw" data-k="chat"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M70 70 H330 Q350 70 350 90 V150 Q350 170 330 170 H190 L150 204 V170 H90 Q70 170 70 150 V90 Q70 70 90 70 Z" /><path class="ln thin" pathLength="1" d="M100 100 H300 M100 128 H240" /><path class="ln red" pathLength="1" d="M410 190 H170 Q150 190 150 210 V270 Q150 290 170 290 H260 L300 324 V290 H390 Q410 290 410 270 V210 Q410 190 390 190 Z" /><circle class="dot3" cx="230" cy="240" r="6"/><circle class="dot3" cx="255" cy="240" r="6"/><circle class="dot3" cx="280" cy="240" r="6"/><text class="lbl" x="70" y="56" text-anchor="start">OPÝTAJ SA</text><text class="lbl" x="410" y="352" text-anchor="end">ODPOVEDÁ Z PODKLADOV</text></svg></div><div class="draw" data-k="claim"><svg viewBox="-20 0 540 400" aria-hidden="true"><path class="ln " pathLength="1" d="M130 40 H290 L350 100 V360 H130 Z" /><path class="ln thin" pathLength="1" d="M290 40 V100 H350" /><path class="ln thin" pathLength="1" d="M165 150 H315 M165 184 H315 M165 218 H260" /><path class="ln red" pathLength="1" d="M165 270 H250 V320 H165 Z" /><path class="ln red" pathLength="1" d="M180 295 L196 309 L232 280" /><g class="spin"><path class="ln red" pathLength="1" d="M345 300 m-34 0 a34 34 0 1 0 68 0 a34 34 0 1 0 -68 0"/></g><path class="ln red" pathLength="1" d="M370 326 L402 358" /><text class="lbl" x="130" y="28" text-anchor="start">REKLAMÁCIA #</text><text class="lbl" x="165" y="342" text-anchor="start">STAV</text></svg></div></div>
    <div class="tblock"><div class="t1"><h2 id="stT">Digestory</h2><p id="stD"></p></div><div class="t2"><span id="stN">VÝKRES 01</span><span>MIERKA <b id="stS">1 : 5</b></span><span id="stSt" class="st-on">AKTÍVNE</span></div></div>
@@ -1458,11 +1491,11 @@ var GORENJE_WHC929_DRAWING = "data:image/webp;base64,UklGRl5CAABXRUJQVlA4IFJCAAA
   // --- smerovanie
   function route(){
     var isDig=/^#\/digestory/.test(location.hash);
-    hub.hidden=isDig; dig.hidden=!isDig;
+    hub.hidden=isDig; dig.hidden=!isDig; if(isDig) fxStop();
     document.title=isDig?"Digestory – Technická kancelária":"Technická kancelária";
     window.scrollTo(0,0);
     if(isDig){ var si=$("searchInput"); if(si&&matchMedia("(pointer: fine)").matches) si.focus({preventScroll:true}); }
-    else { sizeCanvas(); if(cur<0) setActive(0); }
+    else { sizeCanvas(); if(cur<0) setActive(0); initParticles(); fxStart(); }
   }
   // --- vyhladavanie z hubu
   $("hubForm").addEventListener("submit",function(e){ e.preventDefault(); var q=$("hubQ").value.trim(); location.hash="#/digestory";
@@ -1475,9 +1508,10 @@ var GORENJE_WHC929_DRAWING = "data:image/webp;base64,UklGRl5CAABXRUJQVlA4IFJCAAA
     if(!RM) bp.style.transform="translate("+((x/r.width-.5)*-14)+"px,"+((y/r.height-.5)*-10)+"px)"; });
   stage.addEventListener("pointerleave",function(){ stage.classList.remove("hot"); bp.style.transform=""; });
   // --- bodkovane pozadie s kurzorom a vlnou
-  var RGB=[255,31,64]; function readRGB(){ var v=getComputedStyle(document.documentElement).getPropertyValue("--rgb").split(","); if(v.length===3) RGB=v.map(Number); }
+  var RGB=[255,42,18], ACC=[255,180,31]; function hx(h){ h=h.trim().replace("#",""); if(h.length===3) h=h.replace(/./g,"$&$&"); return [parseInt(h.substr(0,2),16),parseInt(h.substr(2,2),16),parseInt(h.substr(4,2),16)]; }
+  function readRGB(){ var cs=getComputedStyle(document.documentElement), v=cs.getPropertyValue("--rgb").split(","); if(v.length===3) RGB=v.map(Number); var a=cs.getPropertyValue("--acc2"); if(/#/.test(a)) ACC=hx(a); }
   var cv=$("dots"), cx=cv.getContext("2d"), W=0,H=0,mx=-999,my=-999,rip=[],raf=0,SP=34;
-  function sizeCanvas(){ var d=Math.min(devicePixelRatio||1,2); W=innerWidth; H=innerHeight; cv.width=W*d; cv.height=H*d; cx.setTransform(d,0,0,d,0,0); draw(); }
+  function sizeCanvas(){ var d=Math.min(devicePixelRatio||1,2); W=innerWidth; H=innerHeight; cv.width=W*d; cv.height=H*d; cx.setTransform(d,0,0,d,0,0); fxc.width=W*d; fxc.height=H*d; fxx.setTransform(d,0,0,d,0,0); draw(); }
   function ripple(x,y){ if(RM) return; rip.push({x:x,y:y,t:performance.now()}); loop(); }
   function draw(){ var now=performance.now(); cx.clearRect(0,0,W,H);
     rip=rip.filter(function(r){return now-r.t<1400});
@@ -1485,7 +1519,7 @@ var GORENJE_WHC929_DRAWING = "data:image/webp;base64,UklGRl5CAABXRUJQVlA4IFJCAAA
       var dx=x-mx, dy=y-my, d=Math.sqrt(dx*dx+dy*dy), a=.16, rad=1, red=0;
       if(d<170){ var f=1-d/170; a+=f*.7; rad+=f*2.2; red=f; }
       for(var k=0;k<rip.length;k++){ var r=rip[k], age=(now-r.t)/1400, rr=age*520, dd=Math.abs(Math.hypot(x-r.x,y-r.y)-rr); if(dd<46){ var ff=(1-dd/46)*(1-age); a+=ff*.9; rad+=ff*3; red=Math.max(red,ff); } }
-      cx.fillStyle=red>0.05?"rgba("+Math.round(150+(RGB[0]-150)*red)+","+Math.round(165+(RGB[1]-165)*red)+","+Math.round(190+(RGB[2]-190)*red)+","+Math.min(a,1)+")":"rgba(150,165,190,"+a+")";
+      cx.fillStyle=red>0.05?"rgba("+Math.round(172+(RGB[0]-172)*red)+","+Math.round(160+(RGB[1]-160)*red)+","+Math.round(148+(RGB[2]-148)*red)+","+Math.min(a,1)+")":"rgba(172,160,148,"+a+")";
       cx.beginPath(); cx.arc(x,y,rad,0,6.283); cx.fill(); } } }
   function loop(){ if(raf) return; raf=requestAnimationFrame(function t(){ draw(); raf=0; if(!hub.hidden&&(rip.length||mx>-900&&mv)) { mv=false; loop(); } }); }
   var mv=false;
@@ -1498,13 +1532,42 @@ var GORENJE_WHC929_DRAWING = "data:image/webp;base64,UklGRl5CAABXRUJQVlA4IFJCAAA
   if(el){ if(RM||!n){ el.textContent=n; } else { var t0=null; (function f(ts){ t0=t0||ts; var p=Math.min((ts-t0)/1300,1); el.textContent=Math.round(n*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(f); })(performance.now()); } }
   var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }); },{threshold:.2}):null;
   [].forEach.call(document.querySelectorAll(".reveal"),function(r){ if(io) io.observe(r); else r.classList.add("in"); });
-  var TH=[["red","Červená"],["orange","Oranžová"],["blue","Modrá"],["green","Zelená"]];
-  function applyTheme(t,save){ document.documentElement.setAttribute("data-theme",t); readRGB();
+
+  // ---- častice: iskry/žeravé uhlíky, sneh (Vianoce) ----
+  var fxc=$("fx"), fxx=fxc.getContext("2d"), P=[], lastT=0, fxOn=false, trailAcc=0, lastMX=-1, lastMY=-1;
+  function initParticles(){ P=[]; if(THEME==="xmas"){ for(var i=0;i<(innerWidth<700?60:130);i++) P.push(snow(true)); } }
+  function snow(rand){ return {k:"s",x:Math.random()*W,y:rand?Math.random()*H:-10,vx:(Math.random()-.5)*12,vy:22+Math.random()*48,s:1.2+Math.random()*3,ph:Math.random()*6.28}; }
+  function ember(x,y,spark){ var c=Math.random()<.5?RGB:ACC; return {k:"e",x:x,y:y,vx:(Math.random()-.5)*(spark?90:30),vy:-(spark?30+Math.random()*90:35+Math.random()*85),t:0,max:spark?.7+Math.random()*.9:2.2+Math.random()*3.2,s:spark?1+Math.random()*1.8:1+Math.random()*2.4,c:c,ph:Math.random()*6.28}; }
+  function fxStep(ts){ if(!fxOn) return; var dt=Math.min((ts-lastT)/1000||0.016,.05); lastT=ts;
+    fxx.clearRect(0,0,W,H);
+    if(THEME!=="xmas"){ var n=dt*(innerWidth<700?22:48); trailAcc+=n; while(trailAcc>=1){ trailAcc--; if(P.length<260) P.push(ember(Math.random()*W,H+8,false)); } }
+    for(var i=P.length-1;i>=0;i--){ var p=P[i];
+      if(p.k==="e"){ p.t+=dt; p.x+=(p.vx+Math.sin(p.t*2+p.ph)*14)*dt; p.y+=p.vy*dt; var l=1-p.t/p.max; if(l<=0||p.y<-10){ P.splice(i,1); continue; }
+        fxx.globalCompositeOperation="lighter"; var fl=.7+.3*Math.sin(p.t*18+p.ph); fxx.fillStyle="rgba("+p.c[0]+","+p.c[1]+","+p.c[2]+","+(l*fl*.9)+")"; fxx.beginPath(); fxx.arc(p.x,p.y,p.s*(.6+l*.6),0,6.283); fxx.fill(); }
+      else { p.ph+=dt; p.x+=(p.vx+Math.sin(p.ph*1.3)*14)*dt; p.y+=p.vy*dt;
+        var dx=p.x-mx, dy=p.y-my, dd=dx*dx+dy*dy; if(dd<9000){ var f=(1-dd/9000)*140*dt, d=Math.sqrt(dd)||1; p.x+=dx/d*f; p.y+=dy/d*f; }
+        if(p.y>H+10||p.x<-20||p.x>W+20){ P[i]=snow(false); P[i].x=Math.random()*W; continue; }
+        fxx.globalCompositeOperation="source-over"; fxx.fillStyle="rgba(255,255,255,"+(.55+p.s/8)+")"; fxx.beginPath(); fxx.arc(p.x,p.y,p.s,0,6.283); fxx.fill(); } }
+    requestAnimationFrame(fxStep); }
+  function fxStart(){ if(RM||fxOn||hub.hidden||document.hidden) return; fxOn=true; lastT=performance.now(); requestAnimationFrame(fxStep); }
+  function fxStop(){ fxOn=false; fxx.clearRect(0,0,W,H); }
+  document.addEventListener("visibilitychange",function(){ if(document.hidden) fxStop(); else fxStart(); });
+  hub.addEventListener("pointermove",function(e){ if(RM||!fxOn) return; if(lastMX<0){ lastMX=e.clientX; lastMY=e.clientY; return; } var d=Math.hypot(e.clientX-lastMX,e.clientY-lastMY); if(d>14){ lastMX=e.clientX; lastMY=e.clientY; for(var i=0;i<2&&P.length<300;i++){ var q=ember(e.clientX,e.clientY,true); if(THEME==="xmas"){ q.c=Math.random()<.5?ACC:[255,255,255]; } P.push(q); } } });
+  // ---- girlanda ----
+  function buildGarland(){ var g=$("garland"); if(!g) return; var w=innerWidth, seg=130, cols=["#ff3b4a","#ffc933","#2fe07a","#4aa8ff"], h='<path d="M0 6 ',bulbs="",i=0;
+    for(var x=0;x<w+seg;x+=seg){ h+='Q'+(x+seg/2)+' 46 '+(x+seg)+' 6 '; for(var k=1;k<=3;k++){ var t=k/4, px=x+seg*t, py=(1-t)*(1-t)*6+2*(1-t)*t*46+t*t*6; var col=cols[i%4]; bulbs+='<g class="bulb" style="color:'+col+';animation-delay:'+((i*.37)%1.7)+'s"><rect x="'+(px-1.5)+'" y="'+(py)+'" width="3" height="4" fill="#3a3a3a"/><ellipse cx="'+px+'" cy="'+(py+10)+'" rx="4.2" ry="6.5" fill="'+col+'"/></g>'; i++; } }
+    g.setAttribute("viewBox","0 0 "+w+" 60"); g.innerHTML='<path d="'+h+'" fill="none" stroke="#6b5f54" stroke-width="1.6"/>'+bulbs; }
+  window.addEventListener("resize",function(){ if(THEME==="xmas") buildGarland(); });
+  var TH=[["ironman","Iron Man (červená + zlatá)"],["fire","Oheň (oranžová)"],["xmas","Vianoce"],["blue","Modrá"],["green","Zelená"]];
+  var SWC={ironman:"linear-gradient(135deg,#ff2a12 50%,#ffb41f 50%)",fire:"#ff6a00",xmas:"linear-gradient(135deg,#e8132b 50%,#1fa85a 50%)",blue:"#0a6cff",green:"#00d65a"};
+  var THEME="ironman";
+  function applyTheme(t,save){ THEME=t; document.documentElement.setAttribute("data-theme",t); readRGB(); buildGarland();
+    var k=$("kick"); if(k) k.textContent=t==="xmas"?"Technická kancelária · Veselé Vianoce":"Technická kancelária";
     [].forEach.call(document.querySelectorAll(".sw button"),function(x){ x.setAttribute("aria-pressed",x.dataset.t===t); });
-    if(save){ try{ localStorage.setItem("tzk-theme",t); }catch(e){} } if(!hub.hidden) draw(); }
-  [].forEach.call(document.querySelectorAll(".sw"),function(w){ TH.forEach(function(p){ var x=document.createElement("button"); x.type="button"; x.dataset.t=p[0]; x.title=p[1]; x.setAttribute("aria-label",p[1]); x.style.setProperty("--c",{red:"#ff1f40",orange:"#ff6a00",blue:"#0a6cff",green:"#00d65a"}[p[0]]); x.addEventListener("click",function(){ applyTheme(p[0],true); }); w.appendChild(x); }); });
+    if(save){ try{ localStorage.setItem("tzk-theme",t); }catch(e){} } initParticles(); if(!hub.hidden) draw(); }
+  [].forEach.call(document.querySelectorAll(".sw"),function(w){ TH.forEach(function(p){ var x=document.createElement("button"); x.type="button"; x.dataset.t=p[0]; x.title=p[1]; x.setAttribute("aria-label",p[1]); x.style.setProperty("--c",SWC[p[0]]); x.addEventListener("click",function(){ applyTheme(p[0],true); }); w.appendChild(x); }); });
   var saved=null; try{ saved=localStorage.getItem("tzk-theme"); }catch(e){}
-  applyTheme(TH.some(function(p){return p[0]===saved})?saved:"red",false);
+  applyTheme(TH.some(function(p){return p[0]===saved})?saved:"ironman",false);
   var etg=$("editTg");
   function setEdit(on,save){ document.body.classList.toggle("edit",on); etg.setAttribute("aria-pressed",on); if(save){ try{ localStorage.setItem("tzk-edit",on?"1":"0"); }catch(e){} }
     var si=$("searchInput"); if(si) si.dispatchEvent(new Event("input",{bubbles:true})); }
