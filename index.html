@@ -947,6 +947,29 @@ body.edit .vd-add{display:block}
 #view-search .sgrp a{font:600 .7rem "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--red);text-decoration:none}
 #view-search .sgrp span{font:500 .8rem "IBM Plex Mono",monospace;color:var(--text-faint,#8a8178)}
 #view-search .shint{color:var(--text-dim,#a89f95);font-size:.9rem;margin-top:10px}
+#srR .grid{display:flex!important;flex-direction:column;gap:6px;grid-template-columns:none!important}
+#srR .card{display:flex!important;flex-direction:row;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:10px 16px!important;min-height:0;animation:none}
+#srR .card>*{margin-top:0!important;margin-bottom:0!important}
+#srR .card-head{flex:0 0 210px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+#srR .card-head .model{font-size:1.02rem}
+#srR .tiles,#srR .ch-dims{display:flex!important;gap:6px;margin:0}
+#srR .tile,#srR .ch-dims>div{padding:5px 10px!important;min-width:0}
+#srR .tile .val,#srR .ch-dims b{font-size:1rem!important}
+#srR .ch-row{border:0!important;padding:2px 10px!important;gap:8px;font-size:12px;background:rgba(255,255,255,.03);border-radius:6px;justify-content:flex-start}
+#srR .ch-row span{color:var(--text-faint,#8a8178)}
+#srR .ch-type,#srR .card>div[style*="flex-wrap"]{margin:0}
+#srR .note{flex:1 1 200px;min-width:0;order:7;font-size:.76rem;padding:3px 10px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#srR .drawing-row,#srR .vd-dr{order:8;margin-left:auto!important;display:flex;gap:6px;align-items:center}
+#srR .drawing-links{display:none}
+#srR .drawing-thumb{width:64px!important;height:50px!important;padding:2px!important;cursor:zoom-in}
+#srR .card-foot{order:9;border:0!important;padding:0!important;gap:10px;font-size:.75rem}
+#srR .card-foot .family-tag{display:none}
+#srR .copy-btn{order:10;width:auto!important;margin:0!important;padding:6px 12px!important;font-size:.72rem}
+#srR .vd-add{order:11}
+#srPrev{position:fixed;z-index:200;pointer-events:none;background:#fff;border-radius:10px;padding:8px;box-shadow:0 24px 70px rgba(0,0,0,.7),0 0 0 1px rgba(var(--rgb),.5);opacity:0;transform:scale(.92);transform-origin:right center;transition:opacity .18s,transform .18s}
+#srPrev.on{opacity:1;transform:none}
+#srPrev img{display:block;max-width:min(560px,60vw);max-height:min(460px,70vh);object-fit:contain}
+@media(max-width:800px){#srR .card-head{flex-basis:100%}#srR .drawing-row,#srR .vd-dr{margin-left:0!important}}
 </style><div id="view-search" hidden>
 <nav class="backbar"><a href="#/"><span class="logo">T</span>MENU</a><span>/</span><b>Hledání</b><div class="sw" role="group" aria-label="Barva"></div></nav>
 <header class="top"><div class="wrap">
@@ -955,7 +978,7 @@ body.edit .vd-add{display:block}
  <form class="sq" id="srF" autocomplete="off"><textarea id="srQ" spellcheck="false" placeholder="např. DWK81AN60, PIE631BB1E, KGN39VLEB"></textarea><button class="sbtn">Hledat</button></form>
  <div class="stoks" id="srT"></div>
 </div></header>
-<main><div class="wrap" id="srR"></div></main>
+<main><div class="wrap" id="srR"></div></main><div id="srPrev" aria-hidden="true"><img alt=""></div>
 </div>
 <div id="wipe"><b>TK</b></div>
 <div id="view-digestory" hidden>
@@ -6171,6 +6194,11 @@ window.addEventListener("hashchange",sync); document.addEventListener("visibilit
   $("srQ").addEventListener("keydown",function(e){ if(e.key==="Enter"&&!e.shiftKey){ e.preventDefault(); $("srF").requestSubmit(); } });
   $("srR").addEventListener("click",function(e){ var cp=e.target.closest(".copy-btn"); if(cp&&window.TZK_DIG&&window.TZK_DIG.copy){ window.TZK_DIG.copy(cp); return; }
     var th=e.target.closest(".drawing-thumb"); if(th&&th.getAttribute("data-full")){ var lb=$("lightbox"),im=$("lightboxImg"); if(lb&&im){ im.src=th.getAttribute("data-full"); lb.hidden=false; } } });
+  var pv=$("srPrev"), pim=pv.querySelector("img"), cur=null;
+  function place(th){ var r=th.getBoundingClientRect(), w=pv.offsetWidth, h=pv.offsetHeight, x=r.left-w-14, y=r.top+r.height/2-h/2; if(x<8) x=Math.min(innerWidth-w-8,r.right+14); y=Math.max(8,Math.min(innerHeight-h-8,y)); pv.style.left=x+"px"; pv.style.top=y+"px"; }
+  $("srR").addEventListener("mouseover",function(e){ var th=e.target.closest(".drawing-thumb"); if(!th||th===cur) return; var u=th.getAttribute("data-full")||((th.querySelector("img")||{}).src); if(!u) return; cur=th; pim.onload=function(){ if(cur===th){ place(th); pv.classList.add("on"); } }; pim.src=u; if(pim.complete){ place(th); pv.classList.add("on"); } });
+  $("srR").addEventListener("mouseout",function(e){ var th=e.target.closest(".drawing-thumb"); if(th&&!th.contains(e.relatedTarget)){ cur=null; pv.classList.remove("on"); } });
+  window.addEventListener("scroll",function(){ if(cur) place(cur); },{passive:true});
   if(/^#\/hledat/.test(location.hash)) setTimeout(function(){ window.TZK_SR.show(); },0);
 })();
 </script>
