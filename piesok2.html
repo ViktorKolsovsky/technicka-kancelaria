@@ -94,12 +94,13 @@ const SIZE = +(new URLSearchParams(location.search).get('n')) || ((W * H < 70000
 const gpu = new GPUComputationRenderer(SIZE, SIZE, renderer);
 const pos0 = gpu.createTexture(), vel0 = gpu.createTexture();
 for (let i = 0; i < N; i++) {
-  const a = Math.random() * Math.PI * 2, r = Math.max(W, H) * (.75 + Math.random() * .7);
+  const j = Math.floor(Math.random() * 5), u = Math.random();
+  const a = j / 5 * Math.PI * 2 + .7 + u * .9 + (Math.random() - .5) * .35, r = Math.max(W, H) * (.62 + u * 1.1);
   const s = Math.random();
   pos0.image.data[i * 4] = W / 2 + Math.cos(a) * r; pos0.image.data[i * 4 + 1] = H * .46 + Math.sin(a) * r;
   pos0.image.data[i * 4 + 2] = 0; pos0.image.data[i * 4 + 3] = s;
   // štartovná rýchlosť: dovnútra a do boku, aby piesok priletel v oblúku
-  vel0.image.data[i * 4] = -Math.cos(a) * 260 - Math.sin(a) * 240; vel0.image.data[i * 4 + 1] = -Math.sin(a) * 260 + Math.cos(a) * 240;
+  vel0.image.data[i * 4] = -Math.cos(a) * 420 - Math.sin(a) * 330; vel0.image.data[i * 4 + 1] = -Math.sin(a) * 420 + Math.cos(a) * 330;
 }
 const velFS = `
 uniform float uT, uDt, uStage, uST, uHover;
@@ -124,39 +125,40 @@ void main(){
   vec2 tgt = p; float k = 0., swirl = 0., damp = 0.;
   if (uStage < .5) {                       // 0: piesok priletí odnikiaľ a stáča sa do stredu
     vec2 d = c - p; float L = length(d) + 1.; vec2 n = d / L, tg = vec2(-n.y, n.x);
-    v += n * 520. * (.55 + s * .9) * uDt + tg * 380. * (.4 + s) * uDt;
-    v += vortex(p, v, c, rr, 260.) * uDt * smoothstep(1.0, 2.4, uST);
+    v += n * 900. * (.55 + s * .9) * uDt + tg * 520. * (.4 + s) * uDt;
+    v += vortex(p, v, c, rr, 320.) * uDt * smoothstep(.5, 1.3, uST);
     damp = .35;
   } else if (uStage < 1.5) {               // 1: vír v strede
     v += vortex(p, v, c, rr, 300. + s * 160.) * uDt;
   } else if (uStage < 2.5) {               // 2: z víru sa skladá nápis
-    float start = s * 1.5; float life = clamp((uST - start) / 1.5, 0., 1.);
-    if (uST > start) { tgt = A.xy; k = (2. + s * 3.) * (.35 + life * 1.9); swirl = (1. - life) * 9.; }
+    float start = s * .6; float life = clamp((uST - start) / .9, 0., 1.);
+    if (uST > start) { tgt = A.xy; k = (3. + s * 3.) * (.5 + life * 2.4); swirl = (1. - life) * 10.; }
     else { v += vortex(p, v, c, rr, 300. + s * 160.) * uDt; }
   } else {                                 // 3: menu
     float role = B.y;
     if (role < -.5) { tgt = A.zw; k = 9.; }
     else if (role > 6.5) {
-      float a = s * 6.2832 * 13. + uT * .22 * B.w;
-      tgt = uRing.xy + vec2(cos(a) * uRing.z * (.92 + B.z * .16) + sin(a * 3. + s * 6.) * 16., sin(a) * uRing.w * (.9 + B.z * .2) + cos(a * 2. + s * 9.) * 12.);
-      k = 5.;
+      float a = s * 6.2832 * 13. + uT * (.12 + abs(B.w) * .16);
+      float sp = .62 + .42 * (.5 + .5 * sin(a * .5 + uT * .35 + s * 31.)) + .12 * sin(a * 5. + s * 17. + uT);
+      tgt = uRing.xy + vec2(cos(a) * uRing.z * sp, sin(a) * uRing.w * sp) + vec2(sin(a * 3. + uT * .7 + s * 6.), cos(a * 2. - uT * .5 + s * 9.)) * 22.;
+      k = 3.;
     } else {
       vec2 cc = uC[0];
       for (int i = 0; i < 7; i++) if (abs(float(i) - role) < .5) cc = uC[i];
       float hv = abs(uHover - role) < .5 ? 1. : 0.;
-      float a = s * 6.2832 * 29. + uT * B.w * (1.25 + hv * 2.6);
-      float base = 56. + B.z * 30. + hv * sin(uT * 6. + s * 20.) * 9.;
-      float tilt = role * .7 + .3;
+      float a = s * 6.2832 * 29. + uT * abs(B.w) * (1.1 + hv * 2.6);
+      float base = (50. + B.z * 46.) * (.8 + .28 * sin(a * 1.5 + uT * .8 + s * 40.)) + hv * sin(uT * 6. + s * 20.) * 9.;
+      float tilt = role * .7 + .3 + (s - .5) * 1.4 + sin(uT * .4 + role) * .3;
       vec2 o = vec2(cos(a) * base, sin(a) * base * .38);
       tgt = cc + vec2(o.x * cos(tilt) - o.y * sin(tilt), o.x * sin(tilt) + o.y * cos(tilt));
-      k = hv > 0. ? 8. : 5.5;
+      k = hv > 0. ? 6. : 3.5;
     }
     swirl = max(0., 1. - uST / 2.4) * 8.;
   }
   if (k > 0.) { vec2 d = tgt - p; v += (d * k - v * 3.4) * uDt; if (swirl > 0.) v += vec2(-d.y, d.x) * swirl * uDt * .35; }
   v *= 1. - damp * uDt;
   // jemné prúdenie ako vo vzduchu
-  float amp = uStage > 2.5 ? 18. : 55.;
+  float amp = uStage > 2.5 ? 26. : (uStage > 1.5 ? 3. + 12. * (1. - smoothstep(1.0, 1.6, uST)) : 55.);
   v += vec2(sin(p.y * .012 + uT * 1.3 + s * 6.) + .5 * sin(p.y * .031 - uT * 2.1), cos(p.x * .011 + uT * 1.1 + s * 4.) + .5 * cos(p.x * .027 + uT * 1.7)) * amp * uDt;
   // myš rozvíri zrnká
   vec2 md = p - uMouse; float m2 = dot(md, md);
@@ -189,17 +191,23 @@ geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(N * 3), 
 geo.setAttribute('ref', new THREE.BufferAttribute(ref, 2));
 const inten = SIZE === 512 ? .32 : .6;
 const mat = new THREE.ShaderMaterial({
-  uniforms: { tPos: { value: null }, uRes: { value: new THREE.Vector2(W, H) }, uT: { value: 0 }, uPR: { value: PR }, uI: { value: inten } },
-  vertexShader: `attribute vec2 ref; uniform sampler2D tPos; uniform vec2 uRes; uniform float uT, uPR; varying float vS, vB;
-    void main(){ vec4 P = texture2D(tPos, ref); vS = P.w; vB = .5 + .5 * sin(uT * (2. + P.w * 4.) + P.w * 120.);
+  uniforms: { tPos: { value: null }, tVel: { value: null }, uFlash: { value: 0 }, uRes: { value: new THREE.Vector2(W, H) }, uT: { value: 0 }, uPR: { value: PR }, uI: { value: inten } },
+  vertexShader: `attribute vec2 ref; uniform sampler2D tPos, tVel; uniform vec2 uRes; uniform float uT, uPR; varying float vS, vB, vH;
+    void main(){ vec4 P = texture2D(tPos, ref); vS = P.w; vH = clamp(length(texture2D(tVel, ref).xy) / 900., 0., 1.); vB = .5 + .5 * sin(uT * (2. + P.w * 4.) + P.w * 120.);
       gl_Position = vec4(P.x / uRes.x * 2. - 1., 1. - P.y / uRes.y * 2., 0., 1.);
       gl_PointSize = (1.1 + pow(P.w, 4.) * 2.6) * uPR * (.85 + vB * .3); }`,
-  fragmentShader: `varying float vS, vB; uniform float uI;
+  fragmentShader: `varying float vS, vB, vH; uniform float uI, uFlash;
+    vec3 pal(float x){ // žeravá červená → meď → oranžová → zlatá → žltá → šampanské
+      vec3 c = mix(vec3(1., .08, .02), vec3(.95, .3, .06), smoothstep(.0, .18, x));
+      c = mix(c, vec3(1., .42, .0), smoothstep(.15, .4, x));
+      c = mix(c, vec3(1., .62, .05), smoothstep(.38, .65, x));
+      c = mix(c, vec3(1., .82, .22), smoothstep(.62, .88, x));
+      return mix(c, vec3(1., .93, .7), smoothstep(.9, 1., x)); }
     void main(){ float d = length(gl_PointCoord - .5); float a = smoothstep(.5, 0., d);
-      vec3 ember = vec3(1., .16, .0), orange = vec3(1., .36, .0), gold = vec3(1., .56, .04);
-      vec3 c = mix(ember, orange, smoothstep(0., .45, vS)); c = mix(c, gold, smoothstep(.45, 1., vS));
-      c += vec3(.3, .16, .0) * pow(vB, 10.);
-      gl_FragColor = vec4(c * a * uI * (.6 + vB * .7), 1.); }`,
+      float x = pow(fract(vS * 7.31), 1.5) * .86;
+      vec3 c = pal(clamp(x + vH * .18 + uFlash * .15, 0., 1.));
+      c += vec3(.35, .2, .05) * pow(vB, 12.);
+      gl_FragColor = vec4(c * a * uI * (.55 + vB * .7 + vH * .6 + uFlash * .8), 1.); }`,
   transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending
 });
 const points = new THREE.Points(geo, mat); points.frustumCulled = false;
@@ -213,7 +221,7 @@ const camera = new THREE.Camera();
 
 const composer = new EffectComposer(renderer);
 composer.addPass(new RenderPass(scene, camera));
-const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), .85, .6, .18); composer.addPass(bloom);
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), .7, .35, .22); composer.addPass(bloom);
 // sýtosť: jas sa zastaví pod bielou, takže hustý piesok ostane zlato-oranžový a nevybledne do biela
 composer.addPass(new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`,
   fragmentShader: `uniform sampler2D tDiffuse; varying vec2 vUv; void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb; float m = max(c.r, max(c.g, c.b));
@@ -231,13 +239,13 @@ function textPoints(txt, fontPx, cx, cy, step) {
   return pts;
 }
 function buildTargets() {
-  const big = textPoints('TZK', Math.min(W * .38, 330), W / 2, H * .44, 1), small = textPoints('TZK', 66, W / 2, 84, 1);
+  const big = textPoints('TZK', Math.min(W * .38, 330), W / 2, H * .44, 1), small = textPoints('TZK', 92, W / 2, 92, 1);
   for (let i = 0; i < N; i++) {
     const p = big[(i * 7919) % big.length], q = small[(i * 104729) % small.length], s = pos0.image.data[i * 4 + 3];
     dataA[i * 4] = p[0] + (Math.random() - .5) * 1.4; dataA[i * 4 + 1] = p[1] + (Math.random() - .5) * 1.4;
     dataA[i * 4 + 2] = q[0] + (Math.random() - .5); dataA[i * 4 + 3] = q[1] + (Math.random() - .5);
     const h = (s * 9301 + .123) % 1; // rola nezávislá od farby
-    dataB[i * 4] = s; dataB[i * 4 + 1] = h < .16 ? -1 : h < .86 ? Math.floor((h - .16) / .70 * 7) : 7;
+    dataB[i * 4] = s; dataB[i * 4 + 1] = h < .07 ? -1 : h < .55 ? Math.floor((h - .07) / .48 * 7) : 7;
     dataB[i * 4 + 2] = Math.random(); dataB[i * 4 + 3] = (.35 + Math.random() * .9) * (Math.random() < .5 ? 1 : -1);
   }
   texA.needsUpdate = true; texB.needsUpdate = true;
@@ -257,7 +265,7 @@ document.querySelectorAll('.cat').forEach(a => {
   a.addEventListener('focus', () => VU.uHover.value = +a.dataset.i); a.addEventListener('blur', () => VU.uHover.value = -1);
 });
 let stage = 0, st = 0, t = 0;
-const DUR = [2.6, 1.5, 4.0];
+const DUR = [1.3, .7, 2.9];
 function showMenu() {
   if (stage === 3) return; stage = 3; st = 0;
   $('menu').classList.add('on'); $('hdr').classList.add('on'); $('skip').classList.add('off');
@@ -284,7 +292,8 @@ function sim(dt) {
 function frame(now) {
   const dt = Math.min(.033, (now - last) / 1000); last = now;
   for (let k = 0; k < SPEED; k++) sim(SPEED > 1 ? 1 / 30 : dt);
-  mat.uniforms.tPos.value = gpu.getCurrentRenderTarget(posVar).texture; mat.uniforms.uT.value = t;
+  mat.uniforms.tPos.value = gpu.getCurrentRenderTarget(posVar).texture; mat.uniforms.tVel.value = gpu.getCurrentRenderTarget(velVar).texture; mat.uniforms.uT.value = t;
+  mat.uniforms.uFlash.value = stage === 2 ? Math.exp(-Math.pow(st - 1.6, 2) * 6) : 0;
   composer.render();
   if (!still) requestAnimationFrame(frame);
 }
