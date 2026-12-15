@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technická kancelář – zlatý piesok v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#FFA51F;--gold2:#FFD36B;--ink:#04060F}
+  html,body{margin:0;height:100%;background:var(--ink);color:#EEF0F8;font-family:'Inter Tight',system-ui,sans-serif;overflow:hidden}
+  body{background:radial-gradient(ellipse 70% 60% at 50% 55%,#0b1433 0%,#060a1c 55%,#03040b 100%)}
+  #gl{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0}
+  header{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;padding:22px 36px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:#8D96B8;opacity:0;transition:opacity 1.2s}
+  header a{color:#8D96B8;text-decoration:none}header a:hover{color:var(--gold)}
+  .menu{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:150px 20px 40px;box-sizing:border-box;opacity:0;pointer-events:none;transition:opacity 1.4s}
+  .menu.on,header.on{opacity:1;pointer-events:auto}
+  .kick{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.55em;color:var(--gold);text-shadow:0 0 18px rgba(255,165,31,.5)}
+  .grid{display:grid;grid-template-columns:repeat(4,150px);gap:34px 46px;justify-content:center}
+  .grid a:nth-child(5){grid-column:1/2;margin-left:98px}
+  @media (max-width:820px){.grid{grid-template-columns:repeat(2,140px)}.grid a:nth-child(5){grid-column:auto;margin-left:0}}
+  .cat{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none;color:#E8EBF6;outline:none}
+  .orb{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,rgba(255,165,31,.10),rgba(8,12,30,.75) 70%);border:1px solid rgba(255,165,31,.28);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+  .orb svg{width:46px;height:46px;stroke:var(--gold);fill:none;stroke-width:1.4;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(255,165,31,.55))}
+  .cat:hover .orb,.cat:focus-visible .orb{transform:scale(1.08);border-color:var(--gold);box-shadow:0 0 40px rgba(255,165,31,.35),inset 0 0 24px rgba(255,165,31,.18)}
+  .lbl{font-size:15px;font-weight:500;text-align:center;line-height:1.25}
+  .cnt{white-space:nowrap;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3C6;margin-top:-8px}
+  form{width:min(560px,100%);height:56px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:0 8px 0 22px;border-radius:28px;border:1px solid rgba(255,165,31,.35);background:rgba(6,9,24,.75);backdrop-filter:blur(8px)}
+  form input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:#EEF0F8;font-family:'JetBrains Mono',monospace;font-size:15px}
+  form input::placeholder{color:#6F789C}
+  form button{height:40px;padding:0 20px;border:0;border-radius:20px;background:var(--gold);color:#1B1300;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+  form:focus-within{border-color:var(--gold);box-shadow:0 0 30px rgba(255,165,31,.25)}
+  .skip{position:fixed;right:30px;bottom:28px;z-index:4;background:rgba(6,9,24,.6);border:1px solid rgba(255,165,31,.4);color:var(--gold);font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.2em;padding:12px 18px;border-radius:24px;cursor:pointer;transition:opacity .6s}
+  .skip.off{opacity:0;pointer-events:none}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header id="hdr"><a href="index.html">TK · MÖBELIX BRNO</a><span id="total"></span></header>
+<main class="menu" id="menu">
+  <h1 class="sr">Technická kancelář</h1>
+  <span class="kick">VYBER KATEGÓRIU</span>
+  <nav class="grid" id="grid" aria-label="Kategórie"></nav>
+  <form id="f" role="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFA51F" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <label for="q" class="sr">Hľadať model</label>
+    <input id="q" type="search" placeholder="Zadaj model, napr. ECC63410CB" autocomplete="off">
+    <button type="submit">Hľadať</button>
+  </form>
+</main>
+<button class="skip" id="skip" type="button">PRESKOČIŤ</button>
+
+<script type="module">
+import * as THREE from 'three';
+import { GPUComputationRenderer } from 'three/addons/misc/GPUComputationRenderer.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+// shortcut: počty natvrdo k 15.12.2026, pri väčšej zmene dát prepísať
+const CATS = [
+  ['Digestoře', 384, 'index.html#/digestory', '<path d="M9 3h6v6M9 9V3M3 15l6-6h6l6 6zM3 15h18"/>'],
+  ['Desky s odsavačem', 115, 'index.html#/vd', '<path d="M3 9h18v6H3zM7 12h10M12 9V5"/>'],
+  ['Lednice', 246, 'index.html#/lednice', '<path d="M6 2h12v20H6zM6 9h12M9 5v2M9 12v3"/>'],
+  ['Varné desky', 444, 'index.html#/varne-desky', '<path d="M3 5h18v14H3z"/><circle cx="8.5" cy="10" r="2"/><circle cx="15.5" cy="10" r="2"/><circle cx="12" cy="15" r="1.6"/>'],
+  ['Trouby', 407, 'index.html#/trouby', '<path d="M3 3h18v18H3zM3 8h18M7 11h10v7H7z"/>'],
+  ['Mikrovlnky', 165, 'index.html#/mikrovlnky', '<path d="M2 5h20v14H2zM5 8h11v8H5zM19 8v2M19 13v3"/>'],
+  ['Myčky', 337, 'index.html#/mycky', '<path d="M4 2h16v20H4zM4 7h16M7 4.5h3"/><circle cx="12" cy="14" r="4"/>']
+];
+const $ = id => document.getElementById(id);
+$('total').textContent = CATS.reduce((s, c) => s + c[1], 0).toLocaleString('sk-SK') + ' MODELOV';
+$('grid').innerHTML = CATS.map(([n, c, h, ic], i) => `<a class="cat" href="${h}" data-i="${i}"><span class="orb"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></span><span class="lbl">${n}</span><span class="cnt">${c} modelov</span></a>`).join('');
+$('f').addEventListener('submit', e => { e.preventDefault(); const q = $('q').value.trim(); location.href = q ? 'index.html#/hledat/' + encodeURIComponent(q) : 'index.html'; });
+
+const canvas = $('gl');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' }); }
+catch (e) { showMenu(); throw e; }
+const PR = Math.min(devicePixelRatio, 2);
+renderer.setPixelRatio(PR);
+renderer.toneMapping = THREE.NoToneMapping;
+
+let W = innerWidth, H = innerHeight;
+const SIZE = +(new URLSearchParams(location.search).get('n')) || ((W * H < 700000) ? 256 : 512), N = SIZE * SIZE;
+
+// ---------- GPGPU: poloha a rýchlosť každého zrnka počíta grafická karta ----------
+const gpu = new GPUComputationRenderer(SIZE, SIZE, renderer);
+const pos0 = gpu.createTexture(), vel0 = gpu.createTexture();
+for (let i = 0; i < N; i++) {
+  const a = Math.random() * Math.PI * 2, r = Math.max(W, H) * (.75 + Math.random() * .7);
+  const s = Math.random();
+  pos0.image.data[i * 4] = W / 2 + Math.cos(a) * r; pos0.image.data[i * 4 + 1] = H * .46 + Math.sin(a) * r;
+  pos0.image.data[i * 4 + 2] = 0; pos0.image.data[i * 4 + 3] = s;
+  // štartovná rýchlosť: dovnútra a do boku, aby piesok priletel v oblúku
+  vel0.image.data[i * 4] = -Math.cos(a) * 260 - Math.sin(a) * 240; vel0.image.data[i * 4 + 1] = -Math.sin(a) * 260 + Math.cos(a) * 240;
+}
+const velFS = `
+uniform float uT, uDt, uStage, uST, uHover;
+uniform vec2 uRes, uMouse; uniform vec2 uC[7]; uniform vec4 uRing;
+uniform sampler2D tA, tB;
+vec2 vortex(vec2 p, vec2 v, vec2 c, float rr, float sp){
+  vec2 d = p - c; float r = length(d) + .001; vec2 n = d / r, tg = vec2(-n.y, n.x);
+  float th = atan(d.y, d.x);
+  float arm = rr * (.75 + .5 * (.5 + .5 * sin(2. * th - r * .03 + uT * 3.2))); // špirálové ramená víru
+  float vr = dot(v, n), vt = dot(v, tg);
+  float want = sp * (1. + 220. / (r + 60.));
+  return -n * (r - arm) * 6. - n * vr * 3.5 + tg * (want - vt) * 2.2;
+}
+void main(){
+  vec2 uv = gl_FragCoord.xy / resolution.xy;
+  vec4 P = texture2D(texturePosition, uv), V = texture2D(textureVelocity, uv);
+  vec4 A = texture2D(tA, uv), B = texture2D(tB, uv);
+  vec2 p = P.xy, v = V.xy; float s = P.w;
+  vec2 c = uRes * vec2(.5, .46);
+  float mn = min(uRes.x, uRes.y);
+  float rr = 20. + pow(B.z, 1.6) * mn * .3;
+  vec2 tgt = p; float k = 0., swirl = 0., damp = 0.;
+  if (uStage < .5) {                       // 0: piesok priletí odnikiaľ a stáča sa do stredu
+    vec2 d = c - p; float L = length(d) + 1.; vec2 n = d / L, tg = vec2(-n.y, n.x);
+    v += n * 520. * (.55 + s * .9) * uDt + tg * 380. * (.4 + s) * uDt;
+    v += vortex(p, v, c, rr, 260.) * uDt * smoothstep(1.0, 2.4, uST);
+    damp = .35;
+  } else if (uStage < 1.5) {               // 1: vír v strede
+    v += vortex(p, v, c, rr, 300. + s * 160.) * uDt;
+  } else if (uStage < 2.5) {               // 2: z víru sa skladá nápis
+    float start = s * 1.5; float life = clamp((uST - start) / 1.5, 0., 1.);
+    if (uST > start) { tgt = A.xy; k = (2. + s * 3.) * (.35 + life * 1.9); swirl = (1. - life) * 9.; }
+    else { v += vortex(p, v, c, rr, 300. + s * 160.) * uDt; }
+  } else {                                 // 3: menu
+    float role = B.y;
+    if (role < -.5) { tgt = A.zw; k = 9.; }
+    else if (role > 6.5) {
+      float a = s * 6.2832 * 13. + uT * .22 * B.w;
+      tgt = uRing.xy + vec2(cos(a) * uRing.z * (.92 + B.z * .16) + sin(a * 3. + s * 6.) * 16., sin(a) * uRing.w * (.9 + B.z * .2) + cos(a * 2. + s * 9.) * 12.);
+      k = 5.;
+    } else {
+      vec2 cc = uC[0];
+      for (int i = 0; i < 7; i++) if (abs(float(i) - role) < .5) cc = uC[i];
+      float hv = abs(uHover - role) < .5 ? 1. : 0.;
+      float a = s * 6.2832 * 29. + uT * B.w * (1.25 + hv * 2.6);
+      float base = 56. + B.z * 30. + hv * sin(uT * 6. + s * 20.) * 9.;
+      float tilt = role * .7 + .3;
+      vec2 o = vec2(cos(a) * base, sin(a) * base * .38);
+      tgt = cc + vec2(o.x * cos(tilt) - o.y * sin(tilt), o.x * sin(tilt) + o.y * cos(tilt));
+      k = hv > 0. ? 8. : 5.5;
+    }
+    swirl = max(0., 1. - uST / 2.4) * 8.;
+  }
+  if (k > 0.) { vec2 d = tgt - p; v += (d * k - v * 3.4) * uDt; if (swirl > 0.) v += vec2(-d.y, d.x) * swirl * uDt * .35; }
+  v *= 1. - damp * uDt;
+  // jemné prúdenie ako vo vzduchu
+  float amp = uStage > 2.5 ? 18. : 55.;
+  v += vec2(sin(p.y * .012 + uT * 1.3 + s * 6.) + .5 * sin(p.y * .031 - uT * 2.1), cos(p.x * .011 + uT * 1.1 + s * 4.) + .5 * cos(p.x * .027 + uT * 1.7)) * amp * uDt;
+  // myš rozvíri zrnká
+  vec2 md = p - uMouse; float m2 = dot(md, md);
+  if (m2 < 16000.) { float f = (1. - m2 / 16000.) * 1300. * uDt; float m = sqrt(m2) + .01; v += md / m * f + vec2(-md.y, md.x) / m * f * .8; }
+  gl_FragColor = vec4(v, 0., 1.);
+}`;
+const posFS = `uniform float uDt; void main(){ vec2 uv = gl_FragCoord.xy / resolution.xy;
+  vec4 P = texture2D(texturePosition, uv); vec4 V = texture2D(textureVelocity, uv);
+  P.xy += V.xy * uDt; gl_FragColor = P; }`;
+const velVar = gpu.addVariable('textureVelocity', velFS, vel0);
+const posVar = gpu.addVariable('texturePosition', posFS, pos0);
+gpu.setVariableDependencies(velVar, [posVar, velVar]);
+gpu.setVariableDependencies(posVar, [posVar, velVar]);
+const dataA = new Float32Array(N * 4), dataB = new Float32Array(N * 4);
+const texA = new THREE.DataTexture(dataA, SIZE, SIZE, THREE.RGBAFormat, THREE.FloatType);
+const texB = new THREE.DataTexture(dataB, SIZE, SIZE, THREE.RGBAFormat, THREE.FloatType);
+const VU = velVar.material.uniforms;
+Object.assign(VU, { uT: { value: 0 }, uDt: { value: 0 }, uStage: { value: 0 }, uST: { value: 0 }, uHover: { value: -1 },
+  uRes: { value: new THREE.Vector2(W, H) }, uMouse: { value: new THREE.Vector2(-9999, -9999) },
+  uC: { value: Array.from({ length: 7 }, () => new THREE.Vector2(W / 2, H / 2)) }, uRing: { value: new THREE.Vector4(W / 2, H / 2, 400, 250) },
+  tA: { value: texA }, tB: { value: texB } });
+posVar.material.uniforms.uDt = { value: 0 };
+const err = gpu.init(); if (err) { console.error(err); showMenu(); }
+
+// ---------- vykreslenie zrniek ----------
+const ref = new Float32Array(N * 2);
+for (let i = 0; i < N; i++) { ref[i * 2] = (i % SIZE + .5) / SIZE; ref[i * 2 + 1] = (Math.floor(i / SIZE) + .5) / SIZE; }
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(N * 3), 3));
+geo.setAttribute('ref', new THREE.BufferAttribute(ref, 2));
+const inten = SIZE === 512 ? .32 : .6;
+const mat = new THREE.ShaderMaterial({
+  uniforms: { tPos: { value: null }, uRes: { value: new THREE.Vector2(W, H) }, uT: { value: 0 }, uPR: { value: PR }, uI: { value: inten } },
+  vertexShader: `attribute vec2 ref; uniform sampler2D tPos; uniform vec2 uRes; uniform float uT, uPR; varying float vS, vB;
+    void main(){ vec4 P = texture2D(tPos, ref); vS = P.w; vB = .5 + .5 * sin(uT * (2. + P.w * 4.) + P.w * 120.);
+      gl_Position = vec4(P.x / uRes.x * 2. - 1., 1. - P.y / uRes.y * 2., 0., 1.);
+      gl_PointSize = (1.1 + pow(P.w, 4.) * 2.6) * uPR * (.85 + vB * .3); }`,
+  fragmentShader: `varying float vS, vB; uniform float uI;
+    void main(){ float d = length(gl_PointCoord - .5); float a = smoothstep(.5, 0., d);
+      vec3 ember = vec3(1., .16, .0), orange = vec3(1., .36, .0), gold = vec3(1., .56, .04);
+      vec3 c = mix(ember, orange, smoothstep(0., .45, vS)); c = mix(c, gold, smoothstep(.45, 1., vS));
+      c += vec3(.3, .16, .0) * pow(vB, 10.);
+      gl_FragColor = vec4(c * a * uI * (.6 + vB * .7), 1.); }`,
+  transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending
+});
+const points = new THREE.Points(geo, mat); points.frustumCulled = false;
+const scene = new THREE.Scene();
+scene.background = (() => { const c = document.createElement('canvas'); c.width = 512; c.height = 512; const x = c.getContext('2d');
+  const g = x.createRadialGradient(256, 290, 10, 256, 290, 380); g.addColorStop(0, '#0c1640'); g.addColorStop(.5, '#060b22'); g.addColorStop(1, '#020309');
+  x.fillStyle = g; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 260; i++) { x.fillStyle = `rgba(190,210,255,${Math.random() * .45})`; x.fillRect(Math.random() * 512, Math.random() * 512, 1, 1); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+scene.add(points);
+const camera = new THREE.Camera();
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), .85, .6, .18); composer.addPass(bloom);
+// sýtosť: jas sa zastaví pod bielou, takže hustý piesok ostane zlato-oranžový a nevybledne do biela
+composer.addPass(new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; varying vec2 vUv; void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb; float m = max(c.r, max(c.g, c.b));
+    vec3 hue = c / max(m, 1e-4); float l = 1. - exp(-m * 1.25); c = hue * l; c.gb *= .96 + .04 * l; gl_FragColor = vec4(c, 1.); }` }));
+composer.addPass(new OutputPass());
+
+// ---------- ciele: nápis, logo, ikony ----------
+function textPoints(txt, fontPx, cx, cy, step) {
+  const c = document.createElement('canvas'), x = c.getContext('2d');
+  x.font = `900 ${fontPx}px Cinzel, serif`;
+  const tw = Math.ceil(x.measureText(txt).width) + 20, th = Math.ceil(fontPx * 1.2);
+  c.width = tw; c.height = th; x.font = `900 ${fontPx}px Cinzel, serif`; x.textBaseline = 'middle'; x.fillStyle = '#fff'; x.fillText(txt, 10, th / 2);
+  const d = x.getImageData(0, 0, tw, th).data, pts = [];
+  for (let yy = 0; yy < th; yy += step) for (let xx = 0; xx < tw; xx += step) if (d[(yy * tw + xx) * 4 + 3] > 140) pts.push([cx - tw / 2 + xx, cy - th / 2 + yy]);
+  return pts;
+}
+function buildTargets() {
+  const big = textPoints('TZK', Math.min(W * .38, 330), W / 2, H * .44, 1), small = textPoints('TZK', 66, W / 2, 84, 1);
+  for (let i = 0; i < N; i++) {
+    const p = big[(i * 7919) % big.length], q = small[(i * 104729) % small.length], s = pos0.image.data[i * 4 + 3];
+    dataA[i * 4] = p[0] + (Math.random() - .5) * 1.4; dataA[i * 4 + 1] = p[1] + (Math.random() - .5) * 1.4;
+    dataA[i * 4 + 2] = q[0] + (Math.random() - .5); dataA[i * 4 + 3] = q[1] + (Math.random() - .5);
+    const h = (s * 9301 + .123) % 1; // rola nezávislá od farby
+    dataB[i * 4] = s; dataB[i * 4 + 1] = h < .16 ? -1 : h < .86 ? Math.floor((h - .16) / .70 * 7) : 7;
+    dataB[i * 4 + 2] = Math.random(); dataB[i * 4 + 3] = (.35 + Math.random() * .9) * (Math.random() < .5 ? 1 : -1);
+  }
+  texA.needsUpdate = true; texB.needsUpdate = true;
+}
+function measureIcons() {
+  const orbs = [...document.querySelectorAll('.orb')];
+  orbs.forEach((o, i) => { const r = o.getBoundingClientRect(); VU.uC.value[i].set(r.left + r.width / 2, r.top + r.height / 2); });
+  const g = $('grid').getBoundingClientRect();
+  VU.uRing.value.set(g.left + g.width / 2, g.top + g.height / 2 - 10, Math.min(W * .46, g.width / 2 + 130), Math.min(H * .34, g.height / 2 + 110));
+}
+
+// ---------- interakcia a fázy ----------
+addEventListener('pointermove', e => VU.uMouse.value.set(e.clientX, e.clientY));
+document.addEventListener('pointerleave', () => VU.uMouse.value.set(-9999, -9999));
+document.querySelectorAll('.cat').forEach(a => {
+  a.addEventListener('pointerenter', () => VU.uHover.value = +a.dataset.i); a.addEventListener('pointerleave', () => VU.uHover.value = -1);
+  a.addEventListener('focus', () => VU.uHover.value = +a.dataset.i); a.addEventListener('blur', () => VU.uHover.value = -1);
+});
+let stage = 0, st = 0, t = 0;
+const DUR = [2.6, 1.5, 4.0];
+function showMenu() {
+  if (stage === 3) return; stage = 3; st = 0;
+  $('menu').classList.add('on'); $('hdr').classList.add('on'); $('skip').classList.add('off');
+  requestAnimationFrame(measureIcons);
+}
+$('skip').addEventListener('click', showMenu);
+addEventListener('keydown', e => { if (e.key === 'Escape') showMenu(); });
+addEventListener('pointerdown', e => { if (stage < 3 && e.target === document.body) showMenu(); });
+function resize() {
+  W = innerWidth; H = innerHeight;
+  renderer.setSize(W, H, false); composer.setSize(W, H);
+  VU.uRes.value.set(W, H); mat.uniforms.uRes.value.set(W, H);
+  buildTargets(); if (stage === 3) measureIcons();
+}
+
+const SPEED = +(new URLSearchParams(location.search).get('speed')) || 1; // len na testovanie
+let last = performance.now();
+function sim(dt) {
+  t += dt; st += dt;
+  if (stage < 3 && st > DUR[stage]) { if (stage === 2) showMenu(); else { stage++; st = 0; } }
+  VU.uT.value = t; VU.uDt.value = dt; VU.uStage.value = stage; VU.uST.value = st; posVar.material.uniforms.uDt.value = dt;
+  gpu.compute();
+}
+function frame(now) {
+  const dt = Math.min(.033, (now - last) / 1000); last = now;
+  for (let k = 0; k < SPEED; k++) sim(SPEED > 1 ? 1 / 30 : dt);
+  mat.uniforms.tPos.value = gpu.getCurrentRenderTarget(posVar).texture; mat.uniforms.uT.value = t;
+  composer.render();
+  if (!still) requestAnimationFrame(frame);
+}
+document.fonts.load('900 100px Cinzel').finally(() => {
+  resize(); addEventListener('resize', resize);
+  if (still) { showMenu(); setTimeout(() => { measureIcons(); for (let i = 0; i < 360; i++) sim(1 / 60); frame(performance.now()); }, 400); }
+  else requestAnimationFrame(frame);
+});
+</script>
+</body>
+</html>
