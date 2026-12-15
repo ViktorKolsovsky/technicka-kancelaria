@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technická kancelář – strojček</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#030407;color:#EDE6D8;font-family:'Inter Tight',system-ui,sans-serif;overflow:hidden}
+  #gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+  .ui{position:fixed;inset:0;pointer-events:none}
+  header{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:22px 40px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:#9AA3B5;opacity:0;transition:opacity 1.2s}
+  header a{pointer-events:auto;color:#9AA3B5;text-decoration:none}
+  header a:hover{color:#E9C27A}
+  .brand{position:absolute;left:7vw;top:72px;text-align:left;opacity:0;transition:opacity 1.6s}
+  .brand h1{margin:0;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(26px,3vw,46px);letter-spacing:.24em;color:#F1E6CF;text-shadow:0 2px 30px rgba(0,0,0,.8)}
+  .brand span{display:block;margin-top:6px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.5em;color:#E9C27A}
+  .intro-cap{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.6em;color:#C9D2E3;transition:opacity 1s}
+  .skip{position:absolute;right:32px;bottom:30px;pointer-events:auto;background:rgba(10,12,18,.6);border:1px solid rgba(233,194,122,.4);color:#E9C27A;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.2em;padding:12px 18px;border-radius:24px;cursor:pointer;transition:opacity .6s}
+  .skip:hover{background:rgba(233,194,122,.12)}
+  form{position:absolute;left:50%;bottom:32px;transform:translateX(-50%);pointer-events:auto;width:min(560px,calc(100% - 40px));height:56px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:0 8px 0 22px;border-radius:28px;border:1px solid rgba(233,194,122,.38);background:rgba(8,10,16,.72);backdrop-filter:blur(10px);opacity:0;transition:opacity 1.2s}
+  form input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:#EDE6D8;font-family:'JetBrains Mono',monospace;font-size:15px}
+  form input::placeholder{color:#7D8698}
+  form button{height:40px;padding:0 20px;border:0;border-radius:20px;background:#E9C27A;color:#140F05;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+  form:focus-within{border-color:#E9C27A;box-shadow:0 0 30px rgba(233,194,122,.25)}
+  .on{opacity:1 !important}
+  .off{opacity:0 !important;pointer-events:none !important}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .nogl{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:24px}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="ui">
+  <header id="hdr"><a href="index.html">TK · MÖBELIX BRNO</a><span id="total"></span></header>
+  <div class="brand" id="brand"><h1>TECHNICKÁ KANCELÁŘ</h1><span>PRESNOSŤ V KAŽDOM MILIMETRI</span></div>
+  <div class="intro-cap" id="cap">KALIBER TK-01</div>
+  <button class="skip" id="skip" type="button">PRESKOČIŤ</button>
+  <form id="f" role="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E9C27A" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <label for="q" class="sr">Hľadať model</label>
+    <input id="q" type="search" placeholder="Zadaj model, napr. ECC63410CB" autocomplete="off">
+    <button type="submit">Hľadať</button>
+  </form>
+</div>
+<nav class="sr" aria-label="Kategórie" id="srnav"></nav>
+<div class="nogl" id="nogl"><p>Tento počítač nepodporuje 3D grafiku (WebGL).<br><a href="index.html" style="color:#E9C27A">Pokračovať do Technickej kancelárie</a></p></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+// shortcut: počty natvrdo k 15.12.2026, pri väčšej zmene dát prepísať
+const CATS = [
+  ['Digestoře', 384, 'index.html#/digestory'], ['Desky s odsavačem', 115, 'index.html#/vd'],
+  ['Lednice', 246, 'index.html#/lednice'], ['Varné desky', 444, 'index.html#/varne-desky'],
+  ['Trouby', 407, 'index.html#/trouby'], ['Mikrovlnky', 165, 'index.html#/mikrovlnky'], ['Myčky', 337, 'index.html#/mycky']
+];
+const $ = id => document.getElementById(id);
+$('total').textContent = CATS.reduce((s, c) => s + c[1], 0).toLocaleString('sk-SK') + ' MODELOV';
+$('srnav').innerHTML = CATS.map(c => `<a href="${c[2]}">${c[0]} (${c[1]})</a>`).join(' ');
+$('f').addEventListener('submit', e => { e.preventDefault(); const q = $('q').value.trim(); location.href = q ? 'index.html#/hledat/' + encodeURIComponent(q) : 'index.html'; });
+
+const canvas = $('gl');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
+catch (e) { $('nogl').style.display = 'flex'; throw e; }
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.0;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x030407);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.03).texture;
+scene.environmentIntensity = 0.32;
+
+const camera = new THREE.PerspectiveCamera(32, 1, 0.05, 200);
+
+// ---------- textúry (perláž, ženevské pruhy, brúsený kov) ----------
+function canvasTex(w, h, draw, srgb = true, rep = 1) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep); t.anisotropy = 8; return t;
+}
+const perlage = canvasTex(1024, 1024, (x, w, h) => {
+  x.fillStyle = '#2a2f38'; x.fillRect(0, 0, w, h);
+  const s = 46;
+  for (let j = -1; j < h / s * 1.25 + 2; j++) for (let i = -1; i < w / s + 2; i++) {
+    const cx = i * s + (j % 2) * s / 2 + (Math.random() - .5) * 4, cy = j * s * .8 + (Math.random() - .5) * 4;
+    const g = x.createRadialGradient(cx, cy, 2, cx, cy, s * .62);
+    g.addColorStop(0, '#20242c'); g.addColorStop(.55, '#3a414d'); g.addColorStop(.8, '#5b6474'); g.addColorStop(1, '#2a2f38');
+    x.fillStyle = g; x.beginPath(); x.arc(cx, cy, s * .62, 0, Math.PI * 2); x.fill();
+  }
+}, true, 3);
+const cotes = canvasTex(512, 512, (x, w, h) => {
+  const s = 32;
+  for (let y = 0; y < h; y += s) {
+    const g = x.createLinearGradient(0, y, 0, y + s);
+    g.addColorStop(0, '#5d6472'); g.addColorStop(.45, '#b9bfca'); g.addColorStop(.55, '#9aa1ad'); g.addColorStop(1, '#474d59');
+    x.fillStyle = g; x.fillRect(0, y, w, s);
+  }
+  x.globalAlpha = .06; for (let i = 0; i < 1500; i++) { x.fillStyle = Math.random() < .5 ? '#000' : '#fff'; x.fillRect(Math.random() * w, Math.random() * h, Math.random() * 60, 1); }
+}, true, 2);
+cotes.rotation = Math.PI / 5;
+const brushed = canvasTex(1024, 128, (x, w, h) => {
+  x.fillStyle = '#9aa1ad'; x.fillRect(0, 0, w, h);
+  for (let i = 0; i < 2600; i++) { x.globalAlpha = Math.random() * .25; x.fillStyle = Math.random() < .5 ? '#5e6470' : '#e1e6ee'; x.fillRect(Math.random() * w, Math.random() * h, 40 + Math.random() * 300, 1); }
+}, false);
+
+// ---------- materiály ----------
+const M = {
+  plate: new THREE.MeshPhysicalMaterial({ map: perlage, metalness: .7, roughness: .55, color: 0xb8c0cc }),
+  bridge: new THREE.MeshPhysicalMaterial({ map: cotes, metalness: 1, roughness: .3, clearcoat: .2 }),
+  gold: new THREE.MeshPhysicalMaterial({ color: 0xF0B64B, metalness: 1, roughness: .2, clearcoat: .5, clearcoatRoughness: .1 }),
+  rose: new THREE.MeshPhysicalMaterial({ color: 0xE88A5E, metalness: 1, roughness: .24 }),
+  steel: new THREE.MeshPhysicalMaterial({ color: 0xd9dee6, metalness: 1, roughness: .12 }),
+  blue: new THREE.MeshPhysicalMaterial({ color: 0x1340ff, metalness: .9, roughness: .18, clearcoat: 1, clearcoatRoughness: .05, emissive: 0x041250, emissiveIntensity: .4 }),
+  ruby: new THREE.MeshPhysicalMaterial({ color: 0xff0a3c, metalness: 0, roughness: .03, clearcoat: 1, ior: 1.76, emissive: 0x9a001c, emissiveIntensity: .9, sheen: .5 }),
+  slot: new THREE.MeshStandardMaterial({ color: 0x02030a, roughness: .6 })
+};
+
+// ---------- geometria ozubených kolies ----------
+function gearShape(R, teeth, depth, opts = {}) {
+  const s = new THREE.Shape(), n = teeth, rr = R - depth;
+  for (let i = 0; i < n; i++) {
+    const a0 = i / n * Math.PI * 2, da = Math.PI * 2 / n;
+    const pts = opts.escape
+      ? [[rr, a0], [R, a0 + da * .62], [R * .985, a0 + da * .74], [rr, a0 + da * .8]]
+      : [[rr, a0], [rr, a0 + da * .12], [R, a0 + da * .32], [R, a0 + da * .52], [rr, a0 + da * .72]];
+    pts.forEach(([r, a], k) => { const x = Math.cos(a) * r, y = Math.sin(a) * r; (i === 0 && k === 0) ? s.moveTo(x, y) : s.lineTo(x, y); });
+  }
+  s.closePath();
+  const hub = opts.hub ?? R * .16, spokes = opts.spokes ?? 0, rim = opts.rim ?? R * .14;
+  const axle = new THREE.Path(); axle.absarc(0, 0, opts.axle ?? Math.max(.05, R * .05), 0, Math.PI * 2, true); s.holes.push(axle);
+  if (spokes) {
+    const r0 = hub * 1.35, r1 = rr - rim, sw = opts.spokeW ?? .2;
+    for (let i = 0; i < spokes; i++) {
+      const a0 = i / spokes * Math.PI * 2 + sw / 2 + (sw * .5) / r1, a1 = (i + 1) / spokes * Math.PI * 2 - sw / 2 - (sw * .5) / r1;
+      const h = new THREE.Path();
+      h.absarc(0, 0, r1, a0, a1, false);
+      h.absarc(0, 0, r0, a1 - (sw * .3) / r0 * 0, a0 + 0, true);
+      s.holes.push(h);
+    }
+  }
+  return s;
+}
+function gear(R, teeth, thick, mat, opts = {}) {
+  const geo = new THREE.ExtrudeGeometry(gearShape(R, teeth, opts.depth ?? Math.min(.12, R * .07), opts),
+    { depth: thick, bevelEnabled: true, bevelThickness: .012, bevelSize: .01, bevelSegments: 2, curveSegments: 10 });
+  geo.translate(0, 0, -thick / 2);
+  const g = new THREE.Group(); g.add(new THREE.Mesh(geo, mat));
+  // náboj
+  const hubM = new THREE.Mesh(new THREE.CylinderGeometry(R * .17, R * .17, thick * 1.8, 40), mat); hubM.rotation.x = Math.PI / 2; g.add(hubM);
+  if (opts.pinion) {
+    const p = new THREE.Mesh(new THREE.ExtrudeGeometry(gearShape(opts.pinion, opts.pinionT ?? 8, opts.pinion * .28, { axle: .03 }),
+      { depth: .3, bevelEnabled: false, curveSegments: 6 }), M.steel);
+    p.position.z = -.32; g.add(p);
+  }
+  return g;
+}
+function jewel(x, y, z, size = 1) {
+  const g = new THREE.Group();
+  const ch = new THREE.Mesh(new THREE.CylinderGeometry(.21 * size, .23 * size, .07, 40), M.gold); ch.rotation.x = Math.PI / 2; g.add(ch);
+  const rb = new THREE.Mesh(new THREE.SphereGeometry(.13 * size, 32, 16, 0, Math.PI * 2, 0, Math.PI / 2), M.ruby); rb.rotation.x = Math.PI / 2; rb.position.z = .02; rb.scale.z = .45; g.add(rb);
+  g.position.set(x, y, z); return g;
+}
+function screw(x, y, z, rot = 0) {
+  const g = new THREE.Group();
+  const head = new THREE.Mesh(new THREE.CylinderGeometry(.17, .18, .09, 40), M.blue); head.rotation.x = Math.PI / 2; g.add(head);
+  const dome = new THREE.Mesh(new THREE.SphereGeometry(.17, 32, 12, 0, Math.PI * 2, 0, Math.PI / 2), M.blue); dome.rotation.x = Math.PI / 2; dome.scale.z = .25; dome.position.z = .045; g.add(dome);
+  const sl = new THREE.Mesh(new THREE.BoxGeometry(.32, .045, .06), M.slot); sl.position.z = .075; sl.rotation.z = rot; g.add(sl);
+  g.position.set(x, y, z); return g;
+}
+function bridge(points, width, thick, z) {
+  // zaoblený mostík cez body
+  const curve = new THREE.CatmullRomCurve3(points.map(p => new THREE.Vector3(p[0], p[1], 0)));
+  const pts = curve.getPoints(60), L = [], Rr = [];
+  pts.forEach((p, i) => {
+    const t = curve.getTangent(i / 60); const nx = -t.y, ny = t.x;
+    L.push(new THREE.Vector2(p.x + nx * width / 2, p.y + ny * width / 2)); Rr.push(new THREE.Vector2(p.x - nx * width / 2, p.y - ny * width / 2));
+  });
+  const sh = new THREE.Shape([...L, ...Rr.reverse()]);
+  points.forEach(p => { const h = new THREE.Path(); h.absarc(p[0], p[1], .001, 0, Math.PI * 2); });
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: thick, bevelEnabled: true, bevelThickness: .03, bevelSize: .03, bevelSegments: 3 });
+  const uv = geo.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * .32, uv.getY(i) * .32);
+  const m = new THREE.Mesh(geo, M.bridge); m.position.z = z; return m;
+}
+
+// ---------- strojček ----------
+const movement = new THREE.Group(); scene.add(movement);
+const base = new THREE.Mesh(new THREE.CylinderGeometry(6.2, 6.25, .5, 160), M.plate); base.rotation.x = Math.PI / 2; base.position.z = -.6; movement.add(base);
+const caseRing = new THREE.Mesh(new THREE.TorusGeometry(6.45, .28, 32, 220), M.steel); caseRing.position.z = -.35; movement.add(caseRing);
+const caseRing2 = new THREE.Mesh(new THREE.TorusGeometry(6.85, .14, 24, 220), M.gold); caseRing2.position.z = -.45; movement.add(caseRing2);
+
+const W = {}; // kolesá
+function addGear(key, x, y, z, R, teeth, mat, opts) { const g = gear(R, teeth, opts.thick ?? .1, mat, opts); g.position.set(x, y, z); movement.add(g); W[key] = g; return g; }
+addGear('barrel', -2.3, 1.7, -.15, 2.25, 96, M.gold, { spokes: 0, thick: .32, depth: .09 });
+// pero v bubne – ozdobné sústredné drážky
+for (let r = .5; r < 1.9; r += .22) { const t = new THREE.Mesh(new THREE.TorusGeometry(r, .012, 8, 120), M.rose); t.position.set(-2.3, 1.7, .03); movement.add(t); }
+addGear('center', .75, .35, .1, 1.7, 80, M.gold, { spokes: 5, pinion: .32, pinionT: 10 });
+addGear('third', 2.75, -1.55, .2, 1.25, 72, M.rose, { spokes: 4, pinion: .26 });
+addGear('fourth', .55, -2.75, .28, 1.0, 64, M.gold, { spokes: 4, pinion: .22 });
+addGear('escape', -1.55, -2.45, .36, .78, 15, M.steel, { spokes: 5, escape: true, depth: .22, spokeW: .07, pinion: .16 });
+addGear('crown', 3.6, 2.4, .25, .7, 32, M.steel, { spokes: 0, depth: .07 });
+addGear('ratchet', 1.6, 3.2, .3, .95, 48, M.steel, { spokes: 0, depth: .08 });
+// slnečné lúče na rohatke
+for (let i = 0; i < 48; i++) { const a = i / 48 * Math.PI * 2; const l = new THREE.Mesh(new THREE.BoxGeometry(.6, .008, .01), M.gold); l.position.set(1.6 + Math.cos(a) * .42, 3.2 + Math.sin(a) * .42, .37); l.rotation.z = a; movement.add(l); }
+
+// kotva (anchor)
+const pallet = new THREE.Group(); pallet.position.set(-2.4, -3.2, .42);
+const pfS = new THREE.Shape(); pfS.moveTo(-.55, .05); pfS.lineTo(.55, .05); pfS.lineTo(.62, .32); pfS.lineTo(.5, .36); pfS.lineTo(.42, .15); pfS.lineTo(-.42, .15); pfS.lineTo(-.5, .36); pfS.lineTo(-.62, .32); pfS.closePath();
+const pf = new THREE.Mesh(new THREE.ExtrudeGeometry(pfS, { depth: .06, bevelEnabled: true, bevelThickness: .01, bevelSize: .01 }), M.steel); pallet.add(pf);
+const stem = new THREE.Mesh(new THREE.BoxGeometry(.08, .95, .06), M.steel); stem.position.set(0, -.4, .03); pallet.add(stem);
+[[-.56, .3], [.56, .3]].forEach(([x, y]) => { const s = new THREE.Mesh(new THREE.BoxGeometry(.07, .18, .07), M.ruby); s.position.set(x, y, .04); pallet.add(s); });
+pallet.rotation.z = Math.PI * .75; movement.add(pallet);
+
+// nepokoj (balance) so špirálou
+const balance = new THREE.Group(); balance.position.set(-4.05, -1.05, .55); movement.add(balance);
+balance.add(new THREE.Mesh(new THREE.TorusGeometry(1.35, .09, 24, 160), M.gold));
+for (let i = 0; i < 3; i++) { const a = i / 3 * Math.PI * 2; const arm = new THREE.Mesh(new THREE.BoxGeometry(1.3, .09, .07), M.gold); arm.position.set(Math.cos(a) * .65, Math.sin(a) * .65, 0); arm.rotation.z = a; balance.add(arm); }
+for (let i = 0; i < 16; i++) { const a = i / 16 * Math.PI * 2; const s = new THREE.Mesh(new THREE.CylinderGeometry(.06, .06, .12, 16), M.gold); s.rotation.z = a + Math.PI / 2; s.position.set(Math.cos(a) * 1.46, Math.sin(a) * 1.46, 0); balance.add(s); }
+const spiralPts = []; for (let i = 0; i <= 700; i++) { const t = i / 700, a = t * Math.PI * 2 * 11, r = .14 + t * .95; spiralPts.push(new THREE.Vector3(Math.cos(a) * r, Math.sin(a) * r, .18)); }
+const hair = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(spiralPts), 1400, .009, 6), M.blue); balance.add(hair);
+balance.add(jewel(0, 0, .26, .8));
+
+// mostíky so ženevskými pruhmi
+movement.add(bridge([[-5.4, 3.1], [-2.3, 1.7], [-.6, 2.9]], .85, .16, .42));
+movement.add(bridge([[4.9, -2.9], [2.75, -1.55], [.75, .35], [-.4, 1.0]], .7, .16, .5));
+movement.add(bridge([[-.2, -4.6], [.55, -2.75], [-1.55, -2.45], [-2.6, -4.2]], .62, .14, .62));
+movement.add(bridge([[-5.6, .9], [-4.05, -1.05], [-5.1, -2.9]], .55, .12, .86));
+// kamene a modré skrutky
+[[-2.3, 1.7, .64, 1.3], [.75, .35, .72, 1], [2.75, -1.55, .72, 1], [.55, -2.75, .8, .9], [-1.55, -2.45, .8, .9], [-4.05, -1.05, 1.02, .8], [3.6, 2.4, .42, .8]].forEach(j => movement.add(jewel(...j)));
+[[-5.0, 2.9, .63, .4], [-.85, 2.65, .63, 1.2], [4.5, -2.7, .71, .9], [-.4, 1.0, .71, 2.1], [-.1, -4.3, .8, .2], [-2.5, -4.0, .8, 1.5], [-5.3, .75, 1.03, .7], [-4.9, -2.7, 1.03, 1.9], [5.3, 1.2, -.3, .5], [-3.6, 4.6, -.3, 1.1], [4.2, -4.3, -.3, 2.4]].forEach(s => movement.add(screw(...s)));
+// gravírovaný nápis na doske
+const engr = new THREE.Mesh(new THREE.PlaneGeometry(3.4, .55), new THREE.MeshPhysicalMaterial({ transparent: true, metalness: 1, roughness: .3, map: canvasTex(1024, 166, (x, w, h) => {
+  x.clearRect(0, 0, w, h); x.font = '600 70px "Cormorant Garamond", serif'; x.textAlign = 'center'; x.fillStyle = '#F0B64B'; x.fillText('TK-01 · 21 JEWELS', w / 2, 112);
+}) }));
+engr.position.set(2.6, 1.15, -.34); engr.rotation.z = .5; movement.add(engr);
+
+// ---------- svetlá: vysoký kontrast, sýte farby ----------
+scene.add(new THREE.AmbientLight(0x0a0f1e, .4));
+const key = new THREE.SpotLight(0xfff1dc, 110, 60, .5, .7, 1.6); key.position.set(9, 11, 18); scene.add(key);
+const rimC = new THREE.PointLight(0x00c8ff, 90, 40, 1.8); rimC.position.set(-11, 4, 4); scene.add(rimC);
+const rimM = new THREE.PointLight(0xff2d6f, 70, 40, 1.8); rimM.position.set(10, -6, 4); scene.add(rimM);
+const glint = new THREE.PointLight(0xffd59a, 14, 14, 2); scene.add(glint);
+
+// ---------- menu: oceľové platne s gravírovaním ----------
+function plateTex(name, count) {
+  return canvasTex(1024, 176, (x, w, h) => {
+    x.drawImage(brushed.image, 0, 0, w, h);
+    x.font = '500 74px "Cormorant Garamond", serif'; x.textBaseline = 'middle';
+    x.fillStyle = 'rgba(255,255,255,.55)'; x.fillText(name, 122, h / 2 + 3);
+    x.fillStyle = '#0b1640'; x.fillText(name, 120, h / 2);
+    x.font = '500 40px "JetBrains Mono", monospace'; x.textAlign = 'right';
+    x.fillStyle = '#6b470a'; x.fillText(String(count), w - 120, h / 2 + 2);
+  });
+}
+function glowTex(name, count) {
+  return canvasTex(1024, 176, (x, w, h) => {
+    x.fillStyle = '#000'; x.fillRect(0, 0, w, h);
+    x.font = '500 74px "Cormorant Garamond", serif'; x.textBaseline = 'middle'; x.fillStyle = '#fff'; x.fillText(name, 120, h / 2);
+    x.font = '500 40px "JetBrains Mono", monospace'; x.textAlign = 'right'; x.fillText(String(count), w - 120, h / 2 + 2);
+  });
+}
+const menu = new THREE.Group(); scene.add(menu);
+const plates = [];
+function buildMenu() {
+  CATS.forEach(([name, count, href], i) => {
+    const g = new THREE.Group();
+    const mat = new THREE.MeshPhysicalMaterial({ map: plateTex(name, count), metalness: .95, roughness: .28, clearcoat: .4, emissive: 0xffb84a, emissiveMap: glowTex(name, count), emissiveIntensity: 0 });
+    const body = new THREE.Mesh(new RoundedBoxGeometry(4.2, .74, .16, 4, .05), [M.steel, M.steel, M.steel, M.steel, mat, M.steel]);
+    g.add(body);
+    const edge = new THREE.Mesh(new RoundedBoxGeometry(.09, .74, .2, 2, .03), M.gold); edge.position.x = -2.16; g.add(edge);
+    [-1.92, 1.92].forEach(x => { const sc = screw(x, 0, .1, Math.random() * 3); sc.scale.setScalar(.55); g.add(sc); });
+    g.userData = { href, i, hover: 0, mat };
+    g.position.set(-14, 2.85 - i * .98, 1.6);
+    menu.add(g); plates.push(g);
+  });
+}
+
+// ---------- post ----------
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), .5, .4, .9); composer.addPass(bloom);
+composer.addPass(new OutputPass());
+
+let portrait = false;
+function resize() {
+  const w = innerWidth, h = innerHeight; portrait = w / h < 1;
+  renderer.setSize(w, h, false); composer.setSize(w, h);
+  camera.aspect = w / h; camera.fov = portrait ? 52 : 32; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+// ---------- intro → menu ----------
+const INTRO = 9.5;
+let phase = still ? 1 : 0, tPhase = still ? 99 : 0;
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const shots = [ // kamera: [pozícia, cieľ]
+  [[-1.2, -3.6, 2.6], [-1.7, -2.5, .4]],
+  [[-4.6, -2.6, 3.4], [-4.0, -1.1, .5]],
+  [[ .5,  1.6, 5.5], [-.8,  .4,  .2]],
+  [[ 1.2,  .4, 21], [ 0,  0,  0]]
+];
+const vA = new THREE.Vector3(), vB = new THREE.Vector3(), look = new THREE.Vector3();
+function introCam(t) {
+  const seg = Math.min(shots.length - 2, Math.floor(t / (INTRO / (shots.length - 1))));
+  const local = ease(Math.min(1, (t - seg * INTRO / (shots.length - 1)) / (INTRO / (shots.length - 1))));
+  vA.fromArray(shots[seg][0]).lerp(vB.fromArray(shots[seg + 1][0]), local); camera.position.copy(vA);
+  vA.fromArray(shots[seg][1]).lerp(vB.fromArray(shots[seg + 1][1]), local); look.copy(vA); camera.lookAt(look);
+}
+function toMenu() {
+  if (phase === 1) return; phase = 1; tPhase = 0;
+  $('skip').classList.add('off'); $('cap').classList.add('off');
+  ['hdr', 'brand', 'f'].forEach(id => $(id).classList.add('on'));
+}
+$('skip').addEventListener('click', toMenu);
+addEventListener('keydown', e => { if (e.key === 'Escape') toMenu(); });
+canvas.addEventListener('pointerdown', () => { if (phase === 0) toMenu(); });
+if (still) toMenu();
+
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(9, 9);
+let hovered = null, mx = 0, my = 0;
+addEventListener('pointermove', e => { mouse.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1); mx = mouse.x; my = mouse.y; });
+canvas.addEventListener('click', () => { if (phase === 1 && hovered) location.href = hovered.userData.href; });
+
+// ---------- animácia ----------
+let t = 0, last = performance.now(), escAngle = 0, speedBoost = 1;
+const menuCam = new THREE.Vector3(), menuLook = new THREE.Vector3();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now; t += dt; tPhase += dt;
+  // chod strojčeka
+  const tick = t * 6 * speedBoost;
+  const step = Math.floor(tick), f = tick - step, eased = step + Math.min(1, f * 5);
+  escAngle = -eased * (Math.PI * 2 / 15) / 2;
+  W.escape.rotation.z = escAngle;
+  W.fourth.rotation.z = -escAngle / 8;
+  W.third.rotation.z = escAngle / 60;
+  W.center.rotation.z = -escAngle / 480;
+  W.barrel.rotation.z = escAngle / 3200;
+  W.ratchet.rotation.z = t * .02; W.crown.rotation.z = -t * .03;
+  balance.rotation.z = Math.sin(t * Math.PI * 2 * 1.5 * speedBoost) * 2.3;
+  hair.scale.setScalar(1 + Math.sin(t * Math.PI * 2 * 1.5 * speedBoost) * .03);
+  pallet.rotation.z = Math.PI * .75 + Math.sin(t * Math.PI * 2 * 1.5 * speedBoost) * .12;
+  glint.position.set(Math.cos(t * .4) * 7, Math.sin(t * .3) * 5, 5);
+
+  if (phase === 0) {
+    introCam(Math.min(tPhase, INTRO));
+    movement.position.set(0, 0, 0); movement.rotation.set(0, 0, 0);
+    if (tPhase > INTRO) toMenu();
+  } else {
+    const k = ease(Math.min(1, tPhase / 2.2));
+    // strojček odíde doprava a nakloní sa, kamera sa ustáli
+    const tx = portrait ? 0 : 4.6, ty = portrait ? -5 : -.6;
+    movement.position.set(tx * k, ty * k, -5.5 * k);
+    movement.rotation.set(-.35 * k + my * .05, .5 * k + mx * .08, .12 * k);
+    menuCam.set(1.2 * (1 - k) + mx * .6, .4 * (1 - k) + my * .4, 21 - 1 * k);
+    menuLook.set(0, 0, 0);
+    camera.position.lerp(menuCam, still ? 1 : Math.min(1, dt * 4 + (k < 1 ? .2 : 0)));
+    camera.lookAt(menuLook);
+    // platne prilietajú postupne
+    ray.setFromCamera(mouse, camera);
+    const hit = plates.length ? ray.intersectObjects(plates, true)[0] : null;
+    let hp = hit ? hit.object : null; while (hp && !plates.includes(hp)) hp = hp.parent;
+    hovered = hp; canvas.style.cursor = hovered ? 'pointer' : 'default';
+    speedBoost += ((hovered ? 2.2 : 1) - speedBoost) * Math.min(1, dt * 2);
+    plates.forEach((p, i) => {
+      const ki = ease(Math.min(1, Math.max(0, (tPhase - .5 - i * .12) / 1.1)));
+      const targetX = portrait ? 0 : -4.6;
+      p.userData.hover += ((p === hovered ? 1 : 0) - p.userData.hover) * Math.min(1, dt * 8);
+      const h = p.userData.hover;
+      p.position.x = -14 + (targetX + 14) * ki + h * .35;
+      p.position.y = (portrait ? 4.2 : 2.1) - i * .88;
+      p.position.z = 1.6 + h * .7;
+      p.rotation.y = (1 - ki) * .9 + .22 - h * .25 + mx * .06;
+      p.rotation.x = -my * .05;
+      p.userData.mat.emissiveIntensity = h * 1.6;
+    });
+  }
+  composer.render();
+  if (!still || phase === 0) requestAnimationFrame(frame);
+}
+document.fonts.ready.then(() => { buildMenu(); if (still) { tPhase = 99; } requestAnimationFrame(frame); });
+</script>
+</body>
+</html>
