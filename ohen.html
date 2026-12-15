@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technická kancelář – ohnivý kruh</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;height:100%;background:#020101;color:#F6EBDD;font-family:'Inter Tight',system-ui,sans-serif;overflow:hidden}
+  #gl{position:fixed;inset:0;width:100%;height:100%;display:block}
+  .ui{position:fixed;inset:0;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between}
+  header{display:flex;justify-content:space-between;padding:22px 40px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:#C9A88A}
+  header a{pointer-events:auto;color:#C9A88A;text-decoration:none}
+  header a:hover{color:#FFD7AE}
+  .title{text-align:center;margin-top:-4px}
+  h1{margin:0;font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(34px,5vw,68px);letter-spacing:.22em;text-shadow:0 0 40px rgba(255,120,30,.4)}
+  .kick{display:block;margin-top:10px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.5em;color:#FFB070}
+  .bottom{display:flex;flex-direction:column;align-items:center;gap:12px;padding:0 20px 34px}
+  form{pointer-events:auto;width:min(620px,100%);height:58px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:0 8px 0 22px;border-radius:29px;border:1px solid rgba(255,170,90,.45);background:rgba(16,7,4,.72);backdrop-filter:blur(10px)}
+  form input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:#F6EBDD;font-family:'JetBrains Mono',monospace;font-size:16px}
+  form input::placeholder{color:#9C8470}
+  form button{height:42px;padding:0 22px;border:0;border-radius:21px;background:#FF8A2A;color:#1A0802;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+  form button:hover{background:#FFA455}
+  form:focus-within{border-color:#FFB070;box-shadow:0 0 30px rgba(255,130,40,.35)}
+  .hint{font-size:13px;color:#8F7A68}
+  #tip{position:fixed;pointer-events:none;padding:8px 12px;border-radius:6px;background:rgba(12,5,3,.85);border:1px solid rgba(255,170,90,.5);font-size:13px;opacity:0;transition:opacity .15s}
+  .nogl{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:24px}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="ui">
+  <div><header><a href="index.html">TK · MÖBELIX BRNO</a><span id="total">KATEGÓRIE</span></header>
+  <div class="title"><h1>TECHNICKÁ KANCELÁŘ</h1><span class="kick">VYBER KATEGÓRIU</span></div></div>
+  <div class="bottom">
+    <form id="f" role="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFB070" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <label for="q" class="sr">Hľadať model</label>
+      <input id="q" type="search" placeholder="Zadaj model, napr. ECC63410CB" autocomplete="off">
+      <button type="submit">Hľadať</button>
+    </form>
+    <span class="hint">Klikni na kategóriu v kruhu · prejdi myšou a kruh sa zastaví</span>
+  </div>
+</div>
+<nav class="sr" aria-label="Kategórie" id="srnav"></nav>
+<div id="tip"></div>
+<div class="nogl" id="nogl"><p>Tento počítač nepodporuje 3D grafiku (WebGL).<br><a href="index.html" style="color:#FFB070">Pokračovať do Technickej kancelárie</a></p></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+// Kategórie: počty k 15.12.2026 (shortcut: natvrdo, pri väčšej zmene dát prepísať)
+const CATS = [
+  { name: 'Digestoře', count: 384, href: 'index.html#/digestory', icon: 'M9 3h6v6 M9 9V3 M3 15l6-6h6l6 6z M3 15h18' },
+  { name: 'Desky s odsavačem', count: 115, href: 'index.html#/vd', icon: 'M3 9h18v6H3z M7 12h10 M12 9V5' },
+  { name: 'Lednice', count: 246, href: 'index.html#/lednice', icon: 'M6 2h12v20H6z M6 9h12 M9 5v2 M9 12v3' },
+  { name: 'Varné desky', count: 444, href: 'index.html#/varne-desky', icon: 'M3 5h18v14H3z', circles: [[8.5,10,2],[15.5,10,2],[12,15,1.6]] },
+  { name: 'Trouby', count: 407, href: 'index.html#/trouby', icon: 'M3 3h18v18H3z M3 8h18 M7 11h10v7H7z' },
+  { name: 'Mikrovlnky', count: 165, href: 'index.html#/mikrovlnky', icon: 'M2 5h20v14H2z M5 8h11v8H5z M19 8v2 M19 13v3' },
+  { name: 'Myčky', count: 337, href: 'index.html#/mycky', icon: 'M4 2h16v20H4z M4 7h16 M7 4.5h3', circles: [[12,14,4]] }
+];
+document.getElementById('total').textContent = CATS.reduce((s, c) => s + c.count, 0).toLocaleString('sk-SK') + ' MODELOV';
+document.getElementById('srnav').innerHTML = CATS.map(c => `<a href="${c.href}">${c.name} (${c.count})</a>`).join(' ');
+document.getElementById('f').addEventListener('submit', e => {
+  e.preventDefault();
+  const q = document.getElementById('q').value.trim();
+  location.href = q ? 'index.html#/hledat/' + encodeURIComponent(q) : 'index.html';
+});
+
+const canvas = document.getElementById('gl');
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance' }); }
+catch (e) { document.getElementById('nogl').style.display = 'flex'; throw e; }
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 0.9;
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x020101);
+scene.fog = new THREE.FogExp2(0x050201, 0.035);
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+
+const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 100);
+const camBase = new THREE.Vector3(0, 4.6, 15.5);
+camera.position.copy(camBase);
+
+const R = 4.2;
+
+// --- zlatý prsteň ---
+const gold = new THREE.MeshPhysicalMaterial({ color: 0xE9B25A, metalness: 1, roughness: 0.16, clearcoat: 0.6, clearcoatRoughness: 0.1, envMapIntensity: 1.4 });
+const ring = new THREE.Mesh(new THREE.TorusGeometry(R, 0.17, 48, 360), gold);
+ring.rotation.x = Math.PI / 2;
+scene.add(ring);
+const ring2 = new THREE.Mesh(new THREE.TorusGeometry(R + 0.34, 0.05, 24, 360), gold);
+ring2.rotation.x = Math.PI / 2; ring2.position.y = -0.04;
+scene.add(ring2);
+
+// --- podlaha, na ktorej sa odráža oheň ---
+const floor = new THREE.Mesh(new THREE.CircleGeometry(30, 64), new THREE.MeshStandardMaterial({ color: 0x040201, roughness: 0.85, metalness: 0.15 }));
+floor.rotation.x = -Math.PI / 2; floor.position.y = -0.2;
+scene.add(floor);
+
+// --- svetlá ohňa (blikajú) ---
+const fireLights = [];
+for (let i = 0; i < 5; i++) {
+  const a = i / 5 * Math.PI * 2;
+  const l = new THREE.PointLight(0xff7a26, 3, 7, 2);
+  l.position.set(Math.cos(a) * R, 0.9, Math.sin(a) * R);
+  scene.add(l); fireLights.push(l);
+}
+const key = new THREE.PointLight(0xffb070, 6, 20, 2); key.position.set(0, 5, 4); scene.add(key);
+scene.add(new THREE.AmbientLight(0x331408, 0.35));
+
+// --- oheň: valcový plášť so shaderom ---
+const fireVS = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`;
+const fireFS = `
+precision highp float; varying vec2 vUv; uniform float T; uniform float S; uniform float I;
+float h(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7)))*43758.5453); }
+float n(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
+  return mix(mix(h(i),h(i+vec2(1,0)),f.x), mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x), f.y); }
+float fbm(vec2 p){ float v=0., a=.5; for(int i=0;i<5;i++){ v+=a*n(p); p=p*2.03+vec2(1.7,9.2); a*=.5; } return v; }
+vec3 ramp(float x){ x=clamp(x,0.,1.);
+  vec3 c=mix(vec3(0.), vec3(.6,.04,0.), smoothstep(0.,.25,x));
+  c=mix(c, vec3(1.,.34,.03), smoothstep(.2,.5,x));
+  c=mix(c, vec3(1.,.74,.28), smoothstep(.45,.8,x));
+  return mix(c, vec3(1.,.97,.86), smoothstep(.8,1.,x)); }
+void main(){
+  float u = vUv.x * 64. + S, y = vUv.y;         // u: okolo kruhu, y: výška 0..1
+  float col = fbm(vec2(u*.35, T*.6));
+  float w = fbm(vec2(u*.9, y*3.2 - T*1.6));
+  float tong = fbm(vec2(u*2.2 + (w-.5)*1.7, y*4.6 - T*2.7));
+  float len = (.18 + .8*w*w) * (.45 + col);
+  float body = clamp(1. - y/len, 0., 1.);
+  float lick = smoothstep(.5, .8, tong + body*.42 - (1.-body)*.15);
+  float heat = pow(body, 1.3) * lick * smoothstep(0., .04, y) * I;
+  vec3 c = ramp(heat*1.1);
+  gl_FragColor = vec4(c * 1.05, 1.);
+}`;
+function fireBand(radius, height, seed, intensity) {
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { T: { value: 0 }, S: { value: seed }, I: { value: intensity } },
+    vertexShader: fireVS, fragmentShader: fireFS,
+    transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide
+  });
+  const m = new THREE.Mesh(new THREE.CylinderGeometry(radius, radius * 1.02, height, 256, 1, true), mat);
+  m.position.y = height / 2 - 0.05;
+  scene.add(m); return mat;
+}
+const fires = [fireBand(R + 0.05, 3.4, 0, 1), fireBand(R - 0.18, 2.6, 37.3, 0.7), fireBand(R + 0.3, 2.2, 91.7, 0.55)];
+
+// --- iskry ---
+const EMB = 260, ep = new Float32Array(EMB * 3), ev = [];
+for (let i = 0; i < EMB; i++) { ev.push(resetEmber(i, true)); }
+function resetEmber(i, init) {
+  const a = Math.random() * Math.PI * 2, r = R + (Math.random() - .5) * .5;
+  ep[i*3] = Math.cos(a) * r; ep[i*3+2] = Math.sin(a) * r; ep[i*3+1] = init ? Math.random() * 5 : 0;
+  return { vy: .6 + Math.random() * 1.4, vx: (Math.random() - .5) * .3, vz: (Math.random() - .5) * .3 };
+}
+const eg = new THREE.BufferGeometry(); eg.setAttribute('position', new THREE.BufferAttribute(ep, 3));
+const embers = new THREE.Points(eg, new THREE.PointsMaterial({ color: 0xffa040, size: 0.06, transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false }));
+scene.add(embers);
+
+// --- karty kategórií ---
+function cardTexture(c) {
+  const W = 512, H = 700, cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const x = cv.getContext('2d');
+  const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(24,11,6,0.96)'); g.addColorStop(1, 'rgba(6,3,2,0.98)');
+  x.fillStyle = g; x.beginPath(); x.roundRect(4, 4, W - 8, H - 8, 18); x.fill();
+  x.strokeStyle = 'rgba(255,176,100,0.75)'; x.lineWidth = 3; x.stroke();
+  x.fillStyle = '#F6EBDD'; x.font = '500 46px "Inter Tight", sans-serif';
+  const words = c.name.split(' '); let line = '', y = 84;
+  for (const wd of words) { const t = line ? line + ' ' + wd : wd; if (x.measureText(t).width > W - 80) { x.fillText(line, 40, y); y += 54; line = wd; } else line = t; }
+  x.fillText(line, 40, y);
+  x.fillStyle = '#FFB070'; x.font = '500 32px "JetBrains Mono", monospace'; x.fillText(c.count + ' modelov', 40, y + 52);
+  x.save(); x.translate(W / 2 - 130, H - 340); x.scale(260 / 24, 260 / 24);
+  x.strokeStyle = '#FFC48A'; x.lineWidth = 1.1; x.lineJoin = 'round';
+  x.stroke(new Path2D(c.icon));
+  (c.circles || []).forEach(([cx, cy, r]) => { x.beginPath(); x.arc(cx, cy, r, 0, Math.PI * 2); x.stroke(); });
+  x.restore();
+  const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+const carousel = new THREE.Group(); scene.add(carousel);
+const cards = [];
+function buildCards() {
+  CATS.forEach((c, i) => {
+    const mat = new THREE.MeshStandardMaterial({ map: cardTexture(c), alphaTest: 0.5, side: THREE.DoubleSide, roughness: .5, metalness: .1, emissive: 0x1a0804, emissiveIntensity: .2 });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 2.6), mat);
+    const a = i / CATS.length * Math.PI * 2;
+    m.position.set(Math.cos(a) * R, 1.38, Math.sin(a) * R);
+    m.userData = c; carousel.add(m); cards.push(m);
+  });
+}
+document.fonts.ready.then(buildCards);
+
+// --- postprocess: žiara ---
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.55, 0.5, 0.78);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
+
+function resize() {
+  const w = innerWidth, h = innerHeight;
+  renderer.setSize(w, h, false); composer.setSize(w, h);
+  camera.aspect = w / h;
+  camera.fov = w / h < 1 ? 60 : 34;
+  camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+// --- interakcia ---
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(9, 9), tip = document.getElementById('tip');
+let hover = null, mx = 0, my = 0;
+addEventListener('pointermove', e => {
+  mouse.set(e.clientX / innerWidth * 2 - 1, -(e.clientY / innerHeight) * 2 + 1);
+  mx = mouse.x; my = mouse.y;
+  tip.style.left = e.clientX + 14 + 'px'; tip.style.top = e.clientY + 14 + 'px';
+});
+canvas.addEventListener('click', () => { if (hover) location.href = hover.userData.href; });
+
+let spin = 0, speed = 0.12, last = performance.now(), t = 0;
+const camTarget = new THREE.Vector3(0, 1.0, 0), tmp = new THREE.Vector3();
+function frame(now) {
+  const dt = Math.min(.05, (now - last) / 1000); last = now; t += dt;
+  ray.setFromCamera(mouse, camera);
+  const hit = ray.intersectObjects(cards)[0];
+  hover = hit ? hit.object : null;
+  canvas.style.cursor = hover ? 'pointer' : 'default';
+  tip.style.opacity = hover ? 1 : 0; if (hover) tip.textContent = hover.userData.name + ' – otvoriť';
+  const overRing = Math.abs(mouse.y) < .55 && Math.abs(mouse.x) < .75;
+  speed += ((overRing ? 0 : 0.12) - speed) * Math.min(1, dt * 3);
+  spin += speed * dt; carousel.rotation.y = spin;
+  cards.forEach(m => {
+    m.getWorldPosition(tmp);
+    m.lookAt(camera.position.x, tmp.y, camera.position.z);
+    const s = m === hover ? 1.08 : 1; m.scale.lerp(tmp.set(s, s, s), Math.min(1, dt * 8));
+    m.material.emissiveIntensity += ((m === hover ? .7 : .2) - m.material.emissiveIntensity) * Math.min(1, dt * 6);
+  });
+  fires.forEach(f => f.uniforms.T.value = t);
+  fireLights.forEach((l, i) => l.intensity = 3 + 1.2 * Math.sin(t * 7 + i * 2.1) * Math.sin(t * 3.3 + i));
+  for (let i = 0; i < EMB; i++) {
+    const v = ev[i]; ep[i*3+1] += v.vy * dt; ep[i*3] += v.vx * dt; ep[i*3+2] += v.vz * dt;
+    if (ep[i*3+1] > 5.5) ev[i] = resetEmber(i, false);
+  }
+  eg.attributes.position.needsUpdate = true;
+  camera.position.set(camBase.x + mx * .8, camBase.y + my * .4, camBase.z);
+  camera.lookAt(camTarget);
+  composer.render();
+  if (!still) requestAnimationFrame(frame);
+}
+if (still) { t = 3; document.fonts.ready.then(() => requestAnimationFrame(frame)); }
+else requestAnimationFrame(frame);
+</script>
+</body>
+</html>
