@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technická kancelář – piesok v špirále</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@900&family=IBM+Plex+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--acc:#ff2a3c;--acc2:#ff6b5e;--bg:#030303}
+  [data-theme="blue"]{--acc:#2f8cff;--acc2:#7cc8ff;--bg:#02040b}
+  [data-theme="xmas"]{--acc:#ff3046;--acc2:#3be37a;--bg:#030712}
+  html,body{margin:0;height:100%;background:var(--bg);color:#d9d4d0;font-family:'IBM Plex Sans',system-ui,sans-serif;overflow:hidden;transition:background .6s}
+  #gl{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0}
+  .axis{position:fixed;left:50%;top:0;bottom:0;width:1px;margin-left:-.5px;background:linear-gradient(180deg,transparent,var(--acc2) 12%,var(--acc2) 88%,transparent);box-shadow:0 0 12px var(--acc);opacity:0;transition:opacity 1.2s;z-index:1;pointer-events:none}
+  header{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;align-items:center;gap:20px;padding:14px 22px;background:linear-gradient(180deg,rgba(0,0,0,.75),transparent);opacity:0;transition:opacity 1s}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:.32em;color:#b9b2ad;text-decoration:none;margin-right:auto}
+  .logo b{width:18px;height:18px;border:1px solid var(--acc);display:grid;place-items:center;font-size:10px;letter-spacing:0;color:var(--acc)}
+  .sw{display:flex;gap:10px}
+  .sw button{width:22px;height:22px;border:1px solid rgba(255,255,255,.25);border-radius:3px;cursor:pointer;padding:0}
+  .sw button[aria-pressed="true"]{outline:2px solid #fff;outline-offset:2px}
+  .top-search{display:flex;align-items:center;gap:10px;width:min(340px,40vw);height:38px;padding:0 10px 0 14px;border:1px solid rgba(255,255,255,.14);background:rgba(10,10,10,.7)}
+  .top-search input{flex:1;min-width:0;background:none;border:0;outline:none;color:#e9e4df;font:14px 'IBM Plex Sans',sans-serif}
+  .top-search kbd{font:11px 'JetBrains Mono',monospace;color:#8a837e;border:1px solid #3a3634;padding:1px 6px}
+  .menu{position:fixed;inset:0;z-index:2;display:grid;grid-template-columns:1fr 1fr;column-gap:250px;align-content:center;padding:70px 24px 110px;box-sizing:border-box;opacity:0;pointer-events:none;transition:opacity 1.2s}
+  .col{display:flex;flex-direction:column;gap:46px}
+  .col.l{align-items:flex-end;text-align:right}
+  .col.r{align-items:flex-start;padding-top:52px}
+  .item{display:flex;flex-direction:column;gap:3px;text-decoration:none;color:#c9c2bd;transition:color .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
+  .item .n{font:10px 'JetBrains Mono',monospace;color:var(--acc);letter-spacing:.1em}
+  .item .t{font-size:clamp(20px,2.1vw,27px);letter-spacing:.06em;text-transform:uppercase;font-weight:400}
+  .item .c{font:10px 'JetBrains Mono',monospace;letter-spacing:.22em;color:#8b847f;text-transform:uppercase}
+  a.item:hover,a.item:focus-visible{color:#fff;outline:none}
+  .col.l a.item:hover{transform:translateX(-10px)}.col.r a.item:hover{transform:translateX(10px)}
+  a.item:hover .t,a.item:focus-visible .t{text-shadow:0 0 18px var(--acc)}
+  .item.soon{color:#6f6965}
+  .bottom{position:fixed;left:50%;bottom:34px;transform:translateX(-50%);z-index:2;width:min(380px,80vw);display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.18);opacity:0;transition:opacity 1.2s}
+  .bottom input{flex:1;min-width:0;background:none;border:0;outline:none;color:#e9e4df;padding:10px 0;font:12px 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase}
+  .bottom input::placeholder{color:#7d7672}
+  .bottom button{background:none;border:0;color:#cfc8c3;cursor:pointer;font-size:16px;padding:6px}
+  .on{opacity:1 !important;pointer-events:auto}
+  .skip{position:fixed;right:26px;bottom:26px;z-index:4;background:rgba(0,0,0,.5);border:1px solid var(--acc);color:var(--acc2);font:12px 'JetBrains Mono',monospace;letter-spacing:.2em;padding:11px 16px;cursor:pointer;transition:opacity .5s}
+  .skip.off{opacity:0;pointer-events:none}
+  @media (max-width:760px){.menu{grid-template-columns:1fr;column-gap:0;row-gap:28px;overflow:auto}.col.l,.col.r{align-items:center;text-align:center;padding-top:0}.col{gap:22px}.top-search{display:none}}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="axis" id="axis"></div>
+<header id="hdr">
+  <a class="logo" href="index.html"><b>T</b>TECHNICKÁ KANCELÁŘ</a>
+  <div class="sw" role="group" aria-label="Barevný motiv">
+    <button type="button" data-t="red" aria-label="Červený" style="background:linear-gradient(135deg,#ff1a2e,#7a0010)"></button>
+    <button type="button" data-t="blue" aria-label="Modrý" style="background:linear-gradient(135deg,#2f8cff,#0a2a80)"></button>
+    <button type="button" data-t="xmas" aria-label="Vánoční" style="background:linear-gradient(135deg,#e8132b 50%,#1fa85a 50%)"></button>
+  </div>
+  <form class="top-search" id="f1" role="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#8a837e" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><label class="sr" for="q1">Hledat model</label><input id="q1" placeholder="Hledat model(y)… více oddělte čárkou" autocomplete="off"><kbd>/</kbd></form>
+</header>
+<main class="menu" id="menu">
+  <h1 class="sr">Technická kancelář</h1>
+  <nav class="col l" id="colL" aria-label="Kategorie"></nav>
+  <nav class="col r" id="colR" aria-label="Kategorie"></nav>
+</main>
+<form class="bottom" id="f2" role="search"><label class="sr" for="q2">Hledat model</label><input id="q2" placeholder="Hledat model(y), více oddělte čárkou" autocomplete="off"><button type="submit" aria-label="Hledat">→</button></form>
+<button class="skip" id="skip" type="button">PŘESKOČIT</button>
+
+<script type="module">
+import * as THREE from 'three';
+import { GPUComputationRenderer } from 'three/addons/misc/GPUComputationRenderer.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+// shortcut: počty natvrdo k 15.12.2026, pri väčšej zmene dát prepísať
+const L = [['Digestoře', 384, 'index.html#/digestory'], ['Lednice', 246, 'index.html#/lednice'], ['Trouby', 407, 'index.html#/trouby'], ['Varné desky', 444, 'index.html#/varne-desky'], ['Desky s odsavačem', 115, 'index.html#/vd']];
+const R = [['Myčky', 337, 'index.html#/mycky'], ['Mikrovlnky', 165, 'index.html#/mikrovlnky'], ['Chatbot', 0, null], ['Reklamace', 0, null]];
+const $ = id => document.getElementById(id);
+const item = ([t, c, h], n) => h
+  ? `<a class="item" href="${h}"><span class="n">0${n}</span><span class="t">${t}</span><span class="c">${c} modelů</span></a>`
+  : `<span class="item soon"><span class="n">0${n}</span><span class="t">${t}</span><span class="c">Připravujeme</span></span>`;
+$('colL').innerHTML = L.map((x, i) => item(x, i + 1)).join('');
+$('colR').innerHTML = R.map((x, i) => item(x, i + 6)).join('');
+const go = q => { q = q.trim(); location.href = q ? 'index.html#/hledat/' + encodeURIComponent(q) : 'index.html'; };
+$('f1').addEventListener('submit', e => { e.preventDefault(); go($('q1').value); });
+$('f2').addEventListener('submit', e => { e.preventDefault(); go($('q2').value); });
+addEventListener('keydown', e => { if (e.key === '/' && document.activeElement.tagName !== 'INPUT') { e.preventDefault(); $('q1').focus(); } });
+
+// ---------- motívy ----------
+const THEMES = {
+  red:  { c1: [1, .0, .03], c2: [1, .06, .06], c3: [1, .3, .2], hot: [1, .5, .38], mix: 0, bg: 0x030303 },
+  blue: { c1: [.0, .15, 1], c2: [.05, .45, 1], c3: [.3, .8, 1], hot: [.8, .95, 1], mix: 0, bg: 0x02040b },
+  xmas: { c1: [1, .03, .08], c2: [.04, 1, .32], c3: [1, .72, .12], hot: [1, 1, 1], mix: 1, bg: 0x030712 }
+};
+let theme = 'red'; try { theme = localStorage.getItem('tzk-piesok3') || 'red'; } catch (e) {}
+if (!THEMES[theme]) theme = 'red';
+
+const canvas = $('gl');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, powerPreference: 'high-performance' }); }
+catch (e) { showMenu(); throw e; }
+const PR = Math.min(devicePixelRatio, 2);
+renderer.setPixelRatio(PR);
+let W = innerWidth, H = innerHeight;
+const SIZE = +(new URLSearchParams(location.search).get('n')) || ((W * H < 700000) ? 256 : 512), N = SIZE * SIZE;
+
+// ---------- GPGPU ----------
+const gpu = new GPUComputationRenderer(SIZE, SIZE, renderer);
+const pos0 = gpu.createTexture(), vel0 = gpu.createTexture();
+for (let i = 0; i < N; i++) {
+  const j = Math.floor(Math.random() * 5), u = Math.random();
+  const a = j / 5 * Math.PI * 2 + .7 + u * .9 + (Math.random() - .5) * .35, r = Math.max(W, H) * (.62 + u * 1.1);
+  pos0.image.data[i * 4] = W / 2 + Math.cos(a) * r; pos0.image.data[i * 4 + 1] = H * .46 + Math.sin(a) * r; pos0.image.data[i * 4 + 3] = Math.random();
+  vel0.image.data[i * 4] = -Math.cos(a) * 420 - Math.sin(a) * 330; vel0.image.data[i * 4 + 1] = -Math.sin(a) * 420 + Math.cos(a) * 330;
+}
+const COMMON = `
+uniform float uT, uDt, uStage, uST, uHoverY, uHoverA;
+uniform vec2 uRes, uMouse;
+uniform sampler2D tA, tB;
+// skrutkovica: 3 pramene piesku tečú zhora nadol okolo osi
+vec3 helix(float s, vec4 B){
+  float strand = floor(fract(s * 17.31) * 3.);
+  float span = uRes.y * 1.3;
+  float y = mod(B.z * span + uT * (55. + abs(B.w) * 45.), span) - uRes.y * .15;
+  float ph = strand * 2.0944 + y * .0105 - uT * .85 + sin(y * .004 + uT * .3) * .6;
+  float bulge = 1. + uHoverA * .55 * exp(-pow((y - uHoverY) / 95., 2.));
+  float R = (62. + 26. * sin(y * .0045 + uT * .45 + strand * 1.7)) * bulge;
+  float spread = (fract(s * 91.7) - .5) * 20. * (1. + .7 * sin(y * .021 + s * 50. + uT));
+  vec2 p = vec2(uRes.x * .5 + sin(ph) * R + spread, y + (fract(s * 53.1) - .5) * 12.);
+  return vec3(p, cos(ph));
+}
+vec3 dust(float s, vec4 B){
+  float a = s * 6.2832 * 7. + uT * (.05 + abs(B.w) * .05);
+  float y = mod(B.z * uRes.y * 1.2 + uT * (12. + s * 20.), uRes.y * 1.2) - uRes.y * .1;
+  float x = uRes.x * .5 + sin(a + y * .006) * (110. + fract(s * 33.3) * 210.);
+  return vec3(x, y, -1.);
+}`;
+const velFS = COMMON + `
+vec2 vortex(vec2 p, vec2 v, vec2 c, float rr, float sp){
+  vec2 d = p - c; float r = length(d) + .001; vec2 n = d / r, tg = vec2(-n.y, n.x);
+  float th = atan(d.y, d.x);
+  float arm = rr * (.75 + .5 * (.5 + .5 * sin(2. * th - r * .03 + uT * 3.2)));
+  float vr = dot(v, n), vt = dot(v, tg); float want = sp * (1. + 220. / (r + 60.));
+  return -n * (r - arm) * 6. - n * vr * 3.5 + tg * (want - vt) * 2.2;
+}
+void main(){
+  vec2 uv = gl_FragCoord.xy / resolution.xy;
+  vec4 P = texture2D(texturePosition, uv), V = texture2D(textureVelocity, uv);
+  vec4 A = texture2D(tA, uv), B = texture2D(tB, uv);
+  vec2 p = P.xy, v = V.xy; float s = P.w, depth = 0.;
+  vec2 c = uRes * vec2(.5, .46); float mn = min(uRes.x, uRes.y);
+  float rr = 20. + pow(B.z, 1.6) * mn * .3;
+  vec2 tgt = p; float k = 0., swirl = 0., damp = 0.;
+  if (uStage < .5) {
+    vec2 d = c - p; float Ln = length(d) + 1.; vec2 n = d / Ln, tg = vec2(-n.y, n.x);
+    v += n * 900. * (.55 + s * .9) * uDt + tg * 520. * (.4 + s) * uDt;
+    v += vortex(p, v, c, rr, 320.) * uDt * smoothstep(.5, 1.3, uST); damp = .35;
+  } else if (uStage < 1.5) {
+    v += vortex(p, v, c, rr, 300. + s * 160.) * uDt;
+  } else if (uStage < 2.5) {
+    float start = s * .6; float life = clamp((uST - start) / .9, 0., 1.);
+    if (uST > start) { tgt = A.xy; k = (3. + s * 3.) * (.5 + life * 2.4); swirl = (1. - life) * 10.; }
+    else v += vortex(p, v, c, rr, 300. + s * 160.) * uDt;
+  } else {
+    vec3 h = B.y > .5 ? dust(s, B) : helix(s, B);
+    tgt = h.xy; depth = h.z; k = B.y > .5 ? 2.5 : 7.;
+    swirl = max(0., 1. - uST / 2.) * 9.;
+  }
+  if (k > 0.) { vec2 d = tgt - p; v += (d * k - v * 3.4) * uDt; if (swirl > 0.) v += vec2(-d.y, d.x) * swirl * uDt * .35; }
+  v *= 1. - damp * uDt;
+  float amp = uStage > 2.5 ? 16. : (uStage > 1.5 ? 3. + 12. * (1. - smoothstep(1.0, 1.6, uST)) : 55.);
+  v += vec2(sin(p.y * .012 + uT * 1.3 + s * 6.) + .5 * sin(p.y * .031 - uT * 2.1), cos(p.x * .011 + uT * 1.1 + s * 4.) + .5 * cos(p.x * .027 + uT * 1.7)) * amp * uDt;
+  vec2 md = p - uMouse; float m2 = dot(md, md);
+  if (m2 < 16000.) { float f = (1. - m2 / 16000.) * 1300. * uDt; float m = sqrt(m2) + .01; v += md / m * f + vec2(-md.y, md.x) / m * f * .8; }
+  gl_FragColor = vec4(v, depth, 1.);
+}`;
+const posFS = COMMON + `
+void main(){ vec2 uv = gl_FragCoord.xy / resolution.xy;
+  vec4 P = texture2D(texturePosition, uv), V = texture2D(textureVelocity, uv), B = texture2D(tB, uv);
+  P.xy += V.xy * uDt;
+  if (uStage > 2.5 && uST > 2.) { // pri pretečení z dola nahor zrnko preskočí, nepreletí cez obrazovku
+    vec2 h = B.y > .5 ? dust(P.w, B).xy : helix(P.w, B).xy;
+    if (abs(h.y - P.y) > uRes.y * .5) P.xy = h;
+  }
+  gl_FragColor = P; }`;
+const velVar = gpu.addVariable('textureVelocity', velFS, vel0);
+const posVar = gpu.addVariable('texturePosition', posFS, pos0);
+gpu.setVariableDependencies(velVar, [posVar, velVar]);
+gpu.setVariableDependencies(posVar, [posVar, velVar]);
+const dataA = new Float32Array(N * 4), dataB = new Float32Array(N * 4);
+const texA = new THREE.DataTexture(dataA, SIZE, SIZE, THREE.RGBAFormat, THREE.FloatType);
+const texB = new THREE.DataTexture(dataB, SIZE, SIZE, THREE.RGBAFormat, THREE.FloatType);
+const shared = { uT: { value: 0 }, uDt: { value: 0 }, uStage: { value: 0 }, uST: { value: 0 }, uHoverY: { value: -999 }, uHoverA: { value: 0 },
+  uRes: { value: new THREE.Vector2(W, H) }, uMouse: { value: new THREE.Vector2(-9999, -9999) }, tA: { value: texA }, tB: { value: texB } };
+Object.assign(velVar.material.uniforms, shared); Object.assign(posVar.material.uniforms, shared);
+const err = gpu.init(); if (err) { console.error(err); showMenu(); }
+
+// ---------- vykreslenie ----------
+const ref = new Float32Array(N * 2);
+for (let i = 0; i < N; i++) { ref[i * 2] = (i % SIZE + .5) / SIZE; ref[i * 2 + 1] = (Math.floor(i / SIZE) + .5) / SIZE; }
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(N * 3), 3));
+geo.setAttribute('ref', new THREE.BufferAttribute(ref, 2));
+const mat = new THREE.ShaderMaterial({
+  uniforms: { tPos: { value: null }, tVel: { value: null }, uRes: shared.uRes, uT: { value: 0 }, uPR: { value: PR }, uI: { value: SIZE === 512 ? .15 : .3 }, uFlash: { value: 0 },
+    uC1: { value: new THREE.Vector3() }, uC2: { value: new THREE.Vector3() }, uC3: { value: new THREE.Vector3() }, uHot: { value: new THREE.Vector3() }, uMix: { value: 0 } },
+  vertexShader: `attribute vec2 ref; uniform sampler2D tPos, tVel; uniform vec2 uRes; uniform float uT, uPR; varying float vS, vB, vH, vD;
+    void main(){ vec4 P = texture2D(tPos, ref); vec4 V = texture2D(tVel, ref); vS = P.w; vD = V.z;
+      vH = clamp(length(V.xy) / 900., 0., 1.); vB = .5 + .5 * sin(uT * (2. + P.w * 4.) + P.w * 120.);
+      gl_Position = vec4(P.x / uRes.x * 2. - 1., 1. - P.y / uRes.y * 2., 0., 1.);
+      gl_PointSize = (1.1 + pow(P.w, 4.) * 2.6) * uPR * (.85 + vB * .3) * (1. + max(vD, 0.) * .35); }`,
+  fragmentShader: `varying float vS, vB, vH, vD; uniform float uI, uFlash, uMix; uniform vec3 uC1, uC2, uC3, uHot;
+    void main(){ float d = length(gl_PointCoord - .5); float a = smoothstep(.5, 0., d);
+      float x = fract(vS * 7.31); vec3 c;
+      float strand = floor(fract(vS * 17.31) * 3.);
+      if (uMix > .5) c = strand < .5 ? uC1 : (strand < 1.5 ? uC2 : uC3); // vianoce: každý prameň inou farbou
+      else { c = mix(uC1, uC2, smoothstep(.0, .7, x)); c = mix(c, uC3, smoothstep(.75, 1., x)); }
+      c = mix(c, uHot, pow(vB, 16.) * .7 + vH * .1);
+      float front = vD > -.99 ? .55 + .45 * vD : .45;          // zadná strana špirály tmavšia
+      gl_FragColor = vec4(c * a * uI * (.55 + vB * .7 + vH * .5 + uFlash * .8) * (.5 + front), 1.); }`,
+  transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending
+});
+const points = new THREE.Points(geo, mat); points.frustumCulled = false;
+const scene = new THREE.Scene(); scene.add(points);
+const camera = new THREE.Camera();
+
+// sneh (vianočný motív)
+const SN = 520, snPos = new Float32Array(SN * 3), snV = [];
+for (let i = 0; i < SN; i++) { snPos[i * 3] = Math.random() * 2 - 1; snPos[i * 3 + 1] = Math.random() * 2 - 1; snV.push([.03 + Math.random() * .07, Math.random() * 6.28, .4 + Math.random() * 1.6]); }
+const snGeo = new THREE.BufferGeometry(); snGeo.setAttribute('position', new THREE.BufferAttribute(snPos, 3));
+const snSize = new Float32Array(SN).map(() => 1.5 + Math.random() * 3.5); snGeo.setAttribute('sz', new THREE.BufferAttribute(snSize, 1));
+const snow = new THREE.Points(snGeo, new THREE.ShaderMaterial({ uniforms: { uPR: { value: PR } },
+  vertexShader: `attribute float sz; uniform float uPR; varying float vA; void main(){ vA = sz / 5.; gl_Position = vec4(position.xy, 0., 1.); gl_PointSize = sz * uPR; }`,
+  fragmentShader: `varying float vA; void main(){ float d = length(gl_PointCoord - .5); gl_FragColor = vec4(vec3(.85, .9, 1.) * smoothstep(.5, .1, d) * (.25 + vA * .45), 1.); }`,
+  transparent: true, depthWrite: false, depthTest: false, blending: THREE.AdditiveBlending }));
+snow.frustumCulled = false; snow.renderOrder = -1; scene.add(snow);
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), .5, .3, .3); composer.addPass(bloom);
+// sýtosť: jas sa zastaví pod bielou, farba ostane sýta
+composer.addPass(new ShaderPass({ uniforms: { tDiffuse: { value: null } }, vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; varying vec2 vUv; void main(){ vec3 c = texture2D(tDiffuse, vUv).rgb; float m = max(c.r, max(c.g, c.b));
+    vec3 hue = c / max(m, 1e-4); float l = 1. - exp(-m * 1.1); gl_FragColor = vec4(hue * l, 1.); }` }));
+composer.addPass(new OutputPass());
+
+function applyTheme(t) {
+  theme = t; const T = THEMES[t]; document.documentElement.dataset.theme = t;
+  mat.uniforms.uC1.value.fromArray(T.c1); mat.uniforms.uC2.value.fromArray(T.c2); mat.uniforms.uC3.value.fromArray(T.c3); mat.uniforms.uHot.value.fromArray(T.hot); mat.uniforms.uMix.value = T.mix;
+  scene.background = new THREE.Color(T.bg); snow.visible = t === 'xmas';
+  document.querySelectorAll('.sw button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t));
+  try { localStorage.setItem('tzk-piesok3', t); } catch (e) {}
+}
+document.querySelectorAll('.sw button').forEach(b => b.addEventListener('click', () => applyTheme(b.dataset.t)));
+applyTheme(theme);
+
+// ---------- ciele ----------
+function textPoints(txt, fontPx, cx, cy) {
+  const c = document.createElement('canvas'), x = c.getContext('2d');
+  x.font = `900 ${fontPx}px Cinzel, serif`;
+  const tw = Math.ceil(x.measureText(txt).width) + 20, th = Math.ceil(fontPx * 1.2);
+  c.width = tw; c.height = th; x.font = `900 ${fontPx}px Cinzel, serif`; x.textBaseline = 'middle'; x.fillStyle = '#fff'; x.fillText(txt, 10, th / 2);
+  const d = x.getImageData(0, 0, tw, th).data, pts = [];
+  for (let yy = 0; yy < th; yy++) for (let xx = 0; xx < tw; xx++) if (d[(yy * tw + xx) * 4 + 3] > 140) pts.push([cx - tw / 2 + xx, cy - th / 2 + yy]);
+  return pts;
+}
+function buildTargets() {
+  const big = textPoints('TZK', Math.min(W * .38, 330), W / 2, H * .44);
+  for (let i = 0; i < N; i++) {
+    const p = big[(i * 7919) % big.length], s = pos0.image.data[i * 4 + 3];
+    dataA[i * 4] = p[0] + (Math.random() - .5) * 1.4; dataA[i * 4 + 1] = p[1] + (Math.random() - .5) * 1.4;
+    const h = (s * 9301 + .123) % 1;
+    dataB[i * 4] = s; dataB[i * 4 + 1] = h < .12 ? 1 : 0; dataB[i * 4 + 2] = Math.random(); dataB[i * 4 + 3] = .35 + Math.random() * .9;
+  }
+  texA.needsUpdate = texB.needsUpdate = true;
+}
+
+// ---------- interakcia, fázy ----------
+addEventListener('pointermove', e => shared.uMouse.value.set(e.clientX, e.clientY));
+document.addEventListener('pointerleave', () => shared.uMouse.value.set(-9999, -9999));
+let hoverTarget = 0;
+document.querySelectorAll('a.item').forEach(a => {
+  const on = () => { const r = a.getBoundingClientRect(); shared.uHoverY.value = r.top + r.height / 2; hoverTarget = 1; };
+  a.addEventListener('pointerenter', on); a.addEventListener('focus', on);
+  a.addEventListener('pointerleave', () => hoverTarget = 0); a.addEventListener('blur', () => hoverTarget = 0);
+});
+let stage = 0, st = 0, t = 0;
+const DUR = [1.3, .7, 2.9];
+function showMenu() {
+  if (stage === 3) return; stage = 3; st = 0;
+  ['menu', 'hdr', 'axis', 'f2'].forEach(id => $(id).classList.add('on')); $('skip').classList.add('off');
+}
+$('skip').addEventListener('click', showMenu);
+addEventListener('keydown', e => { if (e.key === 'Escape') showMenu(); });
+addEventListener('pointerdown', e => { if (stage < 3 && e.target === document.body) showMenu(); });
+function resize() {
+  W = innerWidth; H = innerHeight;
+  renderer.setSize(W, H, false); composer.setSize(W, H); shared.uRes.value.set(W, H); buildTargets();
+}
+const SPEED = +(new URLSearchParams(location.search).get('speed')) || 1; // len na testovanie
+let last = performance.now();
+function sim(dt) {
+  t += dt; st += dt;
+  if (stage < 3 && st > DUR[stage]) { if (stage === 2) showMenu(); else { stage++; st = 0; } }
+  shared.uT.value = t; shared.uDt.value = dt; shared.uStage.value = stage; shared.uST.value = st;
+  shared.uHoverA.value += (hoverTarget - shared.uHoverA.value) * Math.min(1, dt * 5);
+  gpu.compute();
+  if (snow.visible) { for (let i = 0; i < SN; i++) { const v = snV[i]; snPos[i * 3 + 1] -= v[0] * dt * v[2] * .35; snPos[i * 3] += Math.sin(t * .8 + v[1]) * .0006 * v[2]; if (snPos[i * 3 + 1] < -1.05) { snPos[i * 3 + 1] = 1.05; snPos[i * 3] = Math.random() * 2 - 1; } } snGeo.attributes.position.needsUpdate = true; }
+}
+function frame(now) {
+  const dt = Math.min(.033, (now - last) / 1000); last = now;
+  for (let k = 0; k < SPEED; k++) sim(SPEED > 1 ? 1 / 30 : dt);
+  mat.uniforms.tPos.value = gpu.getCurrentRenderTarget(posVar).texture; mat.uniforms.tVel.value = gpu.getCurrentRenderTarget(velVar).texture;
+  mat.uniforms.uT.value = t; mat.uniforms.uFlash.value = stage === 2 ? Math.exp(-Math.pow(st - 1.6, 2) * 6) : 0;
+  composer.render();
+  if (!still) requestAnimationFrame(frame);
+}
+document.fonts.load('900 100px Cinzel').finally(() => {
+  resize(); addEventListener('resize', resize);
+  if (still) { showMenu(); for (let i = 0; i < 240; i++) sim(1 / 60); frame(performance.now()); }
+  else requestAnimationFrame(frame);
+});
+</script>
+</body>
+</html>
