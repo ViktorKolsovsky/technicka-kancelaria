@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technická kancelář – zlatý piesok</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--gold:#FFCB4A;--gold2:#FFE7A0;--ink:#04060F}
+  html,body{margin:0;height:100%;background:var(--ink);color:#EEF0F8;font-family:'Inter Tight',system-ui,sans-serif;overflow:hidden}
+  body{background:radial-gradient(ellipse 70% 60% at 50% 55%,#0b1433 0%,#060a1c 55%,#03040b 100%)}
+  #gl{position:fixed;inset:0;width:100%;height:100%;display:block;pointer-events:none;z-index:0}
+  header{position:fixed;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;padding:22px 36px;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.3em;color:#8D96B8;opacity:0;transition:opacity 1.2s}
+  header a{color:#8D96B8;text-decoration:none}header a:hover{color:var(--gold)}
+  .menu{position:fixed;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:150px 20px 40px;box-sizing:border-box;opacity:0;pointer-events:none;transition:opacity 1.4s}
+  .menu.on,header.on{opacity:1;pointer-events:auto}
+  .kick{font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.55em;color:var(--gold);text-shadow:0 0 18px rgba(255,203,74,.5)}
+  .grid{display:grid;grid-template-columns:repeat(4,150px);gap:34px 46px;justify-content:center}
+  .grid a:nth-child(5){grid-column:1/2;margin-left:98px}
+  @media (max-width:820px){.grid{grid-template-columns:repeat(2,140px)}.grid a:nth-child(5){grid-column:auto;margin-left:0}}
+  .cat{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none;color:#E8EBF6;outline:none}
+  .orb{width:104px;height:104px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,rgba(255,203,74,.10),rgba(8,12,30,.75) 70%);border:1px solid rgba(255,203,74,.28);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+  .orb svg{width:46px;height:46px;stroke:var(--gold);fill:none;stroke-width:1.4;stroke-linejoin:round;filter:drop-shadow(0 0 6px rgba(255,203,74,.55))}
+  .cat:hover .orb,.cat:focus-visible .orb{transform:scale(1.08);border-color:var(--gold);box-shadow:0 0 40px rgba(255,203,74,.35),inset 0 0 24px rgba(255,203,74,.18)}
+  .lbl{font-size:15px;font-weight:500;text-align:center;line-height:1.25}
+  .cnt{white-space:nowrap;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9AA3C6;margin-top:-8px}
+  form{width:min(560px,100%);height:56px;box-sizing:border-box;display:flex;align-items:center;gap:12px;padding:0 8px 0 22px;border-radius:28px;border:1px solid rgba(255,203,74,.35);background:rgba(6,9,24,.75);backdrop-filter:blur(8px)}
+  form input{flex:1;min-width:0;background:transparent;border:0;outline:none;color:#EEF0F8;font-family:'JetBrains Mono',monospace;font-size:15px}
+  form input::placeholder{color:#6F789C}
+  form button{height:40px;padding:0 20px;border:0;border-radius:20px;background:var(--gold);color:#1B1300;font-weight:600;font-size:14px;cursor:pointer;font-family:inherit}
+  form:focus-within{border-color:var(--gold);box-shadow:0 0 30px rgba(255,203,74,.25)}
+  .skip{position:fixed;right:30px;bottom:28px;z-index:4;background:rgba(6,9,24,.6);border:1px solid rgba(255,203,74,.4);color:var(--gold);font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:.2em;padding:12px 18px;border-radius:24px;cursor:pointer;transition:opacity .6s}
+  .skip.off{opacity:0;pointer-events:none}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}
+</script>
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header id="hdr"><a href="index.html">TK · MÖBELIX BRNO</a><span id="total"></span></header>
+<main class="menu" id="menu">
+  <h1 class="sr">Technická kancelář</h1>
+  <span class="kick">VYBER KATEGÓRIU</span>
+  <nav class="grid" id="grid" aria-label="Kategórie"></nav>
+  <form id="f" role="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFCB4A" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <label for="q" class="sr">Hľadať model</label>
+    <input id="q" type="search" placeholder="Zadaj model, napr. ECC63410CB" autocomplete="off">
+    <button type="submit">Hľadať</button>
+  </form>
+</main>
+<button class="skip" id="skip" type="button">PRESKOČIŤ</button>
+
+<script type="module">
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+
+// shortcut: počty natvrdo k 15.12.2026, pri väčšej zmene dát prepísať
+const CATS = [
+  ['Digestoře', 384, 'index.html#/digestory', '<path d="M9 3h6v6M9 9V3M3 15l6-6h6l6 6zM3 15h18"/>'],
+  ['Desky s odsavačem', 115, 'index.html#/vd', '<path d="M3 9h18v6H3zM7 12h10M12 9V5"/>'],
+  ['Lednice', 246, 'index.html#/lednice', '<path d="M6 2h12v20H6zM6 9h12M9 5v2M9 12v3"/>'],
+  ['Varné desky', 444, 'index.html#/varne-desky', '<path d="M3 5h18v14H3z"/><circle cx="8.5" cy="10" r="2"/><circle cx="15.5" cy="10" r="2"/><circle cx="12" cy="15" r="1.6"/>'],
+  ['Trouby', 407, 'index.html#/trouby', '<path d="M3 3h18v18H3zM3 8h18M7 11h10v7H7z"/>'],
+  ['Mikrovlnky', 165, 'index.html#/mikrovlnky', '<path d="M2 5h20v14H2zM5 8h11v8H5zM19 8v2M19 13v3"/>'],
+  ['Myčky', 337, 'index.html#/mycky', '<path d="M4 2h16v20H4zM4 7h16M7 4.5h3"/><circle cx="12" cy="14" r="4"/>']
+];
+const $ = id => document.getElementById(id);
+$('total').textContent = CATS.reduce((s, c) => s + c[1], 0).toLocaleString('sk-SK') + ' MODELOV';
+$('grid').innerHTML = CATS.map(([n, c, h, ic], i) => `<a class="cat" href="${h}" data-i="${i}"><span class="orb"><svg viewBox="0 0 24 24" aria-hidden="true">${ic}</svg></span><span class="lbl">${n}</span><span class="cnt">${c} modelov</span></a>`).join('');
+$('f').addEventListener('submit', e => { e.preventDefault(); const q = $('q').value.trim(); location.href = q ? 'index.html#/hledat/' + encodeURIComponent(q) : 'index.html'; });
+
+const canvas = $('gl');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let renderer;
+try { renderer = new THREE.WebGLRenderer({ canvas, antialias: false, alpha: true, powerPreference: 'high-performance' }); }
+catch (e) { showMenu(); throw e; }
+renderer.setClearColor(0x000000, 0);
+const PR = Math.min(devicePixelRatio, 2);
+renderer.setPixelRatio(PR);
+
+let W = innerWidth, H = innerHeight;
+const scene = new THREE.Scene();
+scene.background = (() => { const c = document.createElement('canvas'); c.width = 512; c.height = 512; const x = c.getContext('2d');
+  const g = x.createRadialGradient(256, 290, 10, 256, 290, 380); g.addColorStop(0, '#0d1a44'); g.addColorStop(.5, '#070d26'); g.addColorStop(1, '#02030a');
+  x.fillStyle = g; x.fillRect(0, 0, 512, 512); for (let i = 0; i < 260; i++) { x.fillStyle = `rgba(200,215,255,${Math.random() * .5})`; x.fillRect(Math.random() * 512, Math.random() * 512, 1, 1); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; })();
+const camera = new THREE.OrthographicCamera(0, W, 0, -H, -10, 10); // x vpravo, y = -px zhora
+
+const N = (W * H < 700000) ? 18000 : 34000;
+const pos = new Float32Array(N * 3), vel = new Float32Array(N * 2), seed = new Float32Array(N), size = new Float32Array(N);
+const tgt = new Float32Array(N * 2), kSpring = new Float32Array(N), delay = new Float32Array(N);
+const orbitA = new Float32Array(N), orbitR = new Float32Array(N), orbitS = new Float32Array(N);
+const role = new Int16Array(N); // -1 = logo, 0..6 = ikona, 7 = prúd
+for (let i = 0; i < N; i++) {
+  seed[i] = Math.random(); size[i] = 1.3 + Math.pow(Math.random(), 3) * 3.2;
+  kSpring[i] = 2.2 + Math.random() * 3.5; delay[i] = Math.random();
+  orbitA[i] = Math.random() * Math.PI * 2; orbitS[i] = (.35 + Math.random() * .9) * (Math.random() < .5 ? 1 : -1) ;
+  orbitR[i] = Math.random();
+}
+
+// --- kopa piesku na začiatku ---
+function heap(i) {
+  const u = (Math.random() + Math.random() + Math.random()) / 3 - .5; // viac v strede
+  const half = Math.min(W * .32, 420), hgt = Math.min(H * .22, 200);
+  const x = W / 2 + u * half * 2.2, top = hgt * Math.pow(Math.max(0, 1 - Math.abs(u) * 2), 1.4);
+  const y = H - 40 - Math.random() * top;
+  pos[i * 3] = x; pos[i * 3 + 1] = -y; pos[i * 3 + 2] = 0;
+}
+for (let i = 0; i < N; i++) heap(i);
+
+// --- body nápisu z textu ---
+function textPoints(txt, fontPx, cx, cy, step) {
+  const c = document.createElement('canvas'), x = c.getContext('2d');
+  x.font = `900 ${fontPx}px Cinzel, serif`;
+  const tw = Math.ceil(x.measureText(txt).width) + 20, th = Math.ceil(fontPx * 1.2);
+  c.width = tw; c.height = th; x.font = `900 ${fontPx}px Cinzel, serif`; x.textBaseline = 'middle'; x.fillStyle = '#fff';
+  x.fillText(txt, 10, th / 2);
+  const d = x.getImageData(0, 0, tw, th).data, pts = [];
+  for (let yy = 0; yy < th; yy += step) for (let xx = 0; xx < tw; xx += step) if (d[(yy * tw + xx) * 4 + 3] > 140) pts.push([cx - tw / 2 + xx, cy - th / 2 + yy]);
+  return pts;
+}
+
+// --- geometria a shader častíc ---
+const geo = new THREE.BufferGeometry();
+geo.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+geo.setAttribute('aSeed', new THREE.BufferAttribute(seed, 1));
+geo.setAttribute('aSize', new THREE.BufferAttribute(size, 1));
+const mat = new THREE.ShaderMaterial({
+  uniforms: { uT: { value: 0 }, uPR: { value: PR }, uGlow: { value: 1 } },
+  vertexShader: `attribute float aSeed; attribute float aSize; uniform float uT; uniform float uPR; varying float vB; varying float vS;
+    void main(){ vS = aSeed; vB = .55 + .45*sin(uT*(2.+aSeed*3.) + aSeed*90.);
+      gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.);
+      gl_PointSize = aSize * uPR * (.85 + .3*vB); }`,
+  fragmentShader: `varying float vB; varying float vS; uniform float uGlow;
+    void main(){ float d = length(gl_PointCoord - .5); float a = smoothstep(.5, .0, d); a *= a;
+      vec3 deep = vec3(1., .42, .03), gold = vec3(1., .68, .14), pale = vec3(1., .88, .52);
+      vec3 c = mix(deep, gold, smoothstep(.0,.6,vS)); c = mix(c, pale, pow(vB, 6.));
+      gl_FragColor = vec4(c * a * (.38 + vB*.55) * uGlow, a); }`,
+  transparent: true, depthWrite: false, blending: THREE.AdditiveBlending
+});
+scene.add(new THREE.Points(geo, mat));
+
+const composer = new EffectComposer(renderer);
+composer.addPass(new RenderPass(scene, camera));
+const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), .75, .5, .12);
+composer.addPass(bloom);
+composer.addPass(new OutputPass());
+
+// --- ciele pre fázy ---
+let bigText = [], smallText = [], centers = [];
+function layoutTargets() {
+  const big = Math.min(W * .36, 300);
+  bigText = textPoints('TZK', big, W / 2, H * .44, W < 900 ? 3 : 2);
+  smallText = textPoints('TZK', 64, W / 2, 84, 2);
+  measureIcons();
+}
+function measureIcons() {
+  centers = [...document.querySelectorAll('.orb')].map(o => { const r = o.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; });
+}
+function assignIntro() { for (let i = 0; i < N; i++) { const p = bigText[(i * 7919) % bigText.length]; tgt[i * 2] = p[0] + (Math.random() - .5) * 1.6; tgt[i * 2 + 1] = p[1] + (Math.random() - .5) * 1.6; } }
+function assignMenu() {
+  for (let i = 0; i < N; i++) {
+    const r = seed[i];
+    role[i] = r < .22 ? -1 : r < .88 ? Math.floor((r - .22) / .66 * 7) : 7;
+    if (role[i] === -1) { const p = smallText[(i * 104729) % smallText.length]; tgt[i * 2] = p[0]; tgt[i * 2 + 1] = p[1]; }
+  }
+}
+
+// --- myš rozrýva piesok ---
+let mx = -9999, my = -9999, hoverIcon = -1;
+addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; });
+addEventListener('pointerleave', () => { mx = my = -9999; });
+document.querySelectorAll('.cat').forEach(a => {
+  a.addEventListener('pointerenter', () => hoverIcon = +a.dataset.i);
+  a.addEventListener('pointerleave', () => hoverIcon = -1);
+  a.addEventListener('focus', () => hoverIcon = +a.dataset.i);
+  a.addEventListener('blur', () => hoverIcon = -1);
+});
+
+function resize() {
+  W = innerWidth; H = innerHeight;
+  renderer.setSize(W, H, false); composer.setSize(W, H);
+  camera.right = W; camera.bottom = -H; camera.updateProjectionMatrix();
+  layoutTargets(); if (phase >= 2) assignMenu(); else assignIntro();
+}
+
+// --- fázy: 0 kopa, 1 formovanie nápisu, 2 menu ---
+let phase = 0, tPhase = 0, t = 0;
+function showMenu() {
+  if (phase === 2) return; phase = 2; tPhase = 0;
+  $('menu').classList.add('on'); $('hdr').classList.add('on'); $('skip').classList.add('off');
+  requestAnimationFrame(() => { measureIcons(); assignMenu(); });
+}
+$('skip').addEventListener('click', showMenu);
+addEventListener('keydown', e => { if (e.key === 'Escape') showMenu(); });
+addEventListener('pointerdown', e => { if (phase < 2 && e.target === document.body) showMenu(); });
+
+let last = performance.now();
+function step(dt) {
+  t += dt; tPhase += dt;
+  if (phase === 0 && tPhase > 1.1) { phase = 1; tPhase = 0; }
+  if (phase === 1 && tPhase > 5.2) showMenu();
+  const hover = hoverIcon, hoverR = 1;
+  for (let i = 0; i < N; i++) {
+    const ix = i * 3, iv = i * 2;
+    let x = pos[ix], y = -pos[ix + 1], vx = vel[iv], vy = vel[iv + 1];
+    let tx, ty, k = kSpring[i], swirl = 0, damp = 3.2;
+    if (phase === 0) { // jemné dýchanie kopy
+      tx = x; ty = y; k = 0; vx += Math.sin(t * 2 + seed[i] * 40) * .6; vy += Math.cos(t * 1.7 + seed[i] * 30) * .3;
+    } else if (phase === 1) {
+      const start = delay[i] * 1.6;
+      if (tPhase < start) { tx = x; ty = y; k = 0; }
+      else { tx = tgt[iv]; ty = tgt[iv + 1]; const life = Math.min(1, (tPhase - start) / 1.6); swirl = (1 - life) * 9; k *= .4 + life * 1.4; }
+      if (tPhase < start + .25 && tPhase > start) vy -= 260 * dt * 60 * .02; // výtrysk hore
+    } else {
+      const r = role[i];
+      if (r === -1) { tx = tgt[iv]; ty = tgt[iv + 1]; k *= 2.2; }
+      else if (r === 7) { // prúd, ktorý obteká celé menu
+        const a = orbitA[i] += orbitS[i] * dt * .25;
+        const cx = W / 2, cy = (centers[2] ? (centers[0][1] + centers[6][1]) / 2 : H / 2);
+        const rx = Math.min(W * .46, 470) * (.92 + orbitR[i] * .16), ry = Math.min(H * .34, 260) * (.9 + orbitR[i] * .2);
+        tx = cx + Math.cos(a) * rx + Math.sin(a * 3 + seed[i] * 6) * 14; ty = cy + Math.sin(a) * ry + Math.cos(a * 2 + seed[i] * 9) * 10;
+        k *= .9;
+      } else {
+        const c = centers[r] || [W / 2, H / 2];
+        const hv = hover === r;
+        const sp = hv ? 3.4 : 1;
+        const a = orbitA[i] += orbitS[i] * dt * 1.25 * sp;
+        const tilt = r * .7 + .3;
+        const base = 58 + orbitR[i] * 26 + (hv ? Math.sin(t * 6 + seed[i] * 20) * 8 : 0);
+        const ox = Math.cos(a) * base, oy = Math.sin(a) * base * .38;
+        tx = c[0] + ox * Math.cos(tilt) - oy * Math.sin(tilt); ty = c[1] + ox * Math.sin(tilt) + oy * Math.cos(tilt);
+        k *= hv ? 3.2 : 2.2;
+      }
+      if (tPhase < 2.5) swirl = (1 - tPhase / 2.5) * 7;
+    }
+    // pružina k cieľu + víriaca zložka
+    const dx = tx - x, dy = ty - y;
+    vx += (dx * k - vx * damp) * dt; vy += (dy * k - vy * damp) * dt;
+    if (swirl) { vx += -dy * swirl * dt * .35; vy += dx * swirl * dt * .35; }
+    // šum vetra
+    const wind = phase === 2 ? 15 : 60; vx += Math.sin(y * .013 + t * 1.3 + seed[i] * 6) * wind * dt; vy += Math.cos(x * .011 + t * 1.1) * wind * .7 * dt;
+    // myš rozvíri zrnká
+    const mdx = x - mx, mdy = y - my, md2 = mdx * mdx + mdy * mdy;
+    if (md2 < 9000) { const f = (1 - md2 / 9000) * 900 * dt; const m = Math.sqrt(md2) + .01; vx += mdx / m * f + -mdy / m * f * .6; vy += mdy / m * f + mdx / m * f * .6; }
+    x += vx * dt; y += vy * dt;
+    pos[ix] = x; pos[ix + 1] = -y; vel[iv] = vx; vel[iv + 1] = vy;
+  }
+  geo.attributes.position.needsUpdate = true;
+}
+
+function frame(now) {
+  const dt = Math.min(.033, (now - last) / 1000); last = now;
+  step(dt);
+  mat.uniforms.uT.value = t;
+  composer.render();
+  if (!still) requestAnimationFrame(frame);
+}
+document.fonts.load('900 100px Cinzel').finally(() => {
+  resize(); addEventListener('resize', resize);
+  if (still) { showMenu(); measureIcons(); assignMenu(); for (let i = 0; i < 400; i++) step(1 / 60); composer.render(); }
+  else { assignIntro(); requestAnimationFrame(frame); }
+});
+</script>
+</body>
+</html>
