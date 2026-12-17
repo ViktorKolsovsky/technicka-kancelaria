@@ -1,0 +1,57 @@
+"""python3 testy/test_aktualizacie.py"""
+import io
+import re
+import sys
+from pathlib import Path
+
+KOREN = Path(__file__).resolve().parent.parent
+sys.path[:0] = [str(KOREN / "nastroje"), str(KOREN / "zdroje")]
+import aktualizuj as a  # noqa: E402
+import bsh  # noqa: E402
+from PIL import Image, ImageDraw  # noqa: E402
+
+RURA = """Serie 4, Vestavná trouba s přídavnou párou, 60 x 60 cm, černá
+HRA334EB1
+Rozměry spotřebiče: .................... 595x594x548 mm
+• rozměry niky (V x Š x H): 585 mm - 595 mm x 560 mm - 568 mm x
+550 mm"""
+DIGESTOR = """Serie 2, Nástěnný odsavač par, 60 cm
+DWB63BC30
+Minimální vzdálenost nad elektrickou varnou deskou: ............550 mm
+Minimální vzdálenost nad plynovou varnou deskou: ............... 650 mm
+Průměr odvětrávacího hrdla: ..... 120 / 150 mm"""
+
+k, d = bsh.zaznam("Bosch", "HRA334EB1", "trouby", RURA, "u")
+assert (k, d["a"], d["b"], d["c"], d["f"]) == ("trouby", 595, 594, 548, {"t": "s", "p": "a"})
+assert d["rows"] == [["Výklenek (v × š × h)", "585–595 × 560–568 × 550"]]
+k, d = bsh.zaznam("Bosch", "DWB63BC30", "digestore", DIGESTOR, "u")
+assert (d["type"], d["gas"], d["electric"], d["ductDiameter"]) == ("kominovy", 65, 55, "Ø 120 / 150 mm")
+# bez jednoznačných údajov záznam nevznikne
+assert bsh.zaznam("Bosch", "HRA334EB1", "trouby", "Vestavná trouba HRA334EB1", "u") is None
+assert bsh.zaznam("Bosch", "DWB63BC30", "digestore", "Nástěnný odsavač par DWB63BC30", "u") is None
+# myčka udáva rozmery v cm
+assert bsh.trojica("rozměry spotřebiče (V x Š x H): 86.5 x 59.8 x 55 cm", r"rozměry spotřebiče \(V x Š x H\)") == ["865", "598", "550"]
+
+
+def najdi(text, model):
+    """Presná zhoda označenia v texte listu, bez siete a PDF."""
+    povodne = a.stiahni, a.precitaj_list
+    a.stiahni, a.precitaj_list = lambda *_: b"%PDF", lambda *_: (text, [])
+    try:
+        return a.najdi_list(bsh, "Bosch", model, None)[0]
+    finally:
+        a.stiahni, a.precitaj_list = povodne
+
+
+assert najdi("BBIM12300X\n", "BBIM12300X")
+assert not najdi("BBIM12300XM\n", "BBIM12300X"), "podobné označenie sa nesmie uznať"
+
+# existujúca hodnota sa neprepíše, prázdna sa doplní
+stary = {"brand": "Bosch", "model": "X", "w": 600, "d": None, "source": "povodny"}
+assert a.dopln(stary, {"w": 592, "d": 522, "source": "novy"}) == (1, [{"pole": "w", "v_databaze": 600, "vyrobca": 592}])
+assert stary == {"brand": "Bosch", "model": "X", "w": 600, "d": 522, "source": "povodny"}
+
+kresba = Image.new("RGB", (1200, 1200), "white")
+ImageDraw.Draw(kresba).rectangle((200, 200, 900, 900), outline="black", width=4)
+assert a.je_vykres(kresba) and not a.je_vykres(Image.new("RGB", (1200, 1200), (90, 90, 90)))
+print("testy v poriadku")

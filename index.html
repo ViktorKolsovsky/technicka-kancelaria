@@ -1110,6 +1110,13 @@ body.edit .vd-add{display:block}
 </div>
 <script src="data/data.js"></script>
 <script>
+(function(){ // počty v menu podľa aktuálnych dát
+  var K={"Digestoře":"digestore","Lednice":"lednice","Trouby":"trouby","Varné desky":"varne-desky","Desky s odsavačem":"varne-desky-odsavac","Myčky":"mycky","Mikrovlnky":"mikrovlnky","Pračky":"pracky","Kávovary":"kavovary","Vinotéky":"vinoteky"};
+  [].forEach.call(document.querySelectorAll("#fw a"),function(a){ var k=K[a.querySelector("b").textContent]; if(k) a.querySelector("small").textContent=TZK_DATA[k].length+" modelů"; });
+  [].forEach.call(document.querySelectorAll(".menu .row.live"),function(r){ var k=K[r.querySelector(".name").getAttribute("data-t")], t=r.querySelector(".tag"); if(k&&!t.children.length) t.textContent=TZK_DATA[k].length+" ZÁZNAMŮ"; });
+})();
+</script>
+<script>
 (function(){
   "use strict";
 
@@ -1213,13 +1220,8 @@ body.edit .vd-add{display:block}
 
 
   // ---- nákresy z priečinka drawings/ (kolega ich dopĺňa bez zásahu do kódu) ----
-  var DR_CACHE = {};
   function slugOf(t){ return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,""); }
-  function drCandidates(m){ var parts=m.split("/").map(function(x){return x.trim();}).filter(Boolean), names=[slugOf(m)];
-    if(parts.length>1) parts.forEach(function(p){ var q=slugOf(p); if(names.indexOf(q)<0) names.push(q); });
-    var out=[]; names.forEach(function(n){ ["webp","png","jpg"].forEach(function(e){ out.push("drawings/"+n+"."+e); }); }); return out; }
-  function drTry(urls,i,cb){ if(i>=urls.length) return cb(null); var im=new Image(); im.onload=function(){cb(urls[i]);}; im.onerror=function(){drTry(urls,i+1,cb);}; im.src=urls[i]; }
-  function drApply(el,url,model){ el.innerHTML='<button type="button" class="drawing-thumb" data-full="'+url+'" aria-label="Zväčšiť nákres '+model+'"><img src="'+url+'" alt="Nákres '+model+'" /></button><div class="drawing-links"><span class="family-tag" style="font-style:normal;">Nákres doplnený kolegom</span></div>'; el.hidden=false; }
+  function drApply(el,urls,model){ el.innerHTML=urls.map(function(url,i){ return '<button type="button" class="drawing-thumb" data-full="'+url+'" aria-label="Zväčšiť nákres '+(i+1)+' – '+model+'"><img src="'+url+'" alt="Nákres '+(i+1)+' – '+model+'" /></button>'; }).join(""); el.hidden=false; }
   function drEdit(el,model){
     var w=document.createElement("div"); w.className="dr-edit";
     w.innerHTML='<label class="dr-add">＋ Pridať / nahradiť nákres<input type="file" accept="image/*" hidden></label><span class="dr-msg"></span>';
@@ -1229,15 +1231,14 @@ body.edit .vd-add{display:block}
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k);
         var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
         c.toBlob(function(b){ var name=slugOf(model)+".webp", a=document.createElement("a"), bu=URL.createObjectURL(b); a.href=bu; a.download=name; document.body.appendChild(a); a.click(); a.remove();
-          drApply(el,bu,model); msg.textContent="Súbor "+name+" sa stiahol — nahraj ho do priečinka drawings."; },"image/webp",.88); };
+          drApply(el,[bu],model); msg.textContent="Súbor "+name+" sa stiahol — nahraj ho do priečinka drawings."; },"image/webp",.88); };
       im.onerror=function(){ msg.textContent="Tento súbor sa nepodarilo načítať."; }; im.src=u; });
   }
   function hydrateDrawings(){
     var ed=document.body.classList.contains("edit");
     [].forEach.call(document.querySelectorAll(".dr-lazy:not([data-done])"),function(el){ el.setAttribute("data-done","1"); var m=el.getAttribute("data-model");
       if(ed) drEdit(el,m);
-      if(DR_CACHE[m]!==undefined){ if(DR_CACHE[m]) drApply(el,DR_CACHE[m],m); return; }
-      drTry(drCandidates(m),0,function(u){ DR_CACHE[m]=u||false; if(u) drApply(el,u,m); }); });
+      var u=TZK_OBRAZKY["digestore"][m]; if(u) drApply(el,u,m); });
   }
 
   function cardHTML(d){
@@ -1604,10 +1605,9 @@ body.edit .vd-add{display:block}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
   var cache={};
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["varne-desky-odsavac"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zväčšiť nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zväčšiť nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1652,10 +1652,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["lednice"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1699,10 +1698,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["varne-desky"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1745,10 +1743,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["trouby"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1790,10 +1787,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["mikrovlnky"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1835,10 +1831,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["mycky"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1880,10 +1875,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["pracky"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1925,10 +1919,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["kavovary"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -1970,10 +1963,9 @@ body.edit .vd-add{display:block}
   function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function slug(t){return String(t).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")}
-  function probe(m,n,cb){ var s=slug(m)+(n>1?"-"+n:""), ex=["webp","png","jpg"], i=0;
-    (function t(){ if(i>=ex.length) return cb(null); var u="drawings/"+s+"."+ex[i++], im=new Image(); im.onload=function(){cb(u)}; im.onerror=t; im.src=u; })(); }
+  function probe(m,n,cb){ cb((TZK_OBRAZKY["vinoteky"][m]||[])[n-1]||null); }
   function loadDr(el){ var m=el.getAttribute("data-m"), box=el.querySelector(".vd-dr"), n=1;
-    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
+    function thumb(u,k){ var b=document.createElement("button"); b.type="button"; b.className="drawing-thumb"; b.setAttribute("data-full",u); b.setAttribute("aria-label","Zvětšit nákres "+k+" – "+m); var im=document.createElement("img"); im.loading="lazy"; im.src=u; im.alt="Nákres "+k+" – "+m; b.appendChild(im); box.appendChild(b); }
     (function next(){ if(n>12) return; probe(m,n,function(u){ if(!u){ el._next=n; return; } thumb(u,n); n++; next(); }); })();
     var inp=el.querySelector("input"); if(inp) inp.addEventListener("change",function(e){ var f=e.target.files[0]; if(!f) return; var im=new Image(), url=URL.createObjectURL(f);
       im.onload=function(){ var k=Math.min(1,1600/Math.max(im.width,im.height)), c=document.createElement("canvas"); c.width=Math.round(im.width*k); c.height=Math.round(im.height*k); var g=c.getContext("2d"); g.fillStyle="#fff"; g.fillRect(0,0,c.width,c.height); g.drawImage(im,0,0,c.width,c.height);
@@ -6038,12 +6030,16 @@ window.addEventListener("hashchange",sync); document.addEventListener("visibilit
   var $=function(i){return document.getElementById(i)};
   function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"")}
   function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]})}
-  function toks(q){ var seen={}, out=[]; String(q).split(/[\s,;]+/).forEach(function(t){ var n=norm(t); if(n.length>=3&&!seen[n]){ seen[n]=1; out.push([t,n]); } }); return out; }
-  function hit(m,t){ var nm=norm(m); return nm.indexOf(t)>=0||(t.length>=6&&nm.length>=5&&t.indexOf(nm)>=0); }
+  function vsade(f){ return CAT.some(function(c){ var M=window[c[0]]; return M&&M.data&&M.data.some(f); }); }
+  // Medzera môže byť súčasť označenia („OP 630 X“) aj oddeľovač modelov, preto sa najprv skúsi celý úsek.
+  function toks(q){ var seen={}, out=[]; function add(t){ var n=norm(t); if(n.length>=3&&!seen[n]){ seen[n]=1; out.push([t,n]); } }
+    String(q).split(/[,;\n]+/).forEach(function(c){ c=c.trim(); var n=norm(c); if(!n) return;
+      if(/\s/.test(c)&&!vsade(function(d){ return norm(d.brand+d.model).indexOf(n)>=0; })) c.split(/\s+/).forEach(add); else add(c); }); return out; }
+  function hit(d,t){ var nm=norm(d.model); return norm(d.brand+d.model).indexOf(t)>=0||(t.length>=6&&nm.length>=5&&t.indexOf(nm)>=0); }
   function run(q){
     var T=toks(q), R=$("srR"), cnt={}, html="", groups=[];
     T.forEach(function(t){ cnt[t[1]]=0; });
-    CAT.forEach(function(c){ var M=window[c[0]]; if(!M||!M.data) return; var L=M.data.filter(function(d){ var ok=false; T.forEach(function(t){ if(hit(d.model,t[1])){ cnt[t[1]]++; ok=true; } }); return ok; });
+    CAT.forEach(function(c){ var M=window[c[0]]; if(!M||!M.data) return; var L=M.data.filter(function(d){ var ok=false; T.forEach(function(t){ if(hit(d,t[1])){ cnt[t[1]]++; ok=true; } }); return ok; });
       if(L.length){ groups.push([c,M,L]); html+='<div class="sgrp"><h2>'+c[1]+'</h2><span>'+L.length+' '+(L.length===1?"model":(L.length<5?"modely":"modelů"))+'</span><a href="'+c[2]+'">celá kategorie →</a></div><div class="grid" data-g="'+c[0]+'">'+L.map(M.card).join("")+'</div>'; } });
     $("srT").innerHTML=T.map(function(t){ return '<span class="stok'+(cnt[t[1]]?"":" miss")+'">'+esc(t[0])+'<i>'+(cnt[t[1]]?cnt[t[1]]+"×":"nenalezeno")+'</i></span>'; }).join("");
     R.innerHTML=T.length?(html||'<p class="shint">Žádný model nenalezen. Zkontroluj zápis, stačí i část označení (např. „DWK81“).</p>'):'<p class="shint">Zadej alespoň jeden model (min. 3 znaky).</p>';

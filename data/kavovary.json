@@ -21,7 +21,7 @@
   ],
   "source": "https://www.electrolux.sk/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/kbc95t/",
   "verify": false,
-  "note": "Katalog Electrolux 2026; rozměry z electrolux.cz. Matná černá."
+  "note": "Rozměry z electrolux.cz. Matná černá."
  },
  {
   "brand": "Electrolux",
@@ -45,7 +45,7 @@
   ],
   "source": "https://www.electrolux.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/kbc85x/",
   "verify": false,
-  "note": "Katalog Electrolux 2026; rozměry z electrolux.cz. Nerez."
+  "note": "Rozměry z electrolux.cz. Nerez."
  },
  {
   "brand": "Gorenje",
@@ -73,7 +73,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/priprava-pokrmu/varice-kavy-a-mlynky-na-kavu/COFF-MAC-CAT-MCIA-CM4G8BG-GOR/p/000000000000744271",
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026."
+  "note": null
  },
  {
   "brand": "Hisense",
@@ -97,7 +97,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026: 59,5 × 45,5 × 40,5 cm. Výklenek převzat z Gorenje CM4G8BG (stejná platforma), ověřit."
+  "note": "Rozměry 59,5 × 45,5 × 40,5 cm. Výklenek převzat z Gorenje CM4G8BG (stejná platforma), ověřit."
  },
  {
   "brand": "Gorenje",
@@ -116,7 +116,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026: 14 × 59,5 × 56 cm. Výklenek neuveden, ověřit."
+  "note": "Rozměry 14 × 59,5 × 56 cm. Výklenek neuveden, ověřit."
  },
  {
   "brand": "Hisense",
@@ -135,7 +135,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026: 59,5 × 14 × 56 cm. Výklenek neuveden, ověřit."
+  "note": "Rozměry 59,5 × 14 × 56 cm. Výklenek neuveden, ověřit."
  },
  {
   "brand": "AEG",
@@ -544,9 +544,9 @@
   "brand": "Siemens",
   "model": "CT718L1B0",
   "has": true,
-  "a": null,
-  "b": null,
-  "c": null,
+  "a": 455,
+  "b": 594,
+  "c": 385,
   "tags": [
    "Kávovar",
    "45 cm"
@@ -1327,5 +1327,125 @@
   "source": "https://www.smeg.com/cz/produkt/CPR915P",
   "verify": true,
   "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Bosch",
+  "model": "CTL7181W0",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 385,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "449 × 558 × 376"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CTL7181W0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CT918L1B0",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 385,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "449 × 558 × 376"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CT918L1B0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CT918L1D0",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 385,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "449 × 558 × 376"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CT918L1D0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CT918L1M0",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 385,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "449 × 558 × 376"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CT918L1M0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BI710D1B1",
+  "has": true,
+  "a": 290,
+  "b": 594,
+  "c": 518,
+  "tags": [
+   "Ohřevná zásuvka",
+   "29 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "290 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BI710D1B1.pdf",
+  "verify": false,
+  "note": null
  }
 ]

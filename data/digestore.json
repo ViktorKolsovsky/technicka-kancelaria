@@ -1602,7 +1602,7 @@
   "gas": 65,
   "electric": 50,
   "ductDiameter": null,
-  "note": "Integrovaná, šířka 52 cm, černá. Max. 610 m³/h, 3 stupně. Odstupy z katalogu Concept (novinka 11/2026). Nákres doplnit.",
+  "note": "Integrovaná, šířka 52 cm, černá. Max. 610 m³/h, 3 stupně. Odstupy od výrobce. Nákres doplnit.",
   "source": null
  },
  {
@@ -1613,7 +1613,7 @@
   "gas": 65,
   "electric": 50,
   "ductDiameter": null,
-  "note": "Integrovaná, šířka 52 cm, nerez. Max. 610 m³/h, 3 stupně. Odstupy z katalogu Concept (novinka 11/2026). Nákres doplnit.",
+  "note": "Integrovaná, šířka 52 cm, nerez. Max. 610 m³/h, 3 stupně. Odstupy od výrobce. Nákres doplnit.",
   "source": null
  },
  {
@@ -1764,7 +1764,7 @@
   "status": "problem",
   "type": "kominovy",
   "ductDiameter": "Ø 150 mm",
-  "note": "Odstupy nie sú v zdroji. Výška a hĺbka chýbajú, uvedená je len šírka 60 cm. Na stránke: nie je skladom. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
+  "note": "Odstupy nie sú v zdroji. Výška a hĺbka chýbajú, uvedená je len šírka 60 cm. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://www.datart.cz/Odsavac-par-MORA-OK-613-X",
   "sourceLabel": "predajca (zdroj)"
  },
@@ -1774,7 +1774,7 @@
   "status": "problem",
   "type": "vysuvny",
   "ductDiameter": "Ø 120 mm",
-  "note": "Rozmery VxŠxH 180 × 598 × 301 mm. Odstupy nie sú v zdroji. Na stránke: nie je skladom a cena 0 Kč, zrejme zástupná hodnota. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
+  "note": "Rozmery VxŠxH 180 × 598 × 301 mm. Odstupy nie sú v zdroji. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://www.datart.cz/Odsavac-par-MORA-OT-631-X.html",
   "sourceLabel": "predajca (zdroj)"
  },
@@ -1784,7 +1784,7 @@
   "status": "problem",
   "type": "kominovy",
   "ductDiameter": "Ø 150 mm",
-  "note": "Rozmery VxŠxH 250 × 600 × 500 mm. Odstupy nie sú v zdroji. Rozmery 25 × 60 × 50 cm sú z katalógu Gorenje 2025 (asko-nabytek.cz, strana 33), nie z Alzy. Alza uvádza len šírku 60 cm, Ø 150 mm a výšku odťahu 54,5 až 87,5 cm. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
+  "note": "Rozmery VxŠxH 250 × 600 × 500 mm. Odstupy nie sú v zdroji. Rozmery 25 × 60 × 50 cm nie sú z Alzy. Alza uvádza len šírku 60 cm, Ø 150 mm a výšku odťahu 54,5 až 87,5 cm. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://www.alza.cz/gorenje-whc623e16x-d5539117.htm",
   "sourceLabel": "predajca (zdroj)"
  },
@@ -2354,7 +2354,7 @@
   "status": "problem",
   "type": "kominovy",
   "ductDiameter": "Ø 150 mm",
-  "note": "Rozmery VxŠxH 710×598×192 mm. Odstupy nie sú na stránke ani v dostupnom zdroji. Návod (manuall.de) sa nepodarilo načítať. Na datart.cz je skladom očakávané 28.12.2026. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
+  "note": "Rozmery VxŠxH 710×598×192 mm. Odstupy nie sú na stránke ani v dostupnom zdroji. Návod (manuall.de) sa nepodarilo načítať. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://www.datart.cz/odsavac-par-whirlpool-whvp-62f-lt-w-bily.html",
   "sourceLabel": "predajca (zdroj)"
  },
@@ -3097,7 +3097,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 678×898×454 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 678×898×454 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -3288,7 +3288,9 @@
   "type": "integrovany",
   "ductDiameter": "Ø 150 mm",
   "note": "Rozmery VxŠxH 340 × 897 × 298 mm. Zdroj neuvádza odstupy od plynovej ani elektrickej dosky. Ø 120 mm redukcia je priložená.",
-  "source": "https://media3.bsh-group.com/Documents/specsheet/de-LU/LJ97BAM60.pdf"
+  "source": "https://media3.bsh-group.com/Documents/specsheet/de-LU/LJ97BAM60.pdf",
+  "gas": 65,
+  "electric": 43
  },
  {
   "brand": "BOSCH",
@@ -3619,7 +3621,7 @@
   "status": "current",
   "type": "kominovy",
   "ductDiameter": "Ø 150 mm",
-  "note": "Údaj z katalógu výrobcu 2022 (kód 40460400), nie z návodu. Odstupy od varnej dosky a rozmery v katalógu nenájdené, null.",
+  "note": "Údaj od výrobcu (kód 40460400), nie z návodu. Odstupy od varnej dosky a rozmery nenájdené.",
   "source": "https://www.teka.com/cs-cz/wp-content/uploads/sites/76/2021/09/TEKA_katalog_2022.pdf"
  },
  {
@@ -3628,7 +3630,7 @@
   "status": "current",
   "type": "kominovy",
   "ductDiameter": "Ø 150 mm",
-  "note": "Údaj z katalógu výrobcu 2022 (kód 40460440), nie z návodu. Odstupy od varnej dosky a rozmery v katalógu nenájdené, null.",
+  "note": "Údaj od výrobcu (kód 40460440), nie z návodu. Odstupy od varnej dosky a rozmery nenájdené.",
   "source": "https://www.teka.com/cs-cz/wp-content/uploads/sites/76/2021/09/TEKA_katalog_2022.pdf"
  },
  {
@@ -3639,7 +3641,7 @@
   "gas": 65,
   "electric": 65,
   "ductDiameter": "Ø 120 mm (min.)",
-  "note": "Údaj z návodu (Faber IN-NOVA Smart X A90, inštalácia, s. 13) v third-party katalógu mcgrp.ru, nie z výrobcu. Manuál uvádza 650 mm medzi varnou doskou a odsávačom bez rozlíšenia plyn/elektrika, preto v oboch poliach. Odťah min. 120 mm. Overiť v originálnom manuáli. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
+  "note": "Údaj z návodu (Faber IN-NOVA Smart X A90, inštalácia, s. 13) na mcgrp.ru, nie z výrobcu. Manuál uvádza 650 mm medzi varnou doskou a odsávačom bez rozlíšenia plyn/elektrika, preto v oboch poliach. Odťah min. 120 mm. Overiť v originálnom manuáli. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://mcgrp.ru/files/viewer/1005422/13",
   "sourceLabel": "návod u predajcu (zdroj)"
  },
@@ -4034,7 +4036,7 @@
   "gas": 75,
   "electric": 65,
   "ductDiameter": "Ø 150 mm (redukce 120)",
-  "note": "Výsuvný 195 × 595 × 280+36 mm, černé sklo. Odstupy z návodu concept.cz. Katalog Concept 0634. ",
+  "note": "Výsuvný 195 × 595 × 280+36 mm, černé sklo. Odstupy z návodu concept.cz.",
   "source": null
  },
  {
@@ -4045,7 +4047,7 @@
   "gas": 75,
   "electric": 65,
   "ductDiameter": "Ø 150 mm (redukce 120)",
-  "note": "Výsuvný 195 × 595 × 280+36 mm, bílé sklo. Odstupy z návodu concept.cz. Katalog Concept 0634. ",
+  "note": "Výsuvný 195 × 595 × 280+36 mm, bílé sklo. Odstupy z návodu concept.cz.",
   "source": null
  },
  {
@@ -4056,7 +4058,7 @@
   "gas": 75,
   "electric": 65,
   "ductDiameter": "Ø 120 mm",
-  "note": "Podstavný 82 × 595 × 336+154 mm, nerez. Odstupy z návodu concept.cz. Katalog Concept 0634. ",
+  "note": "Podstavný 82 × 595 × 336+154 mm, nerez. Odstupy z návodu concept.cz.",
   "source": null
  },
  {
@@ -4067,7 +4069,7 @@
   "gas": 75,
   "electric": 65,
   "ductDiameter": "Ø 120 mm",
-  "note": "Podstavný šířka 50 cm, výška 82 mm. Odstupy převzaty z OPP1260 (stejná řada), ověřit. Katalog Concept 0634. ",
+  "note": "Podstavný šířka 50 cm, výška 82 mm. Odstupy převzaty z OPP1260 (stejná řada), ověřit.",
   "source": null
  },
  {
@@ -4320,7 +4322,9 @@
   "type": "kominovy",
   "ductDiameter": "Ø 120 mm / Ø 150 mm",
   "note": "Rozmery VxŠxH 969–1239 × 890 × 263 mm. Technický list výrobcu neuvádza odstupy od varnej dosky. Výška 969–1239 mm pri odsávaní, 480 mm bez komína v recirkulácii. Typ 'Wandmontage' zaradený ako komínový.",
-  "source": "https://media3.bsh-group.com/Documents/specsheet/de-LU/LC97FVW60S.pdf"
+  "source": "https://media3.bsh-group.com/Documents/specsheet/de-LU/LC97FVW60S.pdf",
+  "gas": 65,
+  "electric": 45
  },
  {
   "brand": "SIEMENS",
@@ -4330,7 +4334,7 @@
   "gas": 65,
   "electric": 65,
   "ductDiameter": "Ø 150 mm",
-  "note": "Z technického katalógu Siemens 2026/2027: '≥650' bez rozlíšenia plyn/elektrika, daná do oboch polí. Rozmery v katalógu nečitateľné.",
+  "note": "Údaj Siemens: '≥650' bez rozlíšenia plyn/elektrika, daná do oboch polí. Rozmery nečitateľné.",
   "source": "https://media3.bsh-group.com/Documents/29464976_Technicka-data-vestavne-spotrebice-siemens-2026-2027.pdf"
  },
  {
@@ -4341,7 +4345,7 @@
   "gas": 65,
   "electric": 50,
   "ductDiameter": "Ø 150 mm",
-  "note": "Z technického katalógu Siemens 2026/2027. Legenda výkresu je čiastočne nečitateľná (hodnoty ≥650 a ≥500 odčítané podľa poradia). Overiť na oficiálnom výkrese.",
+  "note": "Legenda výkresu je čiastočne nečitateľná (hodnoty ≥650 a ≥500 odčítané podľa poradia). Overiť na oficiálnom výkrese.",
   "source": "https://media3.bsh-group.com/Documents/29464976_Technicka-data-vestavne-spotrebice-siemens-2026-2027.pdf"
  },
  {
@@ -4351,8 +4355,9 @@
   "type": "kominovy",
   "gas": 65,
   "electric": 45,
-  "note": "Šikmý komínový 80 cm, výška 753–996 mm (odtah). Odstupy z technického výkresu BSH: elektro min. 450, plyn min. 650 mm. Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy).",
-  "source": null
+  "note": "Šikmý komínový 80 cm, výška 753–996 mm (odtah). Odstupy z technického výkresu BSH: elektro min. 450, plyn min. 650 mm. Rozměry z BSH (siemens-home / technické nákresy).",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC87KFN60.pdf",
+  "ductDiameter": "Ø 150 mm"
  },
  {
   "brand": "DIETER KNOLL",
@@ -4362,7 +4367,7 @@
   "gas": 65,
   "electric": 50,
   "ductDiameter": "Ø 150 mm (120)",
-  "note": "Komínový 60 cm, výška 678–1180 mm, hloubka 450 mm. Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy.",
+  "note": "Komínový 60 cm, výška 678–1180 mm, hloubka 450 mm.",
   "source": null
  },
  {
@@ -4373,7 +4378,7 @@
   "gas": 55,
   "electric": 50,
   "ductDiameter": "Ø 150 mm",
-  "note": "Šikmý 60 cm, výška 543–953 mm. Odstupy dle výkresu PSGBCH220DE0000K (plyn 545?). Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy.",
+  "note": "Šikmý 60 cm, výška 543–953 mm. Odstupy dle výkresu PSGBCH220DE0000K (plyn 545?).",
   "source": null
  },
  {
@@ -4384,7 +4389,7 @@
   "gas": 65,
   "electric": 45,
   "ductDiameter": "Ø 150 mm",
-  "note": "Vestavný (flachschirm) 598 × 280 mm, výška 395 mm. Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy.",
+  "note": "Vestavný (flachschirm) 598 × 280 mm, výška 395 mm.",
   "source": null
  },
  {
@@ -4395,7 +4400,7 @@
   "gas": 65,
   "electric": 45,
   "ductDiameter": "Ø 150 mm",
-  "note": "Vestavný 598 × 280 mm, výška 395 mm, nerez. Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy.",
+  "note": "Vestavný 598 × 280 mm, výška 395 mm, nerez.",
   "source": null
  },
  {
@@ -4403,7 +4408,7 @@
   "model": "DK5HV471Y",
   "status": "current",
   "type": "kominovy",
-  "note": "Šikmý 55 cm. Odstupy ověřit. Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy.",
+  "note": "Šikmý 55 cm. Odstupy ověřit.",
   "source": null
  },
  {
@@ -4411,7 +4416,7 @@
   "model": "KHA530TMFSA",
   "status": "current",
   "type": "kominovy",
-  "note": "Šířka 60 cm, výška 536–1010 mm, hloubka 296 mm. Katalog Mican 01/2026. Odstupy neuvedeny.",
+  "note": "Šířka 60 cm, výška 536–1010 mm, hloubka 296 mm. Odstupy neuvedeny.",
   "source": null
  },
  {
@@ -4419,7 +4424,7 @@
   "model": "THA300TMFSA",
   "status": "current",
   "type": "vysuvny",
-  "note": "Výsuvný 176 × 600 × 280 mm. Katalog Mican 01/2026. Odstupy neuvedeny.",
+  "note": "Výsuvný 176 × 600 × 280 mm. Odstupy neuvedeny.",
   "source": null
  },
  {
@@ -4645,7 +4650,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 950×598×410 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 950×598×410 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -4656,7 +4661,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 950×898×417 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 950×898×417 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -4667,7 +4672,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 330×600×308 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 330×600×308 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -4678,7 +4683,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 330×900×308 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 330×900×308 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -4689,7 +4694,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 645×598×450 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 645×598×450 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -4755,7 +4760,7 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 735×898×455 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 735×898×455 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
  },
  {
@@ -4766,7 +4771,511 @@
   "gas": null,
   "electric": null,
   "ductDiameter": null,
-  "note": "Rozmery VxŠxH 850×898×606 mm. Údaje z cenníka AEG/Electrolux CZ/SK 12/2026. Odstupy od varnej dosky treba doplniť z návodu.",
+  "note": "Rozmery VxŠxH 850×898×606 mm. Odstupy od varnej dosky treba doplniť z návodu.",
   "source": null
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWB63BC30",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 598 × 500 mm; recirkulácia 803–1080 × 598 × 500 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWB63BC30.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWB63BC60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 598 × 500 mm; recirkulácia 803–1080 × 598 × 500 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWB63BC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWB65CC30",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: odťah 635–895 × 598 × 2 mm; recirkulácia 803–1080 × 598 × 500 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWB65CC30.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWB67DN60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 598 × 500 mm; recirkulácia 803–1080 × 598 × 500 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWB67DN60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWB95CC60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 898 × 500 mm; recirkulácia 803–1080 × 898 × 500 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWB95CC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWB97DN60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: odťah 635–895 × 898 × 500 mm; recirkulácia 803–1080 × 898 × 500 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWB97DN60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWK65DF61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 741–956 × 590 × 2 mm; recirkulácia 776–991 × 590 × 399 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWK65DF61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWK65DFA1",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 741–956 × 590 × 399 mm; recirkulácia 776–991 × 590 × 399 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWK65DFA1.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWK67PN61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 766–981 × 590 × 433 mm; recirkulácia 800–1016 × 590 × 433 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWK67PN61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWK85DF61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 741–956 × 790 × 2 mm; recirkulácia 776–991 × 790 × 399 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWK85DF61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWK87PN61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 766–981 × 790 × 433 mm; recirkulácia 800–1016 × 790 × 433 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWK87PN61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DWK91LT60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: odťah 855–1098 × 890 × 447 mm; recirkulácia 892–1185 × 890 × 447 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWK91LT60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DRC97AQ50",
+  "status": "current",
+  "type": "stropny",
+  "gas": 65,
+  "electric": 65,
+  "ductDiameter": "Ø 150 mm",
+  "note": "Výrez 299 × 888 × 487 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DRC97AQ50.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DRC99PS20",
+  "status": "current",
+  "type": "stropny",
+  "gas": 65,
+  "electric": 65,
+  "ductDiameter": "Ø 150 mm",
+  "note": "Výrez 299 × 888 × 487 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DRC99PS20.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DBB85CC60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: rozmery 340 × 798 × 298 mm. Výrez 340 × 760 × 300 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DBB85CC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DBB87DP60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: rozmery 340 × 798 × 298 mm. Výrez 340 × 760 × 300 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DBB87DP60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DFL064W54",
+  "status": "current",
+  "type": "vysuvny",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 203 × 598 × 290 mm. Výrez 162 × 526 × 290 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DFL064W54.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DFM064W55",
+  "status": "current",
+  "type": "vysuvny",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 203 × 598 × 290 mm. Výrez 162 × 526 × 290 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DFM064W55.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DFR097A52",
+  "status": "current",
+  "type": "vysuvny",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 426 × 898 × 290 mm. Výrez 385 × 524 × 290 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DFR097A52.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "BOSCH",
+  "model": "DLN56AC60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 50,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 345 × 520 × 282 mm; recirkulácia 345 × 520 × 282 mm. Výrez 345 × 496 × 264 mm.",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DLN56AC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC65BCC60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 598 × 500 mm; recirkulácia 803–1080 × 598 × 500 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC65BCC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC67BDN60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: odťah 635–895 × 598 × 500 mm; recirkulácia 803–1080 × 598 × 500 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC67BDN60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC95BCC60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 898 × 500 mm; recirkulácia 803–1080 × 898 × 500 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC95BCC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC97BDN60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: odťah 635–895 × 898 × 500 mm; recirkulácia 803–1080 × 898 × 500 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC97BDN60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC97BDN65",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 635–895 × 898 × 500 mm; recirkulácia 803–1080 × 898 × 500 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC97BDN65.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC65KDF61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 741–956 × 590 × 399 mm; recirkulácia 776–991 × 590 × 399 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC65KDF61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC65KDF6K",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 741–956 × 590 × 399 mm; recirkulácia 776–991 × 590 × 399 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC65KDF6K.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC67KCN61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 766–981 × 590 × 433 mm; recirkulácia 800–1016 × 590 × 433 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC67KCN61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC85KDF61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 741–956 × 790 × 399 mm; recirkulácia 776–991 × 790 × 399 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC85KDF61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC87KCN61",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: odťah 766–981 × 790 × 433 mm; recirkulácia 800–1016 × 790 × 433 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC87KCN61.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC87KCNB5",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 766–981 × 790 × 433 mm; recirkulácia 800–1016 × 790 × 433 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC87KCNB5.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LC91KLT60",
+  "status": "current",
+  "type": "kominovy",
+  "gas": 65,
+  "electric": 45,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: odťah 855–1098 × 890 × 447 mm; recirkulácia 892–1185 × 890 × 447 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LC91KLT60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LD88WMM65",
+  "status": "current",
+  "type": "pracovna",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 709 × 792 × 140 mm. Výrez 703 × 781 × 123 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LD88WMM65.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LD88WMM66",
+  "status": "current",
+  "type": "pracovna",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 709 × 812 × 140 mm. Výrez 703 × 781 × 123 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LD88WMM66.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LD98WMM65",
+  "status": "current",
+  "type": "pracovna",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 709 × 892 × 140 mm. Výrez 703 × 854 × 123 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LD98WMM65.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LF97BCP50",
+  "status": "current",
+  "type": "stropny",
+  "gas": 65,
+  "electric": 55,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: odťah 744–924 × 898 × 600 mm; recirkulácia 744–1044 × 898 × 600 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LF97BCP50.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LJ65BCC60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 340 × 598 × 298 mm. Výrez 340 × 560 × 300 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LJ65BCC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LJ67BDP60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: rozmery 340 × 598 × 298 mm. Výrez 340 × 560 × 300 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LJ67BDP60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LJ85BCC60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 340 × 798 × 298 mm. Výrez 340 × 760 × 300 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LJ85BCC60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LJ97BDP60",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 / 120 mm",
+  "note": "VxŠxH: rozmery 340 × 898 × 298 mm. Výrez 340 × 860 × 300 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LJ97BDP60.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LJ97BDP65",
+  "status": "current",
+  "type": "integrovany",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 120 / 150 mm",
+  "note": "VxŠxH: rozmery 340 × 898 × 298 mm. Výrez 340 × 860 × 300 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LJ97BDP65.pdf",
+  "sourceLabel": "technický list"
+ },
+ {
+  "brand": "SIEMENS",
+  "model": "LI63LB526",
+  "status": "current",
+  "type": "vysuvny",
+  "gas": 65,
+  "electric": 43,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: rozmery 203 × 598 × 290 mm. Výrez 162 × 526 × 290 mm.",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LI63LB526.pdf",
+  "sourceLabel": "technický list"
  }
 ]

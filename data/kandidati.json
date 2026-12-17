@@ -1,0 +1,447 @@
+[
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "DFL 74860"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "DFL44800"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "DW70H73WCI0U1"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "GSV45DM"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "KHGB9400L"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "ULTRA16BWIFI"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "WH8IA15AM3TUS0"
+ },
+ {
+  "typ": "chyba-znacka",
+  "kategoria": "mycky",
+  "model": "WH8IPB14AM6L0"
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "CONCEPT",
+  "zaznamy": [
+   {
+    "kategoria": "digestore",
+    "model": "OPK5460ssN / OPK5460dsN"
+   },
+   {
+    "kategoria": "digestore",
+    "model": "OPK5460ssN"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "IKEA",
+  "zaznamy": [
+   {
+    "kategoria": "digestore",
+    "model": "LAGAN digestoř"
+   },
+   {
+    "kategoria": "digestore",
+    "model": "LAGAN digestoř"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "CANDY",
+  "zaznamy": [
+   {
+    "kategoria": "digestore",
+    "model": "CBT625/2W/1 / CBT625/2X/1"
+   },
+   {
+    "kategoria": "digestore",
+    "model": "CBT625/2X/1 / CBT625/2W/1"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "AEG",
+  "zaznamy": [
+   {
+    "kategoria": "lednice",
+    "model": "AWS4020B5B"
+   },
+   {
+    "kategoria": "vinoteky",
+    "model": "AWS4020B5B"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "ELECTROLUX",
+  "zaznamy": [
+   {
+    "kategoria": "lednice",
+    "model": "EWS4052B5B"
+   },
+   {
+    "kategoria": "vinoteky",
+    "model": "EWS4052B5B"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "AEG",
+  "zaznamy": [
+   {
+    "kategoria": "lednice",
+    "model": "AWS4052B5B"
+   },
+   {
+    "kategoria": "vinoteky",
+    "model": "AWS4052B5B"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "ELECTROLUX",
+  "zaznamy": [
+   {
+    "kategoria": "lednice",
+    "model": "KBW6X"
+   },
+   {
+    "kategoria": "vinoteky",
+    "model": "KBW6X"
+   }
+  ]
+ },
+ {
+  "typ": "duplicita",
+  "znacka": "ELECTROLUX",
+  "zaznamy": [
+   {
+    "kategoria": "lednice",
+    "model": "EWS4020B5B"
+   },
+   {
+    "kategoria": "vinoteky",
+    "model": "EWS4020B5B"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hn678g4s6-2.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HN678G4S6"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hn678g4s6-3.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HN678G4S6"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hn678g4s6-4.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HN678G4S6"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hn678g4s6.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HN678G4S6"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hs658gxs7-2.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HS658GXS7"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hs658gxs7-3.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HS658GXS7"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hs658gxs7-4.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HS658GXS7"
+   }
+  ]
+ },
+ {
+  "typ": "chybny-subor",
+  "subor": "drawings/hs658gxs7.webp",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Siemens",
+    "model": "HS658GXS7"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Bosch",
+  "model": "DWP94BC50",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DWP94BC50.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "podvesny",
+    "vyrobca": "kominovy"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Bosch",
+  "model": "DBB65CC60",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DBB65CC60.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "kominovy",
+    "vyrobca": "integrovany"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Bosch",
+  "model": "DBB67DP60",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/DBB67DP60.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "kominovy",
+    "vyrobca": "integrovany"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Bosch",
+  "model": "PKF375FP1E",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKF375FP1E.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "indukce",
+    "vyrobca": "sklokeramika"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Bosch",
+  "model": "PKN631FP2E",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKN631FP2E.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "indukce",
+    "vyrobca": "sklokeramika"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Bosch",
+  "model": "PKN675DP1D",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKN675DP1D.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "indukce",
+    "vyrobca": "sklokeramika"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Bosch",
+  "model": "PRP6A6D70",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PRP6A6D70.pdf",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "sklokeramika",
+    "vyrobca": "plyn"
+   }
+  ]
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Bosch",
+  "model": "SMD8YCX04E",
+  "kategoria": "mycky",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMD8YCX04E.pdf",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Bosch",
+  "model": "BIC510NB0",
+  "kategoria": "kavovary",
+  "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BIC510NB0.pdf",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Siemens",
+  "model": "LR97CBS20",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LR97CBS20.pdf",
+  "hodnoty": [
+   {
+    "pole": "electric",
+    "v_databaze": 50,
+    "vyrobca": 65
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "lednice",
+  "znacka": "Siemens",
+  "model": "KI86NVFE0",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86NVFE0.pdf",
+  "hodnoty": [
+   {
+    "pole": "w",
+    "v_databaze": 558,
+    "vyrobca": 541
+   },
+   {
+    "pole": "d",
+    "v_databaze": 545,
+    "vyrobca": 548
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Siemens",
+  "model": "EP6A6HI10",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EP6A6HI10.pdf",
+  "hodnoty": [
+   {
+    "pole": "h",
+    "v_databaze": 54,
+    "vyrobca": 45
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Siemens",
+  "model": "EP7A6SB20",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EP7A6SB20.pdf",
+  "hodnoty": [
+   {
+    "pole": "h",
+    "v_databaze": 58,
+    "vyrobca": 45
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "varne-desky",
+  "znacka": "Siemens",
+  "model": "ED65KHSB1E",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED65KHSB1E.pdf",
+  "hodnoty": [
+   {
+    "pole": "kw",
+    "v_databaze": 7.4,
+    "vyrobca": 6.9
+   }
+  ]
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Siemens",
+  "model": "BI910C1B1",
+  "kategoria": "kavovary",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BI910C1B1.pdf",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Siemens",
+  "model": "BI910C1M1",
+  "kategoria": "kavovary",
+  "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BI910C1M1.pdf",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ }
+]

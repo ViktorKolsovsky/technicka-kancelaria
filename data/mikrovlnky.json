@@ -70,7 +70,7 @@
   ],
   "source": "https://www.rdo.co.uk/products/aeg-built-in-microwave-mbb1756sem-black-stainless-steel",
   "verify": true,
-  "note": "Predajca RDO (Built-in / built-under). Stránka uvádza dočasne nie je skladom, možná objednávka. Výrobcovú stránku sa pre tento model nepodarilo načítať."
+  "note": "Predajca RDO (Built-in / built-under). Výrobcovú stránku sa pre tento model nepodarilo načítať."
  },
  {
   "brand": "AEG",
@@ -274,7 +274,7 @@
   ],
   "source": "https://www.planeo.cz/amica-ammb25e3sgb",
   "verify": true,
-  "note": "Predajca Planeo: vestavná, gril 1000 W, Combi-Grill, horkovzdušný režim nie je. Výklenok 38×56×55 bez jednotiek v zdroji, prevedené na mm. Skladom 3 ks."
+  "note": "Predajca Planeo: vestavná, gril 1000 W, Combi-Grill, horkovzdušný režim nie je. Výklenok 38×56×55 bez jednotiek v zdroji, prevedené na mm."
  },
  {
   "brand": "Amica",
@@ -395,7 +395,7 @@
   ],
   "source": "https://www.alza.cz/amica-tmi-25-cxw-d5625983.htm",
   "verify": true,
-  "note": "Údaje z alza.cz (vestavná, gril 1000 W, skladom 2 ks). Nie z výrobcu, výklenok nie je uvedený."
+  "note": "Údaje z alza.cz (vestavná, gril 1000 W). Nie z výrobcu, výklenok nie je uvedený."
  },
  {
   "brand": "Baumatic",
@@ -1202,7 +1202,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "Amica",
@@ -1341,7 +1341,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL524MW0.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -1787,7 +1787,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+  "note": null
  },
  {
   "brand": "Electrolux",
@@ -1815,7 +1815,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+  "note": null
  },
  {
   "brand": "Electrolux",
@@ -2418,7 +2418,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BE732L1B1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2437,7 +2437,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF425LMB0.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2470,7 +2470,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF634LGS1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2489,7 +2489,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF722R1B1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2508,7 +2508,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF922R1B1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2527,7 +2527,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CE732GXB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2546,7 +2546,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CE932GXB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2565,7 +2565,7 @@
    "t": "v"
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CO565AGS0.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2858,7 +2858,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -2883,7 +2883,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -2908,7 +2908,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -2933,7 +2933,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -2958,7 +2958,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -2983,7 +2983,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -3008,7 +3008,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -3033,7 +3033,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Volně stojící",
    "Gril"
@@ -3058,7 +3058,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná"
   ],
@@ -3082,7 +3082,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná"
   ],
@@ -3106,7 +3106,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná"
   ],
@@ -3130,7 +3130,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná"
   ],
@@ -3154,7 +3154,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Volně stojící",
    "Gril"
@@ -3179,7 +3179,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -3204,7 +3204,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -3229,7 +3229,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -3254,7 +3254,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná",
    "Gril"
@@ -3279,7 +3279,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná"
   ],
@@ -3303,7 +3303,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Vestavná"
   ],
@@ -3448,7 +3448,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). 34 l, výklopná dvířka, návod concept.cz. Instalace min. 85 cm nad podlahou.",
+  "note": "34 l, výklopná dvířka, návod concept.cz. Instalace min. 85 cm nad podlahou.",
   "brand": "Concept"
  },
  {
@@ -3473,7 +3473,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -3498,7 +3498,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -3523,7 +3523,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -3548,7 +3548,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -3573,7 +3573,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -3598,7 +3598,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -3618,7 +3618,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
+  "note": "Rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
  },
  {
   "brand": "Gorenje",
@@ -3638,7 +3638,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
+  "note": "Rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
  },
  {
   "brand": "Gorenje",
@@ -3657,7 +3657,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
+  "note": "Rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
  },
  {
   "brand": "Hisense",
@@ -3676,7 +3676,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. 25 l, invertor."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. 25 l, invertor."
  },
  {
   "brand": "Mican",
@@ -3705,7 +3705,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Mican 01/2026. Výklenek dle nákresu od užívateľa 12/2026. 17 l."
+  "note": "Výklenek dle nákresu od užívateľa 12/2026. 17 l."
  },
  {
   "brand": "Dieter Knoll",
@@ -3730,7 +3730,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. 20 l. Výkres PSGBMC230DE00001, ověřit."
+  "note": "20 l. Výkres PSGBMC230DE00001, ověřit."
  },
  {
   "brand": "Dieter Knoll",
@@ -3750,7 +3750,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. 42 l, kompaktní 45 cm. Rozměry ověřit."
+  "note": "42 l, kompaktní 45 cm. Rozměry ověřit."
  },
  {
   "brand": "Mora",
@@ -3775,7 +3775,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). 25 l, černá."
+  "note": "25 l, černá."
  },
  {
   "brand": "Mora",
@@ -3800,7 +3800,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). 25 l, dotykové ovládání."
+  "note": "25 l, dotykové ovládání."
  },
  {
   "brand": "Bosch",
@@ -3831,8 +3831,390 @@
     "315 mm + čelo 20 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BE623LMB3.pdf",
   "verify": false,
   "note": "Nákres od užívateľa 12/2026. Zadní stěna výklenku volná."
+ },
+ {
+  "brand": "Bosch",
+  "model": "FFL023MS2",
+  "has": true,
+  "a": 260,
+  "b": 442,
+  "c": 345,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "g": "n",
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/FFL023MS2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BEL554MB2",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 388,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BEL554MB2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL520MS0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL520MS0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL520MW0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL520MW0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL523MB1F",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL523MB1F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL524MB0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL524MB0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL623MB4",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 335,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 320"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL623MB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL623MS3",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 335,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 320"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL623MS3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL7221B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFL7221B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFR7221B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/BFR7221B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BE623LMB3",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 335,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 320"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BE623LMB3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BE732R1B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BE732R1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF520LMA1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF520LMA1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF525LMB1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF525LMB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF722L1B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF722L1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF922L1B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF922L1B1.pdf",
+  "verify": false,
+  "note": null
  }
 ]

@@ -1,0 +1,50 @@
+# Spúšťa sa len ručne: GitHub → Actions → Aktualizácia databázy → Run workflow. Nemá časový plán.
+name: Aktualizácia databázy
+on:
+  workflow_dispatch:
+    inputs:
+      vyrobca:
+        description: Výrobca
+        type: choice
+        options: [vsetci, Bosch, Siemens]
+      kategoria:
+        description: Kategória
+        type: choice
+        options: [vsetky, digestore, varne-desky-odsavac, lednice, varne-desky, trouby, mikrovlnky, mycky, pracky, kavovary, vinoteky]
+      uloha:
+        description: Čo vyhľadať
+        type: choice
+        options: [vsetko, modely, vykresy, udaje]
+      znova:
+        description: Skontrolovať aj už skontrolované modely
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+concurrency: databaza
+jobs:
+  aktualizuj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils && pip install pillow
+      - run: python3 testy/test_aktualizacie.py
+      - name: Vyhľadať
+        env:
+          VYROBCA: ${{ inputs.vyrobca }}
+          KATEGORIA: ${{ inputs.kategoria }}
+          ULOHA: ${{ inputs.uloha }}
+          ZNOVA: ${{ inputs.znova && '--znova' || '' }}
+        run: python3 -u nastroje/aktualizuj.py --vyrobca "$VYROBCA" --kategoria "$KATEGORIA" --uloha "$ULOHA" $ZNOVA | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: python3 nastroje/kontrola.py
+      - name: Uložiť
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data drawings
+          git diff --cached --quiet && exit 0
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Aktualizácia databázy: $(ls -t data/reporty | head -1)"
+          git push
+          # Zápis z Actions sám stránku nezverejní.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"

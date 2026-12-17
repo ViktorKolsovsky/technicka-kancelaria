@@ -755,11 +755,11 @@
     "655–765 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMH4ECX27E.pdf",
   "verify": false,
   "note": "Typ odvozen z označení modelu. Značka doplněna podle označení modelu. Doplněno z nákresu výrobce.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Bosch",
@@ -791,11 +791,11 @@
     "655–765 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMH4EVX00E.pdf",
   "verify": false,
   "note": "Typ odvozen z označení modelu. Značka doplněna podle označení modelu. Doplněno z nákresu výrobce.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Bosch",
@@ -831,11 +831,11 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4EVX08E.pdf",
   "verify": false,
   "note": "Typ odvozen z označení modelu. Značka doplněna podle označení modelu. Doplněno z nákresu výrobce.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -867,11 +867,11 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN87YX01CE.pdf",
   "verify": false,
   "note": "Typ odvozen z označení modelu. Značka doplněna podle označení modelu. Doplněno z nákresu výrobce.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "",
@@ -1734,7 +1734,7 @@
   "rows": [
    [
     "Výklenek (v × š × h)",
-    "820-900 x 600 x min. 560 (katalog AEG 2026/27)"
+    "820-900 x 600 x min. 560"
    ]
   ],
   "source": null,
@@ -1762,7 +1762,7 @@
   "rows": [
    [
     "Výklenek (v × š × h)",
-    "820-900 x 600 x min. 560 (katalog AEG 2026/27)"
+    "820-900 x 600 x min. 560"
    ],
    [
     "Výška dvířek",
@@ -2543,7 +2543,7 @@
     "705–815 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SBH4HVX14E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce.",
   "typ": "Plně integrovaná",
@@ -2579,7 +2579,7 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMD8TCX04E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "Plně integrovaná",
@@ -2611,7 +2611,7 @@
     "655–725 mm (ovládací panel 114 mm)"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI4EVS04E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "S panelem",
@@ -2643,7 +2643,7 @@
     "655–725 mm (ovládací panel 114 mm)"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI4HVS14E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "S panelem",
@@ -2675,7 +2675,7 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV25AX00E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "Plně integrovaná",
@@ -2707,7 +2707,7 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV2HVX06E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "Plně integrovaná",
@@ -2739,7 +2739,7 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV2ITX16E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "Plně integrovaná",
@@ -3043,7 +3043,7 @@
     "655–725 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4HVX37E.pdf",
   "verify": false,
   "note": "Doplněno z nákresu výrobce (dodal uživatel).",
   "typ": "Plně integrovaná",
@@ -4889,7 +4889,7 @@
   "rows": [],
   "source": "https://www.alza.cz/guzzanti-gz-8704-d4954570.htm",
   "verify": true,
-  "note": "",
+  "note": null,
   "typ": "S panelem",
   "stav": "Aktuální model"
  },
@@ -5732,7 +5732,7 @@
   "verify": false,
   "note": "Technický list (švédska verzia, údaje v cm prepočítané na mm). Typ uvedený len ako vestavná (Inbyggda), bez presného typu panelu. Niche, sokel ani elektrické údaje nie sú uvedené. Spotreba 9 l vody na eko program, 0,747 kWh.",
   "typ": "S panelem",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5764,7 +5764,7 @@
   "verify": false,
   "note": "Nemecký technický list. Ovládací panel Klartext-Bedienblende (viditeľný pás na dverách), vyvodené z textu. Spotreba 9,0 l vody a 65 kWh na 100 cyklov (Eco 50 °C).",
   "typ": "S panelem",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5796,7 +5796,7 @@
   "verify": false,
   "note": "Český technický list. Stránka uvádza súčasne vestavný aj částečně vestavný typ, zvolený je částečne vestavný. Dotykové ovládanie čierne, typ panelu nie je explicitne uvedený. Spotreba 9,0 l vody a 54 kWh na 100 cyklov.",
   "typ": "S panelem",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5828,7 +5828,7 @@
   "verify": false,
   "note": "Český technický list. Dotykové ovládanie čierne, typ panelu nie je explicitne uvedený. Spotreba 9,0 l vody a 65 kWh na 100 cyklov.",
   "typ": "S panelem",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5860,7 +5860,7 @@
   "verify": true,
   "note": "Údaje z obchodu (alza.sk), nie z výrobcu. Stránka uvádza 'built-in and with panel', dverový panel nie je súčasťou dodávky, preto typ montáže nie je istý. Niche nie je uvedená. Typ odvozen z označení modelu.",
   "typ": "S panelem",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5924,7 +5924,7 @@
   "verify": false,
   "note": "Český technický list. Ovládanie tlačidlami hore. Spotreba 9,0 l vody a 54 kWh na 100 cyklov (Eco 50 °C).",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5956,7 +5956,7 @@
   "verify": true,
   "note": "Návod na inštaláciu (holandský, hostený u predajcu, nie priamo u výrobcu). Typ 'Inbouw' bez presnej špecifikácie plne/čiastočne vestavný. Niche ani elektrické údaje nie sú uvedené. Výška 820 mm, hĺbka 550 mm. Typ odvozen z označení modelu.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -5988,7 +5988,7 @@
   "verify": false,
   "note": "Švédsky technický list. Ovládanie zhora, Piezo touchControl a textový displej v angličtine. Spotreba 9,0 l vody a 65 kWh na 100 cyklov.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6020,7 +6020,7 @@
   "verify": false,
   "note": "Český technický list, plně vestavný (plně vestavný typ uvedený v zdroji). Dotykové ovládanie čierne, typ panelu nie je explicitne uvedený. Spotreba 9,0 l vody a 65 kWh na 100 cyklov (Eco 50 °C).",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6052,7 +6052,7 @@
   "verify": false,
   "note": "Nemecký technický list (zdroj na doméne Bosch). Ovládanie zhora, dotykové, TFT displej. Spotreba 9,5 l vody a 54 kWh na 100 cyklov (Eco 50 °C).",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6084,7 +6084,7 @@
   "verify": false,
   "note": "Český technický list. Typ 'vestavný' bez upresnenia plne/čiastočne. Niche, sokel ani typ panelu nie sú uvedené. Spotreba 8,7 l vody a 0,512 kWh na cyklus (Eco). Typ odvozen z označení modelu.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6116,7 +6116,7 @@
   "verify": false,
   "note": "Český technický list. Dotykové ovládanie čierne, typ panelu nie je explicitne uvedený. Spotreba 8,9 l vody a 59 kWh na 100 cyklov (Eco 50 °C).",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6148,7 +6148,7 @@
   "verify": false,
   "note": "Český technický list. Ovládanie tlačidlami hore, displej nie je uvedený. Spotreba 8,7 l vody a 51 kWh na 100 cyklov (Eco 50 °C).",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6212,7 +6212,7 @@
   "verify": false,
   "note": "Nemecký technický list (doména Bosch). Ovládanie zhora s Klartext-Bedienblende (anglický text). Spotreba 9,0 l vody a 54 kWh na 100 cyklov. Výška 865 mm (niša 865-925 mm), kategória standard podľa výšky spotrebiča.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siemens",
@@ -6248,7 +6248,7 @@
   "verify": false,
   "note": "Nórsky technický list. Piezo touchControl hore, TFT farebný displej. Spotreba 9,5 l vody a 54 kWh na 100 cyklov. Výška 865 mm, kategória standard (865 mm spadá do 815-875 mm).",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Teka",
@@ -6325,7 +6325,7 @@
   ],
   "source": "https://www.lacasadelelectrodomestico.com/Articulo~x~Teka-dfi-74960-lavavajillas-integrado-45-cm-10-cubiertos-clase-c~IDArticulo~186289.html",
   "verify": true,
-  "note": "Uvádí, že je model vyprodán a Teka ho vyřadila z katalogu. Oficiální datasheet nebyl nalezen. Panel nejasný.",
+  "note": "Vyřazený model. Oficiální datasheet nebyl nalezen. Panel nejasný.",
   "typ": "Plně integrovaná",
   "stav": "Starší model"
  },
@@ -6612,7 +6612,7 @@
   ],
   "source": "https://e-catalog.com/WHIRLPOOL-WBC-3C34-PFX.htm",
   "verify": true,
-  "note": "Katalogový agregátor. Panel označen jako otevřený (semi-recessed), proto zařazen jako viditelný, ověřit. Energetická třída D (nová).",
+  "note": "Panel označen jako otevřený (semi-recessed), proto zařazen jako viditelný, ověřit. Energetická třída D (nová).",
   "typ": "S panelem",
   "stav": "Aktuální model"
  },
@@ -6957,11 +6957,11 @@
     "655–765 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN73HX15VE.pdf",
   "verify": false,
   "note": "Typ odvozen z označení modelu. Doplněno z nákresu výrobce.",
   "typ": "Plně integrovaná",
-  "stav": null
+  "stav": "Aktuální model"
  },
  {
   "brand": "Siguro",
@@ -7302,7 +7302,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7325,7 +7325,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7348,7 +7348,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7371,7 +7371,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7394,7 +7394,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7417,7 +7417,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7440,7 +7440,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7463,7 +7463,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -7486,7 +7486,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -7509,7 +7509,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -7532,7 +7532,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7555,7 +7555,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7578,7 +7578,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7601,7 +7601,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7624,7 +7624,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -7647,7 +7647,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7670,7 +7670,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7693,7 +7693,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7716,7 +7716,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7739,7 +7739,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7762,7 +7762,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7785,7 +7785,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7808,7 +7808,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7831,7 +7831,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7854,7 +7854,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7877,7 +7877,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7900,7 +7900,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7923,7 +7923,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7946,7 +7946,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7969,7 +7969,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -7992,7 +7992,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -8015,7 +8015,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8038,7 +8038,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8061,7 +8061,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8084,7 +8084,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8107,7 +8107,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8130,7 +8130,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8153,7 +8153,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8176,7 +8176,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8199,7 +8199,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8222,7 +8222,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8245,7 +8245,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8268,7 +8268,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -8291,7 +8291,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8314,7 +8314,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8337,7 +8337,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8360,7 +8360,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8383,7 +8383,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8406,7 +8406,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8429,7 +8429,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -8452,7 +8452,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8475,7 +8475,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -8498,7 +8498,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8521,7 +8521,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8544,7 +8544,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8567,7 +8567,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8590,7 +8590,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8613,7 +8613,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8636,7 +8636,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8659,7 +8659,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8682,7 +8682,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8705,7 +8705,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Vysoká / XL"
@@ -8728,7 +8728,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8751,7 +8751,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8774,7 +8774,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8797,7 +8797,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8820,7 +8820,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8843,7 +8843,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8866,7 +8866,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8889,7 +8889,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8912,7 +8912,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8935,7 +8935,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8958,7 +8958,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -8981,7 +8981,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Standardní výška"
@@ -9004,7 +9004,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9027,7 +9027,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9050,7 +9050,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9073,7 +9073,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9096,7 +9096,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9119,7 +9119,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9142,7 +9142,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9165,7 +9165,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9188,7 +9188,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9211,7 +9211,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9234,7 +9234,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9257,7 +9257,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9280,7 +9280,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9303,7 +9303,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9326,7 +9326,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9349,7 +9349,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Standardní výška"
@@ -9372,7 +9372,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 60 cm",
    "Nízká 45"
@@ -9395,7 +9395,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Vysoká / XL"
@@ -9418,7 +9418,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Vysoká / XL"
@@ -9441,7 +9441,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Vysoká / XL"
@@ -9464,7 +9464,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Vysoká / XL"
@@ -9487,7 +9487,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Šířka 45 cm",
    "Vysoká / XL"
@@ -10529,7 +10529,7 @@
   "stav": "Aktuální model",
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). 14 sad, výška 815–865. Návod / concept.cz.",
+  "note": "14 sad, výška 815–865. Návod / concept.cz.",
   "brand": "Concept"
  },
  {
@@ -10557,7 +10557,7 @@
   "stav": "Aktuální model",
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). 14 sad, posuvné panty (Sliding door), výška 815–865. Návod / concept.cz.",
+  "note": "14 sad, posuvné panty (Sliding door), výška 815–865. Návod / concept.cz.",
   "brand": "Concept"
  },
  {
@@ -10583,10 +10583,10 @@
    ]
   ],
   "typ": "Plně integrovaná",
-  "stav": null,
-  "source": null,
+  "stav": "Aktuální model",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN65EX12CE.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Nožičky max. 60 mm."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Nožičky max. 60 mm."
  },
  {
   "brand": "Siemens",
@@ -10611,10 +10611,10 @@
    ]
   ],
   "typ": "Plně integrovaná",
-  "stav": null,
-  "source": null,
+  "stav": "Aktuální model",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN63EX06VE.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Nožičky max. 60 mm."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Nožičky max. 60 mm."
  },
  {
   "brand": "Siemens",
@@ -10639,10 +10639,10 @@
    ]
   ],
   "typ": "Plně integrovaná",
-  "stav": null,
-  "source": null,
+  "stav": "Aktuální model",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN63HX15VE.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Nožičky max. 60 mm."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Nožičky max. 60 mm."
  },
  {
   "brand": "Siemens",
@@ -10667,10 +10667,10 @@
    ]
   ],
   "typ": "Plně integrovaná",
-  "stav": null,
-  "source": null,
+  "stav": "Aktuální model",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SR73EX24ME.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy)."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy)."
  },
  {
   "brand": "Gorenje",
@@ -10698,7 +10698,7 @@
   "stav": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Nožičky 74 mm."
+  "note": "Rozměry z gorenje.com. Nožičky 74 mm."
  },
  {
   "brand": "Gorenje",
@@ -10726,7 +10726,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Převzato ze shodné řady, ověřit."
+  "note": "Rozměry z gorenje.com. Převzato ze shodné řady, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -10754,7 +10754,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Převzato ze shodné řady, ověřit."
+  "note": "Rozměry z gorenje.com. Převzato ze shodné řady, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -10782,7 +10782,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Převzato ze shodné řady, ověřit."
+  "note": "Rozměry z gorenje.com. Převzato ze shodné řady, ověřit."
  },
  {
   "brand": "Hisense",
@@ -10810,7 +10810,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. Posuvná dvířka, UV."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. Posuvná dvířka, UV."
  },
  {
   "brand": "Mican",
@@ -10833,7 +10833,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Mican 01/2026. 13 sad, výklenek neuveden."
+  "note": "13 sad, výklenek neuveden."
  },
  {
   "brand": "Mican",
@@ -10856,7 +10856,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Mican 01/2026. 10 sad, výklenek neuveden."
+  "note": "10 sad, výklenek neuveden."
  },
  {
   "brand": "Electrolux",
@@ -10884,7 +10884,7 @@
   "stav": null,
   "source": "https://www.electrolux.cz/kitchen/dishwashing/dishwashers/built-in-dishwasher/kl82b220p/",
   "verify": false,
-  "note": "Katalog Electrolux 2026. Push2Open, dvířka 670–820 mm."
+  "note": "Push2Open, dvířka 670–820 mm."
  },
  {
   "brand": "Dieter Knoll",
@@ -10920,7 +10920,7 @@
   "stav": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBDW210DE00007."
+  "note": "Výkres PSGBDW210DE00007."
  },
  {
   "brand": "Dieter Knoll",
@@ -10956,7 +10956,7 @@
   "stav": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBDW190DE00003."
+  "note": "Výkres PSGBDW190DE00003."
  },
  {
   "brand": "Dieter Knoll",
@@ -10992,7 +10992,7 @@
   "stav": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBDW190DE00003. ComfortLift."
+  "note": "Výkres PSGBDW190DE00003. ComfortLift."
  },
  {
   "brand": "Mora",
@@ -11015,7 +11015,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Uvedena v akční tabulce letáku, rozměry dle platformy Gorenje, ověřit."
+  "note": "Rozměry dle platformy Gorenje, ověřit."
  },
  {
   "brand": "Mora",
@@ -11038,7 +11038,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Uvedena v akční tabulce letáku, rozměry dle platformy Gorenje, ověřit."
+  "note": "Rozměry dle platformy Gorenje, ověřit."
  },
  {
   "brand": "Mora",
@@ -11061,7 +11061,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Uvedena v akční tabulce letáku, rozměry dle platformy Gorenje, ověřit."
+  "note": "Rozměry dle platformy Gorenje, ověřit."
  },
  {
   "brand": "Mora",
@@ -11084,7 +11084,7 @@
   "stav": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Uvedena v akční tabulce letáku, rozměry dle platformy Gorenje, ověřit."
+  "note": "Rozměry dle platformy Gorenje, ověřit."
  },
  {
   "brand": "Bosch",
@@ -11125,8 +11125,8 @@
    ]
   ],
   "typ": "Plně integrovaná",
-  "stav": null,
-  "source": null,
+  "stav": "Aktuální model",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV4EKX17E.pdf",
   "verify": false,
   "note": "Nákres od užívateľa 12/2026."
  },
@@ -11213,5 +11213,2559 @@
   "source": null,
   "verify": false,
   "note": "Nákres od užívateľa 12/2026."
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMP4ECC72S",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMP4ECC72S.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMU4ECS28E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMU4ECS28E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMU4EVS08E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMU4EVS08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV4EMX11E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV4EMX11E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV4EMX17E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV4EMX17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV4EMX30E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV4EMX30E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV4HKX12E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV4HKX12E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV4HMX12E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV4HMX12E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV6EMX09E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV6EMX09E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPV6ZMX17E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPV6ZMX17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SBD6ECX18E",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SBD6ECX18E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SBH4ECX28E",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SBH4ECX28E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SBH4EVX08E",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SBH4EVX08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMD6ECX17E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMD6ECX17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMH4EVX08E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMH4EVX08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV2ITX09E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV2ITX09E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV2ITX55E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV2ITX55E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV2IVX57E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV2IVX57E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV4ECX27E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4ECX27E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV4ECX28E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4ECX28E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV4EVX09E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4EVX09E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV4EVX11E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4EVX11E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV4HCX07E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4HCX07E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV4HMX08E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV4HMX08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV6ECX17E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV6ECX17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV6ECX18E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV6ECX18E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV6YCX14E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV6YCX14E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMV8ECX05E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMV8ECX05E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPI4EMS17E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 573,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPI4EMS17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPI4HMS13E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 573,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPI4HMS13E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPI6EMS21E",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 573,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPI6EMS21E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI2IVS67E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI2IVS67E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI4ECS28E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI4ECS28E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI4EVS08E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI4EVS08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI4EVS09E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI4EVS09E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI4HCB07E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI4HCB07E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI6ECS17E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI6ECS17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMI6ZCS10E",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMI6ZCS10E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS2HKI02E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS2HKI02E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS2HMI02E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS2HMI02E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS4EMI11E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS4EMI11E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS4EMI17E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS4EMI17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS4EMI61E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS4EMI61E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS4EMW17E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS4EMW17E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS4EMW61E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS4EMW61E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SPS6EMI21E",
+  "has": true,
+  "a": 845,
+  "b": 450,
+  "c": 600,
+  "tags": [
+   "Šířka 45 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "45",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SPS6EMI21E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS2HTI08E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS2HTI08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS2ITI65E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS2ITI65E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS2ITW65E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS2ITW65E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS2IVI67E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS2IVI67E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS2IVW67E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS2IVW67E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4ECI27E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4ECI27E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4ECI28E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4ECI28E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EMC06E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EMC06E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EMI06E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EMI06E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EMW06E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EMW06E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4ENI06E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4ENI06E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVI00E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVI00E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVI08E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVI08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVI09E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVI09E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVW00E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVW00E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVW08E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVW08E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVW09E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVW09E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4EVW11E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4EVW11E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4HTI16E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4HTI16E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4HVI14E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4HVI14E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS4HVW14E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS4HVW14E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS6ECC12E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS6ECC12E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS6ECI15E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS6ECI15E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS6ECW15E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS6ECW15E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Bosch",
+  "model": "SMS8YCI04E",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/SMS8YCI04E.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SR63EX25ME",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 550,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SR63EX25ME.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN63E808BE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN63E808BE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN63EX03ME",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN63EX03ME.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN63HX03VE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN63HX03VE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN65E805CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN65E805CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN65YX07CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN65YX07CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN73EX30CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN73EX30CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN73HX03VE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN73HX03VE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN87YX02CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN87YX02CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN95EX16CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN95EX16CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN97Y802CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN97Y802CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SX63E808BE",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SX63E808BE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SX65E805CE",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SX65E805CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SX73HX03VE",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SX73HX03VE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SX75Z802BE",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SX75Z802BE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SX95EX16CE",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SX95EX16CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SX97Y802CE",
+  "has": true,
+  "a": 865,
+  "b": 598,
+  "c": 550,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "865–925 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SX97Y802CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SR55ZS10ME",
+  "has": true,
+  "a": 815,
+  "b": 448,
+  "c": 573,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 450 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SR55ZS10ME.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN53ES22CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN53ES22CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN53HS03VE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN53HS03VE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN55ES16CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN55ES16CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN55YS07CE",
+  "has": true,
+  "a": 815,
+  "b": 598,
+  "c": 573,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "815–875 × 600 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN55YS07CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN23EC03ME",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN23EC03ME.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN23EI03ME",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN23EI03ME.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN25EC13CE",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN25EC13CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN25EI13CE",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN25EI13CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Siemens",
+  "model": "SN25YI07CE",
+  "has": true,
+  "a": 845,
+  "b": 600,
+  "c": 600,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "v"
+  },
+  "rows": [],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/SN25YI07CE.pdf",
+  "verify": false,
+  "note": null,
+  "typ": "Volně stojící",
+  "stav": "Aktuální model"
  }
 ]

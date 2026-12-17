@@ -113,7 +113,7 @@
   "model": "PVQ81AH26E",
   "hobType": "indukčná",
   "mode": "obojaké",
-  "duct": null,
+  "duct": "Ploché potrubí NW 150",
   "variants": [
    "Odťah – montáž hore, scenáre 2–6",
    "Odťah – horizontálny adaptér",
@@ -130,7 +130,7 @@
   "model": "PVS811B16E",
   "hobType": "indukčná",
   "mode": "obojaké",
-  "duct": null,
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
   "source": "https://www.bosch-home.com/cz/cs/mkt-product/vareni-a-peceni/odsavace-par/varne-desky-s-odvetravanim/PVS811B16E",
@@ -142,7 +142,7 @@
   "model": "PXL811H26E",
   "hobType": "indukčná",
   "mode": "obojaké",
-  "duct": null,
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
   "source": "https://www.bosch-home.com/cz/cs/mkt-product/vareni-a-peceni/odsavace-par/varne-desky-s-odvetravanim/PXL811H26E",
@@ -382,7 +382,7 @@
   "dims": null,
   "source": "https://hifi-tower.ie/Home-Living/Large-Household-Appliances/AirJet-90-Down-Air-System-Induction-hob-with-extractor-bonnet-10-000-W-750-m-h-boost-90-cm-White.html",
   "verify": true,
-  "note": "Predajca uvádza odvod alebo recirkulačnú prevádzku ('DownAir extractor hood'). Priemer potrubia ani vedenie nie sú uvedené. Dostupnosť si protirečí (skladom aj vypredané), preto null."
+  "note": "Predajca uvádza odvod alebo recirkulačnú prevádzku ('DownAir extractor hood'). Priemer potrubia ani vedenie nie sú uvedené."
  },
  {
   "brand": "Klarstein",
@@ -430,7 +430,7 @@
   "model": "ED811BS16E",
   "hobType": "indukčná",
   "mode": "obojaké",
-  "duct": null,
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "223 × 802 × 522 mm (rozmery zariadenia)",
   "source": "https://www.siemens-home.bsh-group.com/lu/de/mkt-product/kochen-und-backen/belueftung/luefterloesungen-fuer-arbeitsplatten/inductionair-system/ED811BS16E",
@@ -442,7 +442,7 @@
   "model": "ED811HQ26E",
   "hobType": "indukčná",
   "mode": "obojaké",
-  "duct": null,
+  "duct": "Ploché potrubí NW 150",
   "variants": [
    "Odťah – montáž hore, scenáre 2–6",
    "Odťah – horizontálny adaptér",
@@ -493,7 +493,7 @@
   "model": "EX875LX67E",
   "hobType": "indukčná",
   "mode": "obojaké",
-  "duct": null,
+  "duct": "Ploché potrubí NW 150",
   "variants": [
    "Recirkulácia (Umluft) – Umluftkit HZ9VDKR2 s 1× L-kolenom, príslušenstvo sa predáva osobitne",
    "Odťah (Abluft) – ohyby HZ9VDSB1 (horizontálny 90°), HZ9VDSB2 (L, hĺbka 70 cm a viac), HZ9VDSB4 (S, hĺbka 60–69 cm)",
@@ -548,7 +548,7 @@
   "dims": "Deska 780 × 520 mm; hloubka pod deskou 205 mm (vzadu 98 mm); výřez 750 × 490 mm, min. 35 mm od zadní hrany; v skříňce min. 220 mm volného prostoru",
   "source": "https://www.manualslib.de/manual/1273540/Aeg-Cce84543Fb.html",
   "verify": true,
-  "note": "Ø150 je len z náhľadu montážneho návodu (strany 16–17), nie je jasné, ku ktorému prvku patrí. Režim odsávania ani varianty vedenia zo zdroja nevyplynuli. Overiť v plnom návode. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Ø150 je len z náhľadu montážneho návodu (strany 16–17), nie je jasné, ku ktorému prvku patrí. Režim odsávania ani varianty vedenia zo zdroja nevyplynuli. Overiť v plnom návode. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -572,7 +572,7 @@
   "dims": "Deska 830 × 515 mm; hloubka pod deskou 217 mm (vzadu 110 mm); výřez 780 × 490 mm (zapuštěná varianta 834 × 519 mm), min. 35 mm od zadní hrany; v skříňce min. 224 mm",
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -584,7 +584,7 @@
   "dims": "Deska 830 × 515 mm; hloubka pod deskou 212 mm (vzadu 105 mm); výřez 780 × 490 mm, min. 35 mm od zadní hrany; v skříňce min. 220 mm",
   "source": "https://www.manualslib.de/manual/1178745/Aeg-Cce84779Fb.html",
   "verify": true,
-  "note": "Ø150 je len z náhľadu montážneho návodu (strany 16 a 18), nie je jasné, ku ktorému prvku patrí. Režim odsávania ani varianty vedenia zo zdroja nevyplynuli. Overiť v plnom návode. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Ø150 je len z náhľadu montážneho návodu (strany 16 a 18), nie je jasné, ku ktorému prvku patrí. Režim odsávania ani varianty vedenia zo zdroja nevyplynuli. Overiť v plnom návode. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -620,7 +620,7 @@
   "dims": "Deska 800 × 510 mm; hloubka pod deskou 230 mm; výřez 750–780 × 490 mm, min. 35 mm od zadní hrany; v skříňce min. 225 mm",
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "Amica",
@@ -702,7 +702,7 @@
   "duct": null,
   "variants": [],
   "dims": "Deska 592 × 522 mm, výška spotřebiče 51 mm; výřez 560 × 490–500 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ61CHB1E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -710,11 +710,11 @@
   "brand": "Bosch",
   "model": "PVQ731H26E",
   "hobType": "Indukce",
-  "mode": null,
-  "duct": null,
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "Deska 710 × 522 mm, výška spotřebiče 223 mm; výřez 560 × 490 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ731H26E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -722,11 +722,11 @@
   "brand": "Bosch",
   "model": "PVQ811H26E",
   "hobType": "Indukce",
-  "mode": null,
-  "duct": null,
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ811H26E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -734,11 +734,11 @@
   "brand": "Bosch",
   "model": "PVS611B16E",
   "hobType": "Indukce",
-  "mode": null,
-  "duct": null,
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "Deska 592 × 522 mm, výška spotřebiče 223 mm; výřez 560 × 490 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS611B16E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -750,7 +750,7 @@
   "duct": null,
   "variants": [],
   "dims": "Deska 592 × 522 mm, výška spotřebiče 51 mm; výřez 560 × 490–500 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS631HC1E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -762,7 +762,7 @@
   "duct": null,
   "variants": [],
   "dims": "Deska 592 × 522 mm, výška spotřebiče 51 mm; výřez 560 × 490–500 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS63KHC1E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -774,7 +774,7 @@
   "duct": null,
   "variants": [],
   "dims": "Deska 802 × 522 mm, výška spotřebiče 51 mm; výřez 750 × 490–500 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS851FB5E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -782,11 +782,11 @@
   "brand": "Bosch",
   "model": "PXX875D57E",
   "hobType": "Indukce",
-  "mode": null,
-  "duct": null,
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
   "variants": [],
   "dims": "Deska 816 × 527 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXX875D57E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -1278,7 +1278,7 @@
   "duct": null,
   "variants": [],
   "dims": "Deska 592 × 522 mm, výška spotřebiče 51 mm; výřez 560 × 490–500 mm",
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED61AHSC1E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -1290,7 +1290,7 @@
   "duct": null,
   "variants": [],
   "dims": "Deska 812 × 520 mm, výška spotřebiče 198 mm",
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX875LX34E.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -1304,7 +1304,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1316,7 +1316,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1328,7 +1328,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1340,7 +1340,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1352,7 +1352,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1364,7 +1364,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1376,7 +1376,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1388,7 +1388,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1403,7 +1403,7 @@
   "dims": "Deska 580 × 510 mm",
   "source": "https://viktorkolsovsky.github.io/technicka-kancelaria/manualy/ecc63410cb-odtah-m2ckcf24c.pdf",
   "verify": true,
-  "note": "Vedenie odťahom je možné so sadou M2CKCF24C – inštalačný manuál priložený (zdroj). Rozmery dosky z cenníka AEG/Electrolux CZ/SK 12/2026. Výřez doplniť z návodu."
+  "note": "Vedenie odťahom je možné so sadou M2CKCF24C – inštalačný manuál priložený (zdroj). Rozmery dosky overiť v návode. Výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1415,7 +1415,7 @@
   "dims": "Deska 580 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1427,7 +1427,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1439,7 +1439,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1451,7 +1451,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "Electrolux",
@@ -1463,7 +1463,7 @@
   "dims": "Deska 810 × 520 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1475,7 +1475,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1487,7 +1487,7 @@
   "dims": "Deska 800 × 510 mm",
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Režim odsávania a výřez doplniť z návodu."
+  "note": "Režim odsávania a výřez doplniť z návodu."
  },
  {
   "brand": "AEG",
@@ -1595,7 +1595,7 @@
   "dims": "Deska 830 × 520 mm, výška 233 mm; výřez 750–752 × 490 mm, zapuštěně 834 × 524 mm; prostor pod deskou 229–230 mm",
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/varne-desky/Venting-hobs/HOB-BIE8EBB-D21-GEH8433BSCWF-GOR/p/000000000000745249",
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Odtah ven nebo recirkulace (zadní stěna/sokl/podlaha)."
+  "note": "Rozměry z gorenje.com. Odtah ven nebo recirkulace (zadní stěna/sokl/podlaha)."
  },
  {
   "brand": "Hisense",
@@ -1607,7 +1607,7 @@
   "dims": "Převzato z Gorenje GEH8433BSRWF: 830 × 520 mm, výřez 750–752 × 490 mm, pod deskou 230 mm",
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Dieter Knoll",
@@ -1619,7 +1619,7 @@
   "dims": "Šířka 80 cm; výřez 750–780 × 490 mm, R5, od okraje min. 50; výška pod deskou 225 mm",
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBHH240DE00001."
+  "note": "Výkres PSGBHH240DE00001."
  },
  {
   "brand": "Dieter Knoll",
@@ -1631,6 +1631,186 @@
   "dims": "Šířka 80 cm; výřez 750–780 × 490 mm, R5, od okraje min. 50; výška pod deskou 225 mm",
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBHH240DE00001."
+  "note": "Výkres PSGBHH240DE00001."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVQ61AH26E",
+  "hobType": "Indukce s odsavačem",
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 592 × 522 mm, výška spotřebiče 223 mm; výřez 560 × 490 mm",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ61AH26E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS61AB16E",
+  "hobType": "Indukce s odsavačem",
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 592 × 522 mm, výška spotřebiče 223 mm; výřez 560 × 490 mm",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS61AB16E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS81AB16E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": null,
+  "variants": [],
+  "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS81AB16E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "PXX875D67E",
+  "hobType": "Indukce s odsavačem",
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 816 × 527 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXX875D67E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVQ811F15E",
+  "hobType": "Indukce s odsavačem",
+  "mode": "obojaké",
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ811F15E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED611BS16E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 592 × 522 mm, výška spotřebiče 223 mm; výřez 560 × 490 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED611BS16E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED801BS16E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 792 × 512 mm, výška spotřebiče 227 mm; výřez 796 × 516 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED801BS16E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED807HQ26E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 792 × 512 mm, výška spotřebiče 227 mm; výřez 796 × 516 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED807HQ26E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED81ABS16E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED81ABS16E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED81AHQ26E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 802 × 522 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED81AHQ26E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED877HQ26E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 812 × 520 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED877HQ26E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX800NX68E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 792 × 512 mm, výška spotřebiče 227 mm; výřez 796 × 516 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX800NX68E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX801LX67E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 792 × 512 mm, výška spotřebiče 227 mm; výřez 796 × 516 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX801LX67E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX870NX68E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 812 × 520 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX870NX68E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX877NX68E",
+  "hobType": "Indukce s odsavačem",
+  "mode": null,
+  "duct": "Ploché potrubí NW 150",
+  "variants": [],
+  "dims": "Deska 812 × 520 mm, výška spotřebiče 223 mm; výřez 750 × 490 mm",
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX877NX68E.pdf",
+  "verify": false,
+  "note": null
  }
 ]

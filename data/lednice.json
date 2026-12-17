@@ -161,7 +161,7 @@
   "avail": true,
   "source": "https://www.alza.cz/EN/aeg-8000-cooling-360-tsc8m181cs-d7962434.htm",
   "verify": true,
-  "note": "Rozmery z Alzy (177,2 x 54,6 x 54,9 cm), skladom >5 ks u predajcu. Vyklenok, odstupy a vyrobnik ladu na stranke nie su uvedene. Doplněno z nákresu v návodu výrobce (aeg.cz)."
+  "note": "Rozmery z Alzy (177,2 x 54,6 x 54,9 cm). Vyklenok, odstupy a vyrobnik ladu na stranke nie su uvedene. Doplněno z nákresu v návodu výrobce (aeg.cz)."
  },
  {
   "brand": "AEG",
@@ -245,7 +245,7 @@
   "avail": true,
   "source": "https://www.morele.net/lodowka-amica-chlodz-zam-bk3205-8i-e-studio-1195245-15540113/",
   "verify": true,
-  "note": "Na stránke je označenie BK3205.8i(E) STUDIO v kategórii lodówki do zabudowy, popis hovorí o možnosti vstavania, preto typ nie je jednoznačný. Skladom posledný kus. Výklenok a odvetranie nie sú uvedené."
+  "note": "Na stránke je označenie BK3205.8i(E) STUDIO v kategórii lodówki do zabudowy, popis hovorí o možnosti vstavania, preto typ nie je jednoznačný. Výklenok a odvetranie nie sú uvedené."
  },
  {
   "brand": "Amica",
@@ -389,7 +389,7 @@
   "avail": true,
   "source": "https://www.planeo.cz/beko-b5bcna325hs",
   "verify": true,
-  "note": "Údaje z prodejce planeo.cz (výška 193,5 cm, šířka 54 cm, hloubka 55 cm). Výklenek je uveden jako minimální hodnoty. Prodejce uvádí skladem 3 ks, nepotvrzeno výrobcem."
+  "note": "Údaje z prodejce planeo.cz (výška 193,5 cm, šířka 54 cm, hloubka 55 cm). Výklenek je uveden jako minimální hodnoty. Nepotvrzeno výrobcem."
  },
  {
   "brand": "Beko",
@@ -469,7 +469,7 @@
   "avail": false,
   "source": "https://www.beko.com/cz-cs/produkty/vestavne-lednice-s-mrazakem/s-mrazakem-dole-bcna306e5zsn",
   "verify": false,
-  "note": "Stránka výrobce uvádí, že produkt není dostupný u žádného online prodejce. Výklenek nebyl na stránce uveden, zkontrolovat v katalogu výrobce."
+  "note": "Stránka výrobce uvádí, že produkt není dostupný u žádného online prodejce. Výklenek nebyl na stránce uveden, zkontrolovat u výrobce."
  },
  {
   "brand": "Beko",
@@ -861,7 +861,7 @@
   "avail": true,
   "source": "https://www.alza.cz/concept-lkv6260-levne-d13180740.htm",
   "verify": true,
-  "note": "Alza: vestavný model, 1 ks skladom, balenie rozbalené (zdroj nedeklaruje ďalšie údaje). Výrobník ľadu, niša a napojenie na vodu nie sú uvedené. Doplněno z montážního nákresu výrobce (concept.cz)."
+  "note": "Alza: vestavný model (zdroj nedeklaruje ďalšie údaje). Výrobník ľadu, niša a napojenie na vodu nie sú uvedené. Doplněno z montážního nákresu výrobce (concept.cz)."
  },
  {
   "brand": "Concept",
@@ -909,7 +909,7 @@
   "avail": true,
   "source": "https://www.alza.cz/concept-lkv9360-d12904909.htm",
   "verify": true,
-  "note": "Údaje z e-shopu Alza, výrobca nenájdený. Stránka uvádza 2 ks skladom. Výklenok, výrobník ľadu a odstupy nie sú uvedené. Doplněno z montážního nákresu výrobce (concept.cz)."
+  "note": "Údaje z e-shopu Alza, výrobca nenájdený. Výklenok, výrobník ľadu a odstupy nie sú uvedené. Doplněno z montážního nákresu výrobce (concept.cz)."
  },
  {
   "brand": "De Dietrich",
@@ -925,7 +925,7 @@
   "avail": true,
   "source": "https://aio.lv/en/product--dedietrich-dfc7092na--10722597.md",
   "verify": true,
-  "note": "Typ americká/side by side není na stránce potvrzen, zařazeno jen podle šířky 700 mm. Hloubka nerozlišuje dveře. Stránka uvádí ice cube tray, není jasné, zda jde o automatický výrobník. Dostupnost: k objednání, 1 ks skladem."
+  "note": "Typ americká/side by side není na stránce potvrzen, zařazeno jen podle šířky 700 mm. Hloubka nerozlišuje dveře. Stránka uvádí ice cube tray, není jasné, zda jde o automatický výrobník."
  },
  {
   "brand": "De Dietrich",
@@ -961,7 +961,7 @@
   "avail": true,
   "source": "https://www.planeo.cz/electrolux-ena7te75s",
   "verify": true,
-  "note": "Údaje z e-shopu planeo, výrobca nenájdený. Výklenok je uvedený v cm bez jednotky, prepočítaný na mm. Stránka uvádza 2 ks skladom. Odstupy nie sú uvedené."
+  "note": "Údaje z e-shopu planeo, výrobca nenájdený. Výklenok je uvedený v cm bez jednotky, prepočítaný na mm. Odstupy nie sú uvedené."
  },
  {
   "brand": "Electrolux",
@@ -1081,7 +1081,7 @@
   "avail": null,
   "source": "https://www.merkur.si/hladilnik-in-zamrzovalnik-gorenje-nrki518ea1/",
   "verify": true,
-  "note": "Stránka protichůdně uvádí, že produkt už není v nabídce, a zároveň skladem. Výklenek a odstupy nejsou uvedeny. Zdroj je slovinský prodejce Merkur."
+  "note": "Výklenek a odstupy nejsou uvedeny. Zdroj je slovinský prodejce Merkur."
  },
  {
   "brand": "Gorenje",
@@ -1149,7 +1149,7 @@
   "avail": false,
   "source": "https://e-catalog.co.uk/GORENJE-RKI-2181-E1.htm",
   "verify": true,
-  "note": "Katalóg e-catalog označuje produkt ako 'Outdated Product' (vyradený). Výrobník ľadu a napojenie na vodu nie sú uvedené. Výrobcovská stránka nenájdená."
+  "note": "Vyradený model. Výrobník ľadu a napojenie na vodu nie sú uvedené. Výrobcovská stránka nenájdená."
  },
  {
   "brand": "Gorenje",
@@ -1181,7 +1181,7 @@
   "avail": true,
   "source": "https://www.haier-europe.com/cs_CZ/lednice-bez-mrazaku/34901565/hatl-174-de",
   "verify": false,
-  "note": "Oficialna stranka Haier: vestavna jednodverova chladnicka bez mrazaku, skladom (limitovane mnozstvo). Vyklenok a odstupy nie su uvedene."
+  "note": "Oficialna stranka Haier: vestavna jednodverova chladnicka bez mrazaku. Vyklenok a odstupy nie su uvedene."
  },
  {
   "brand": "Haier",
@@ -1213,7 +1213,7 @@
   "avail": null,
   "source": "https://www.ikea.com/cz/en/p/fastnaes-under-counter-fridge-ikea-500-integrated-10568006",
   "verify": false,
-  "note": "Uvedena pouze montážní výška 820–890 mm, ne rozměr výklenku. Šířka a hloubka výklenku ani odstupy nejsou uvedeny. Stránka dostupnost nezobrazila (checking availability). Model v katalogu jako FASTNAES. Doplněno z montážního návodu výrobce (ikea.com)."
+  "note": "Uvedena pouze montážní výška 820–890 mm, ne rozměr výklenku. Šířka a hloubka výklenku ani odstupy nejsou uvedeny. Stránka dostupnost nezobrazila (checking availability). Model také jako FASTNAES. Doplněno z montážního návodu výrobce (ikea.com)."
  },
  {
   "brand": "Ikea",
@@ -1597,7 +1597,7 @@
   "avail": true,
   "source": "https://www.planeo.cz/samsung-rb34c603cww-ef",
   "verify": true,
-  "note": "Typ (volne stojaca) nie je na stranke uvedeny, zaradenie podla sirky 595 mm. Vyska: tabulka 185 cm, popis 183,5 cm (rozpor, uvedena tabulka). Vyrobnik ladu podla tabulky Ano. Skladom >5 ks. Odstupy nie su uvedene. Doplněno z nákresu v návodu výrobce (samsung.com)."
+  "note": "Typ (volne stojaca) nie je na stranke uvedeny, zaradenie podla sirky 595 mm. Vyska: tabulka 185 cm, popis 183,5 cm (rozpor, uvedena tabulka). Vyrobnik ladu podla tabulky Ano. Odstupy nie su uvedene. Doplněno z nákresu v návodu výrobce (samsung.com)."
  },
  {
   "brand": "Samsung",
@@ -1710,7 +1710,7 @@
   "h": 1772,
   "w": 558,
   "d": 548,
-  "niche": null,
+  "niche": "1775 × 560 × 550",
   "clr": null,
   "ice": null,
   "water": null,
@@ -1853,7 +1853,7 @@
   "avail": null,
   "source": "https://siguro.softmedia.cz/en/products/siguro-md-c231y-premium",
   "verify": false,
-  "note": "Americká dvojdverová chladnička s výrobníkom ľadu, drvičom a dávkovačom vody. Stránka uvádza možnosť prevádzky bez pripojenia na vodu (vodná nádržka), nejasné, či ide o ručné plnenie. Ventilačné odstupy nie sú uvedené. Na Alze sa predáva za 21 990 Kč, stav skladu nie je v zdroji."
+  "note": "Americká dvojdverová chladnička s výrobníkom ľadu, drvičom a dávkovačom vody. Stránka uvádza možnosť prevádzky bez pripojenia na vodu (vodná nádržka), nejasné, či ide o ručné plnenie. Ventilačné odstupy nie sú uvedené."
  },
  {
   "brand": "Teka",
@@ -1917,7 +1917,7 @@
   "avail": false,
   "source": "https://www.datart.cz/chladnicka-s-mraznickou-whirlpool-art-66112-bile.html",
   "verify": true,
-  "note": "Datart: 'Není skladem'. Cena 0 Kč (zástupný údaj). Vestavba do skrinky, výrobník ľadu nie je, len miska na kocky. Niša ani ventilácia nie sú uvedené."
+  "note": "Vestavba do skrinky, výrobník ľadu nie je, len miska na kocky. Niša ani ventilácia nie sú uvedené."
  },
  {
   "brand": "Zanussi",
@@ -1985,7 +1985,7 @@
   "avail": null,
   "source": "https://www.manualslib.fr/manual/928195/Aeg-Nsc7P751Ds.html",
   "verify": true,
-  "note": "Návod (FR) potvrdzuje model ako chladnička s mrazničkou; v obsahu je 'Production de glaçons', výrobník ľadu je len odvodený z obsahu. Typ, rozmery a odstupy z návodu nebolo možné spoľahlivo získať (hodnoty v schéme nie sú označené). Katalóg označuje model ako vstavaný, na stránke to nebolo overené. Doplněno z nákresu v návodu výrobce (aeg.cz)."
+  "note": "Návod (FR) potvrdzuje model ako chladnička s mrazničkou; v obsahu je 'Production de glaçons', výrobník ľadu je len odvodený z obsahu. Typ, rozmery a odstupy z návodu nebolo možné spoľahlivo získať (hodnoty v schéme nie sú označené). Vstavaný typ nie je overený. Doplněno z nákresu v návodu výrobce (aeg.cz)."
  },
  {
   "brand": "AEG",
@@ -2241,7 +2241,7 @@
   "avail": null,
   "source": "https://electrolux.bynder.com/asset/290b7dc2-7a68-4aee-8b7d-70ee0a00a29e/251127FJCV-pdf.pdf",
   "verify": false,
-  "note": "Navod od vyrobcu (text RO/SR/SK/SL) potvrdzuje vstavanu konstrukciu. Rozmery a vyklenok su len v nepopisanom diagrame, preto null. Odstupy len naznacene (min. 38, >= 200 cm2), bez jasneho textu. Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+  "note": "Navod od vyrobcu (text RO/SR/SK/SL) potvrdzuje vstavanu konstrukciu. Rozmery a vyklenok su len v nepopisanom diagrame, preto null. Odstupy len naznacene (min. 38, >= 200 cm2), bez jasneho textu."
  },
  {
   "brand": "Electrolux",
@@ -2726,16 +2726,16 @@
  {
   "brand": "Siemens",
   "model": "KI86FPDD0",
-  "type": null,
+  "type": "vestavná",
   "h": 1772,
   "w": 558,
   "d": 545,
-  "niche": null,
+  "niche": "1775 × 560 × 550",
   "clr": null,
   "ice": null,
   "water": null,
   "avail": null,
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86FPDD0.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2865,7 +2865,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "Electrolux",
@@ -2881,7 +2881,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -2897,7 +2897,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -2913,7 +2913,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "Electrolux",
@@ -2929,7 +2929,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -2945,7 +2945,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "Electrolux",
@@ -2961,7 +2961,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "AEG",
@@ -2977,7 +2977,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Mraznička šuplíková."
+  "note": "Hloubka chybí. Druh: Mraznička šuplíková."
  },
  {
   "brand": "Electrolux",
@@ -2993,7 +2993,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Vinotéka."
+  "note": "Hloubka chybí. Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -3009,7 +3009,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vícedveřová chladnička NF."
+  "note": "Druh: Vícedveřová chladnička NF."
  },
  {
   "brand": "AEG",
@@ -3025,7 +3025,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "AEG",
@@ -3041,7 +3041,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3057,7 +3057,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Mraznička šuplíková."
+  "note": "Hloubka chybí. Druh: Mraznička šuplíková."
  },
  {
   "brand": "AEG",
@@ -3073,7 +3073,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3089,7 +3089,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -3105,7 +3105,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička s mrazící přihrádkou."
+  "note": "Druh: Chladnička s mrazící přihrádkou."
  },
  {
   "brand": "Electrolux",
@@ -3121,7 +3121,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička monoklimatická."
+  "note": "Druh: Chladnička monoklimatická."
  },
  {
   "brand": "AEG",
@@ -3137,7 +3137,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -3153,7 +3153,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "AEG",
@@ -3169,7 +3169,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3185,7 +3185,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3201,7 +3201,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3217,7 +3217,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3233,7 +3233,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -3249,7 +3249,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "Electrolux",
@@ -3265,7 +3265,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Vinotéka."
+  "note": "Hloubka chybí. Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -3281,7 +3281,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Vinotéka."
+  "note": "Hloubka chybí. Druh: Vinotéka."
  },
  {
   "brand": "Electrolux",
@@ -3297,7 +3297,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -3313,7 +3313,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "Electrolux",
@@ -3329,7 +3329,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "Electrolux",
@@ -3345,7 +3345,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička s mrazící přihrádkou."
+  "note": "Hloubka chybí. Druh: Chladnička s mrazící přihrádkou."
  },
  {
   "brand": "Electrolux",
@@ -3361,7 +3361,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička s mrazící přihrádkou."
+  "note": "Hloubka chybí. Druh: Chladnička s mrazící přihrádkou."
  },
  {
   "brand": "Electrolux",
@@ -3377,7 +3377,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička s mrazící přihrádkou."
+  "note": "Hloubka chybí. Druh: Chladnička s mrazící přihrádkou."
  },
  {
   "brand": "Electrolux",
@@ -3393,7 +3393,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -3409,7 +3409,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -3425,7 +3425,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "Electrolux",
@@ -3441,7 +3441,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "Electrolux",
@@ -3457,7 +3457,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "AEG",
@@ -3473,7 +3473,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Mraznička šuplíková."
+  "note": "Hloubka chybí. Druh: Mraznička šuplíková."
  },
  {
   "brand": "Electrolux",
@@ -3489,7 +3489,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "Electrolux",
@@ -3505,7 +3505,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Mraznička šuplíková."
+  "note": "Hloubka chybí. Druh: Mraznička šuplíková."
  },
  {
   "brand": "AEG",
@@ -3521,7 +3521,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3537,7 +3537,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Mraznička šuplíková."
+  "note": "Hloubka chybí. Druh: Mraznička šuplíková."
  },
  {
   "brand": "AEG",
@@ -3553,7 +3553,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička s mrazící přihrádkou."
+  "note": "Hloubka chybí. Druh: Chladnička s mrazící přihrádkou."
  },
  {
   "brand": "AEG",
@@ -3569,7 +3569,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3585,7 +3585,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "AEG",
@@ -3601,7 +3601,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "AEG",
@@ -3617,7 +3617,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička monoklimatická."
+  "note": "Hloubka chybí. Druh: Chladnička monoklimatická."
  },
  {
   "brand": "Electrolux",
@@ -3633,7 +3633,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3649,7 +3649,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3665,7 +3665,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3681,7 +3681,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry V a Š (hloubka v ceníku není). Druh: Chladnička kombinovaná s mrazákem dole."
+  "note": "Hloubka chybí. Druh: Chladnička kombinovaná s mrazákem dole."
  },
  {
   "brand": "AEG",
@@ -3697,7 +3697,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3713,7 +3713,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3729,7 +3729,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3745,7 +3745,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "AEG",
@@ -3761,7 +3761,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička s mrazící přihrádkou."
+  "note": "Druh: Chladnička s mrazící přihrádkou."
  },
  {
   "brand": "Electrolux",
@@ -3777,7 +3777,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vícedveřová chladnička NF."
+  "note": "Druh: Vícedveřová chladnička NF."
  },
  {
   "brand": "Electrolux",
@@ -3793,7 +3793,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vícedveřová chladnička NF."
+  "note": "Druh: Vícedveřová chladnička NF."
  },
  {
   "brand": "Electrolux",
@@ -3809,7 +3809,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -3825,7 +3825,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -3841,7 +3841,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "AEG",
@@ -3857,7 +3857,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "AEG",
@@ -3873,7 +3873,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "AEG",
@@ -3889,7 +3889,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3905,7 +3905,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3921,7 +3921,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3937,7 +3937,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3953,7 +3953,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "Electrolux",
@@ -3969,7 +3969,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Chladnička kombinovaná s mrazákem dole NF."
+  "note": "Druh: Chladnička kombinovaná s mrazákem dole NF."
  },
  {
   "brand": "AEG",
@@ -3985,7 +3985,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "AEG",
@@ -4001,7 +4001,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH. Druh: Vinotéka."
+  "note": "Druh: Vinotéka."
  },
  {
   "brand": "Gorenje",
@@ -4032,7 +4032,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Podstavná pod desku, 111 l (95 + 16 l), fixní panty. Šířka/hloubka nenalezeny.",
+  "note": "Podstavná pod desku, 111 l (95 + 16 l), fixní panty. Šířka/hloubka nenalezeny.",
   "brand": "Concept"
  },
  {
@@ -4048,7 +4048,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Kombinace, výška ~194 cm, XXL objem. Výklenek nenalezen (LKV9360: 1939–1942), ověřit.",
+  "note": "Kombinace, výška ~194 cm, XXL objem. Výklenek nenalezen (LKV9360: 1939–1942), ověřit.",
   "brand": "Concept"
  },
  {
@@ -4063,9 +4063,9 @@
   "ice": null,
   "water": null,
   "avail": null,
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86NVFE0.pdf",
   "verify": true,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Ploché panty. Výklenek dle řady KI86, ověřit."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Ploché panty. Výklenek dle řady KI86, ověřit."
  },
  {
   "brand": "Siemens",
@@ -4079,9 +4079,9 @@
   "ice": null,
   "water": null,
   "avail": null,
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KB96NVFE0.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Šířka 70 cm, ploché panty."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Šířka 70 cm, ploché panty."
  },
  {
   "brand": "Gorenje",
@@ -4097,7 +4097,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Pojezdy."
+  "note": "Rozměry z gorenje.com. Pojezdy."
  },
  {
   "brand": "Gorenje",
@@ -4113,7 +4113,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Pojezdy."
+  "note": "Rozměry z gorenje.com. Pojezdy."
  },
  {
   "brand": "Gorenje",
@@ -4129,7 +4129,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Pojezdy."
+  "note": "Rozměry z gorenje.com. Pojezdy."
  },
  {
   "brand": "Gorenje",
@@ -4145,7 +4145,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry převzaty z řady 177 cm, ověřit."
+  "note": "Rozměry z gorenje.com. Rozměry převzaty z řady 177 cm, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -4161,7 +4161,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry převzaty z řady 177 cm, ověřit."
+  "note": "Rozměry z gorenje.com. Rozměry převzaty z řady 177 cm, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -4177,7 +4177,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry nenalezeny."
+  "note": "Rozměry z gorenje.com. Rozměry nenalezeny."
  },
  {
   "brand": "Gorenje",
@@ -4193,7 +4193,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Podstavná pod pracovní desku."
+  "note": "Rozměry z gorenje.com. Podstavná pod pracovní desku."
  },
  {
   "brand": "Gorenje",
@@ -4209,7 +4209,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Podstavná, rozměry ověřit."
+  "note": "Rozměry z gorenje.com. Podstavná, rozměry ověřit."
  },
  {
   "brand": "Mican",
@@ -4225,7 +4225,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Mican 01/2026. No Frost, posuvné dveře, 248 l."
+  "note": "No Frost, posuvné dveře, 248 l."
  },
  {
   "brand": "Dieter Knoll",
@@ -4241,7 +4241,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. No Frost, posuvné dveře. Výkres PSGBRF210DE0000A."
+  "note": "No Frost, posuvné dveře. Výkres PSGBRF210DE0000A."
  },
  {
   "brand": "Dieter Knoll",
@@ -4257,7 +4257,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Jednodveřová 310 l. Výkres PSGBRE230DE00007."
+  "note": "Jednodveřová 310 l. Výkres PSGBRE230DE00007."
  },
  {
   "brand": "Dieter Knoll",
@@ -4273,7 +4273,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Mraznička (Side by Side) 204 l."
+  "note": "Mraznička (Side by Side) 204 l."
  },
  {
   "brand": "Dieter Knoll",
@@ -4289,7 +4289,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. NoFrost, výška 177,2 cm. Rozměry ověřit."
+  "note": "NoFrost, výška 177,2 cm. Rozměry ověřit."
  },
  {
   "brand": "Dieter Knoll",
@@ -4305,7 +4305,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. LowFrost, výška 189,4 cm. Výkres převzat z kombinace DKBB2690SK (1895), ověřit."
+  "note": "LowFrost, výška 189,4 cm. Výkres převzat z kombinace DKBB2690SK (1895), ověřit."
  },
  {
   "brand": "Dieter Knoll",
@@ -4321,7 +4321,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Podstavná 88 cm, 142 l."
+  "note": "Podstavná 88 cm, 142 l."
  },
  {
   "brand": "Mora",
@@ -4337,7 +4337,7 @@
   "avail": null,
   "source": "https://www.mora.cz/vestavna-chladnicka-vcmdc-3244-745822/",
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Pojezdy, 270 l. Výklenek neuveden."
+  "note": "Pojezdy, 270 l. Výklenek neuveden."
  },
  {
   "brand": "Siemens",
@@ -4349,11 +4349,11 @@
   "niche": null,
   "clr": null,
   "ice": null,
-  "water": null,
+  "water": "přívod vody (napojení na vodu)",
   "avail": null,
   "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/chlazeni-a-mrazeni/volne-stojici-chladnicky-a-mrazaky/coolingfreestandingfridgesandfreezersfreestandingmultidoorfridgefreezers/KF96DPXEA",
   "verify": false,
-  "note": "Katalog Siemens 2026/27. Americká, 574 l, výdejník ledu a vody – nutné připojení na vodovod. Foto z katalogu (madlo)."
+  "note": "Americká, 574 l, výdejník ledu a vody – nutné připojení na vodovod. Foto (madlo)."
  },
  {
   "brand": "Siemens",
@@ -4369,7 +4369,7 @@
   "avail": null,
   "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/chlazeni-a-mrazeni/volne-stojici-chladnicky-a-mrazaky/volne-stojici-kombinace-s-mrazakem-dole/KF96RSBEA",
   "verify": false,
-  "note": "Katalog Siemens 2026/27. French door, skleněné dveře, 572 l. S vymezovacími úchytkami hloubka cca +35 mm. Foto z katalogu (madlo)."
+  "note": "French door, skleněné dveře, 572 l. S vymezovacími úchytkami hloubka cca +35 mm. Foto (madlo)."
  },
  {
   "brand": "Hisense",
@@ -4385,7 +4385,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). French door 591 l, Kitchen Fit hloubka 60 cm."
+  "note": "Foto (madlo). French door 591 l, Kitchen Fit hloubka 60 cm."
  },
  {
   "brand": "Hisense",
@@ -4401,7 +4401,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). Side by side 527 l, Kitchen Fit hloubka 60 cm."
+  "note": "Foto (madlo). Side by side 527 l, Kitchen Fit hloubka 60 cm."
  },
  {
   "brand": "Hisense",
@@ -4417,7 +4417,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). Multidoor 615 l."
+  "note": "Foto (madlo). Multidoor 615 l."
  },
  {
   "brand": "Hisense",
@@ -4433,7 +4433,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). Multidoor 640 l."
+  "note": "Foto (madlo). Multidoor 640 l."
  },
  {
   "brand": "Hisense",
@@ -4449,7 +4449,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). Kombinace 330 l, Kitchen Fit hloubka 60 cm. Leták ji chybně označuje jako vestavnou."
+  "note": "Foto (madlo). Kombinace 330 l, Kitchen Fit hloubka 60 cm."
  },
  {
   "brand": "Hisense",
@@ -4465,7 +4465,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). Kombinace 330 l, Kitchen Fit hloubka 60 cm."
+  "note": "Foto (madlo). Kombinace 330 l, Kitchen Fit hloubka 60 cm."
  },
  {
   "brand": "Hisense",
@@ -4481,7 +4481,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). Kombinace 330 l, Kitchen Fit hloubka 60 cm."
+  "note": "Foto (madlo). Kombinace 330 l, Kitchen Fit hloubka 60 cm."
  },
  {
   "brand": "Hisense",
@@ -4497,7 +4497,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). 377 l. Leták uvádí „vestavná“, ale šířka 69 cm – ověřit typ a výklenek."
+  "note": "Foto (madlo). 377 l. Šířka 69 cm – ověřit typ a výklenek."
  },
  {
   "brand": "Hisense",
@@ -4513,7 +4513,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). 284 l. Výklenek neuveden, ověřit."
+  "note": "Foto (madlo). 284 l. Výklenek neuveden, ověřit."
  },
  {
   "brand": "Hisense",
@@ -4529,7 +4529,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Foto z letáku (madlo). 252 l. Výklenek neuveden, ověřit."
+  "note": "Foto (madlo). 252 l. Výklenek neuveden, ověřit."
  },
  {
   "brand": "Whirlpool",
@@ -4546,5 +4546,2197 @@
   "source": null,
   "verify": false,
   "note": "Nákres od užívateľa 12/2026. Šířka 70 cm. Výklenek 1940–1950 × 710–720 × min. 560; větrání 200 cm² nahoře i dole; ploché panty."
+ },
+ {
+  "brand": "Bosch",
+  "model": "KSN36VLCG",
+  "type": "volně stojící 60 a méně",
+  "h": 1862,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KSN36VLCG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KSN36VWCG",
+  "type": "volně stojící 60 a méně",
+  "h": 1862,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KSN36VWCG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KSV33NWEP",
+  "type": "volně stojící 60 a méně",
+  "h": 1760,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KSV33NWEP.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KSV33VLEP",
+  "type": "volně stojící 60 a méně",
+  "h": 1760,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KSV33VLEP.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIF81PFE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 545,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIF81PFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIR41NSE0",
+  "type": "vestavná",
+  "h": 1221,
+  "w": 541,
+  "d": 548,
+  "niche": "1225 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIR41NSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIR81ADC0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIR81ADC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIR81VFE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIR81VFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KUR21VFE0",
+  "type": "podstavná pod desku",
+  "h": 820,
+  "w": 598,
+  "d": 548,
+  "niche": "820 × 600 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KUR21VFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIL42NSE0",
+  "type": "vestavná",
+  "h": 1221,
+  "w": 541,
+  "d": 548,
+  "niche": "1225 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIL42NSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIL42VFE0",
+  "type": "vestavná",
+  "h": 1221,
+  "w": 541,
+  "d": 548,
+  "niche": "1225 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIL42VFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KUL22VFD0",
+  "type": "podstavná pod desku",
+  "h": 820,
+  "w": 598,
+  "d": 548,
+  "niche": "820 × 600 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KUL22VFD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KFD96APEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 731,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": "přívod vody (napojení na vodu)",
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KFD96APEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KFF96PIEP",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 706,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": "přívod vody (napojení na vodu)",
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KFF96PIEP.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KFI96AXEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 731,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KFI96AXEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KFN96AXEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 731,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KFN96AXEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KFN96VPEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 731,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KFN96VPEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGE36ALCA",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36ALCA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGE36AWCA",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36AWCA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGE39ALCA",
+  "type": "volně stojící 60 a méně",
+  "h": 2010,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39ALCA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGE39AWCA",
+  "type": "volně stojící 60 a méně",
+  "h": 2010,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39AWCA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGE49AICA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2010,
+  "w": 700,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AICA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGE49AWCA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2010,
+  "w": 700,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362CAF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362CAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362I1F",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362I1F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362IBF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362IBF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362ICF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362ICF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362LAF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362LAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362LBF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362LBF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362WCF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362WCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN36NLCK",
+  "type": "volně stojící 60 a méně",
+  "h": 1862,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN36NLCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN36NWCK",
+  "type": "volně stojící 60 a méně",
+  "h": 1862,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN36NWCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN36VIBT",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN36VIBT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN36VICT",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN36VICT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392I1F",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392I1F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392I2F",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392I2F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392ICF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392ICF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392LAG",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392LAG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392LBF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392LBF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392LCF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392LCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392WCF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392WCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392WDF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392WDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392XCF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392XCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN397ICT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN397ICT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39ACAF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39ACAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39AIAU",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39AIAU.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39AIBT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39AIBT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39LBCF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39LBCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39NLCK",
+  "type": "volně stojící 60 a méně",
+  "h": 2032,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39NLCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39NWCK",
+  "type": "volně stojící 60 a méně",
+  "h": 2032,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39NWCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39OCAF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39OCAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VCBT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VCBT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VIBT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VIBT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VICK",
+  "type": "volně stojící 60 a méně",
+  "h": 2032,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VICK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VICT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VICT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VLCK",
+  "type": "volně stojící 60 a méně",
+  "h": 2032,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VLCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VWCK",
+  "type": "volně stojící 60 a méně",
+  "h": 2032,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VWCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VXAU",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VXAU.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VXBT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VXBT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VXCT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VXCT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39XLCK",
+  "type": "volně stojící 60 a méně",
+  "h": 2032,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39XLCK.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN492IAF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN492IAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN492LAF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN492LAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN492LCF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN492LCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN492LDF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN492LDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN492XCF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN492XCF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN497ICT",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN497ICT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN497LDF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN497LDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN497WDF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN497WDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN49AIBT",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN49AIBT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN49AICT",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN49AICT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN49OCAF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN49OCAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN49VXCT",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN49VXCT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN86AIDR",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1860,
+  "w": 860,
+  "d": 810,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN86AIDR.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGP86AXB1N",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1860,
+  "w": 860,
+  "d": 810,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGP86AXB1N.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KMC85LBEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1895,
+  "w": 855,
+  "d": 666,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KMC85LBEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KBN96ADD0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 708,
+  "d": 548,
+  "niche": "1940 × 710 × 560",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KBN96ADD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KBN96NSE0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 691,
+  "d": 548,
+  "niche": "1940 × 710 × 560",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KBN96NSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KBN96VFE0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 708,
+  "d": 548,
+  "niche": "1940 × 710 × 560",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KBN96VFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KBN96VSE0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 691,
+  "d": 548,
+  "niche": "1940 × 710 × 560",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KBN96VSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIN96ADC0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 558,
+  "d": 548,
+  "niche": "1940 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIN96ADC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIN96NSE0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 541,
+  "d": 548,
+  "niche": "1940 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIN96NSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIN96VFD0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 558,
+  "d": 548,
+  "niche": "1940 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIN96VFD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIS86AFE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 545,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIS86AFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIV86VSE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIV86VSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KIV87VFE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIV87VFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN29VWEP",
+  "type": "volně stojící 60 a méně",
+  "h": 1610,
+  "w": 600,
+  "d": 650,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN29VWEP.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN36VLCG",
+  "type": "volně stojící 60 a méně",
+  "h": 1862,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN36VLCG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN36VWDG",
+  "type": "volně stojící 60 a méně",
+  "h": 1862,
+  "w": 595,
+  "d": 663,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN36VWDG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN516WCG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1612,
+  "w": 695,
+  "d": 755,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN516WCG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN51VWDG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1612,
+  "w": 695,
+  "d": 755,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN51VWDG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN562WCA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1862,
+  "w": 695,
+  "d": 755,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN562WCA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN566WCG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1862,
+  "w": 695,
+  "d": 755,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN566WCG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "GSN56VWDG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1862,
+  "w": 695,
+  "d": 755,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/GSN56VWDG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KAD93ABEP",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1787,
+  "w": 908,
+  "d": 707,
+  "niche": null,
+  "clr": null,
+  "ice": true,
+  "water": "přívod vody (napojení na vodu)",
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KAD93ABEP.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KAD93AIDP",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1787,
+  "w": 908,
+  "d": 707,
+  "niche": null,
+  "clr": null,
+  "ice": true,
+  "water": "přívod vody (napojení na vodu)",
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KAD93AIDP.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN362WDF",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN362WDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN367WCT",
+  "type": "volně stojící 60 a méně",
+  "h": 1860,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN367WCT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392IBF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392IBF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN392LDF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN392LDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN397LDF",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN397LDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN397WCT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN397WCT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39AIAT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39AIAT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VLCT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VLCT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN39VWDT",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN39VWDT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN492IDF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN492IDF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "KGN49VWDT",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGN49VWDT.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI41RADC0",
+  "type": "vestavná",
+  "h": 1221,
+  "w": 558,
+  "d": 548,
+  "niche": "1225 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI41RADC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI41RADD1",
+  "type": "vestavná",
+  "h": 1221,
+  "w": 558,
+  "d": 548,
+  "niche": "1225 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI41RADD1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI81RADC0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI81RADC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI81RSDC0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI81RSDC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI82LADD0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI82LADD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KU22LADD0",
+  "type": "podstavná pod desku",
+  "h": 820,
+  "w": 598,
+  "d": 548,
+  "niche": "820 × 600 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KU22LADD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KB96NNSE0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 691,
+  "d": 548,
+  "niche": "1940 × 710 × 560",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KB96NNSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KB96NSDD0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 708,
+  "d": 548,
+  "niche": "1940 × 710 × 560",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KB96NSDD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI86NHFE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86NHFE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI86NNSE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86NNSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI86NVSE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86NVSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI86VNSE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86VNSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI86VVSE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 541,
+  "d": 548,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI86VVSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI96NADC0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 558,
+  "d": 548,
+  "niche": "1940 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI96NADC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI96NNSE0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 541,
+  "d": 548,
+  "niche": "1940 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI96NNSE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KI96NSDC0",
+  "type": "vestavná",
+  "h": 1935,
+  "w": 558,
+  "d": 548,
+  "niche": "1940 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KI96NSDC0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "GI11VADE0",
+  "type": "podstavná pod desku",
+  "h": 712,
+  "w": 558,
+  "d": 545,
+  "niche": "720 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/GI11VADE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "GI81NACD0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 545,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/GI81NACD0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "GI81NACE0",
+  "type": "vestavná",
+  "h": 1772,
+  "w": 558,
+  "d": 545,
+  "niche": "1775 × 560 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/GI81NACE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "GU21NADE0",
+  "type": "podstavná pod desku",
+  "h": 820,
+  "w": 598,
+  "d": 548,
+  "niche": "820 × 600 × 550",
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/GU21NADE0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KF96DAXEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 731,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": "přívod vody (napojení na vodu)",
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KF96DAXEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KF96NAXEA",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1830,
+  "w": 905,
+  "d": 731,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KF96NAXEA.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG39NAIAU",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG39NAIAU.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG39NAXAG",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG39NAXAG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG39NVIAG",
+  "type": "volně stojící 60 a méně",
+  "h": 2030,
+  "w": 600,
+  "d": 665,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG39NVIAG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG49N4XAF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG49N4XAF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG49NAIBG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG49NAIBG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG49NSBBF",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG49NSBBF.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG49NVIAG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG49NVIAG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "KG49NVIBG",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 2030,
+  "w": 700,
+  "d": 667,
+  "niche": null,
+  "clr": null,
+  "ice": null,
+  "water": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/KG49NVIBG.pdf",
+  "verify": false,
+  "note": null
  }
 ]

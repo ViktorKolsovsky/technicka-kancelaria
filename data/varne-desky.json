@@ -54,7 +54,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/aeg-hk654400xb/",
   "verify": true,
-  "note": "Zdroj uvádí indukci (touch, 4 zóny), seznam uvádí 'Sklokeramika' - rozpor, použit typ dle zdroje. Skladem u Housemode.cz (13 490 Kč). Výřez, napětí ani příkon nejsou ve zdroji uvedeny."
+  "note": "Zdroj uvádí indukci (touch, 4 zóny), seznam uvádí 'Sklokeramika' - rozpor, použit typ dle zdroje. Výřez, napětí ani příkon nejsou ve zdroji uvedeny."
  },
  {
   "brand": "AEG",
@@ -92,7 +92,7 @@
   "avail": false,
   "source": "https://www.datart.cz/indukcni-varna-deska-aeg-iae64431fb.html",
   "verify": true,
-  "note": "Napětí 400 V uvedeno na Datartu jako 'Připojení', neověřeno v návodu. Výřez a zabudovací výška nenalezeny. Datart: Není skladem."
+  "note": "Napětí 400 V uvedeno na Datartu jako 'Připojení', neověřeno v návodu. Výřez a zabudovací výška nenalezeny."
  },
  {
   "brand": "AEG",
@@ -111,7 +111,7 @@
   "avail": null,
   "source": "https://www.datart.cz/indukcni-varna-deska-aeg-mastery-ikb64413fb-cerna.html",
   "verify": true,
-  "note": "Napětí 220-240 V / 400 V podle Datartu. Dostupnost je rozporná: Datart uvádí Není skladem a cenu 0 Kč (nespolehlivé), Housemode.cz skladem za 12 490 Kč. Rozměry shodné i na Zbozi.cz."
+  "note": "Napětí 220-240 V / 400 V podle Datartu. Rozměry shodné i na Zbozi.cz."
  },
  {
   "brand": "AEG",
@@ -244,7 +244,7 @@
   "avail": true,
   "source": "https://www.planeo.cz/aeg-ti84ib30fb",
   "verify": true,
-  "note": "Výřez 750x490 uveden jako Rozměry pro vestavbu, pravděpodobně výřez, ověřit. Napětí a připojení neuvedeny. Prodejce uvádí skladem 2 ks."
+  "note": "Výřez 750x490 uveden jako Rozměry pro vestavbu, pravděpodobně výřez, ověřit. Napětí a připojení neuvedeny."
  },
  {
   "brand": "AEG",
@@ -263,7 +263,7 @@
   "avail": null,
   "source": "https://www.galaxus.ch/en/s2/product/aeg-tk85im00fb-78-cm-induction-hob-cooktop-53866073",
   "verify": true,
-  "note": "Z prodejní stránky je uvedena jen šířka 780 mm a příkon 7,35 kW. Hloubka, výřez, napětí chybí; ověřit u výrobce. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Z prodejní stránky je uvedena jen šířka 780 mm a příkon 7,35 kW. Hloubka, výřez, napětí chybí; ověřit u výrobce. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -282,7 +282,7 @@
   "avail": null,
   "source": "https://www.zajadacz.de/documents/AZ_DB_DA_Datasheet_TO64IA0FXB.pdf",
   "verify": true,
-  "note": "Technický list z distribuce Zajadacz. Výška desky chybí. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Technický list z distribuce Zajadacz. Výška desky chybí. Doplněno z instalačního diagramu."
  },
  {
   "brand": "Amica",
@@ -548,7 +548,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/amica-dp-6413-bg/",
   "verify": true,
-  "note": "Výřez ani výška pro vestavbu nejsou ve zdroji uvedeny. Dle zdroje skladem u více prodejců. Kódy s příponou LZBG jsou jiné varianty, nepoužity."
+  "note": "Výřez ani výška pro vestavbu nejsou ve zdroji uvedeny. Kódy s příponou LZBG jsou jiné varianty, nepoužity."
  },
  {
   "brand": "Amica",
@@ -567,7 +567,7 @@
   "avail": null,
   "source": "https://www.datart.cz/plynova-varna-deska-amica-retro-drp-6412-dw-kremova.html",
   "verify": true,
-  "note": "Retro varianta, krémová (slonová kost). Výška pro vestavbu 509 mm dle zdroje (installHeight). Cena u zdroje 4 799 Kč. Dostupnost jen termínem 8. 12. 2026, stav skladu neuveden."
+  "note": "Retro varianta, krémová (slonová kost). Výška pro vestavbu 509 mm dle zdroje (installHeight)."
  },
  {
   "brand": "Amica",
@@ -605,7 +605,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/amica-ds-6423-b/",
   "verify": true,
-  "note": "Sklokeramika, dotyková ovládání, 4 zóny (HiLight, včetně oválné a dvojité). Výřez, napětí a příkon ve zdroji chybí. Skladem u většiny prodejců."
+  "note": "Sklokeramika, dotyková ovládání, 4 zóny (HiLight, včetně oválné a dvojité). Výřez, napětí a příkon ve zdroji chybí."
  },
  {
   "brand": "Amica",
@@ -738,7 +738,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/amica-pi6542phtsun-3-0-studio/",
   "verify": true,
-  "note": "Popis uvádí napětí 230 V nebo 400 V. Rozměry v tabulce 592x522x49, v popisu 600x510x40 - rozpor. Výřez, příkon a připojení chybí. Dle zdroje skladem u více prodejců."
+  "note": "Popis uvádí napětí 230 V nebo 400 V. Rozměry v tabulce 592x522x49, v popisu 600x510x40 - rozpor. Výřez, příkon a připojení chybí."
  },
  {
   "brand": "Amica",
@@ -776,7 +776,7 @@
   "avail": true,
   "source": "https://www.baumatic.cz/index.php/varne-desky/",
   "verify": false,
-  "note": "Rozměry v tabulce výrobce jsou uvedeny jako 520 x 590 x 60 (hloubka x šířka x výška), šířka 590 odpovídá 60 cm desce. Přípojka pevná dle typu připojení (nebyla explicitně uvedena). Dostupnost odvozena z toho, že je v katalogu na webu výrobce s cenou. Doplněno z výkresu výrobce (baumatic.cz)."
+  "note": "Rozměry v tabulce výrobce jsou uvedeny jako 520 x 590 x 60 (hloubka x šířka x výška), šířka 590 odpovídá 60 cm desce. Přípojka pevná dle typu připojení (nebyla explicitně uvedena). Doplněno z výkresu výrobce (baumatic.cz)."
  },
  {
   "brand": "Baumatic",
@@ -795,7 +795,7 @@
   "avail": true,
   "source": "https://www.baumatic.cz/index.php/varne-desky/",
   "verify": false,
-  "note": "Plynová deska s el. pojistkou 3 A (0,8 kW elektro). Rozměry z tabulky výrobce, výřez uveden jako 473 x 553. Dostupnost odvozena z katalogu výrobce. Doplněno z výkresu výrobce (baumatic.cz), model BGP650GBL."
+  "note": "Plynová deska s el. pojistkou 3 A (0,8 kW elektro). Rozměry z tabulky výrobce, výřez uveden jako 473 x 553. Doplněno z výkresu výrobce (baumatic.cz), model BGP650GBL."
  },
  {
   "brand": "Baumatic",
@@ -814,7 +814,7 @@
   "avail": true,
   "source": "https://www.baumatic.cz/index.php/varne-desky/",
   "verify": false,
-  "note": "Plynová deska 75 cm s el. pojistkou 3 A (0,8 kW elektro). Celkový výkon hořáků 10,8 kW. Dostupnost odvozena z katalogu výrobce. Doplněno z výkresu výrobce (baumatic.cz), model BGP750GBL."
+  "note": "Plynová deska 75 cm s el. pojistkou 3 A (0,8 kW elektro). Celkový výkon hořáků 10,8 kW. Doplněno z výkresu výrobce (baumatic.cz), model BGP750GBL."
  },
  {
   "brand": "Baumatic",
@@ -833,7 +833,7 @@
   "avail": true,
   "source": "https://www.baumatic.cz/index.php/varne-desky/",
   "verify": false,
-  "note": "Dvouzónová 30 cm deska. Rozměry z tabulky výrobce (hloubka x šířka x výška u desky 520 x 288 x 55). Dostupnost odvozena z katalogu výrobce. Zdroj neuvádí vidlici ani způsob připojení. Doplněno z výkresu výrobce (baumatic.cz)."
+  "note": "Dvouzónová 30 cm deska. Rozměry z tabulky výrobce (hloubka x šířka x výška u desky 520 x 288 x 55). Zdroj neuvádí vidlici ani způsob připojení. Doplněno z výkresu výrobce (baumatic.cz)."
  },
  {
   "brand": "Baumatic",
@@ -1319,7 +1319,7 @@
   "h": 45,
   "cw": 560,
   "cd": 480,
-  "ih": null,
+  "ih": 45,
   "volt": null,
   "plug": null,
   "kw": null,
@@ -1338,7 +1338,7 @@
   "h": 45,
   "cw": 560,
   "cd": 480,
-  "ih": null,
+  "ih": 45,
   "volt": null,
   "plug": null,
   "kw": null,
@@ -1376,7 +1376,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -1395,7 +1395,7 @@
   "h": 55,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 55,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -1414,7 +1414,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -1433,10 +1433,10 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
-  "kw": null,
+  "kw": 7.4,
   "conn": "Kábel 110 cm dodávaný; istenie ani počet fáz nie sú uvedené, celkový príkon nie je uvedený.",
   "avail": null,
   "source": "https://media3.bsh-group.com/Documents/specsheet/de-DE/PIF675FC1E.pdf",
@@ -1802,7 +1802,7 @@
   "avail": null,
   "source": "https://www.alza.cz/candy-ch-64-dvt-d5508236.htm",
   "verify": true,
-  "note": "Zdroj je retailer, bez katalógového listu. Výřez a príkon nie sú uvedené. Dostupnosť v čase čítania neznáma."
+  "note": "Zdroj je retailer, bez technického listu. Výřez a príkon nie sú uvedené. Dostupnosť v čase čítania neznáma."
  },
  {
   "brand": "Candy",
@@ -2011,7 +2011,7 @@
   "avail": false,
   "source": "https://www.datart.cz/plynova-varna-deska-candy-idea-csg6b-4u2-cerna.html",
   "verify": true,
-  "note": "Datart uvádí výšku pro vestavbu 420 mm (výška skříňky, ne výška desky). Výška desky nenalezena. Celkový výkon 7,2 kW (u plynu nezapisován). Materiál desky v textu rozporný (sklo / nerez). Stránka: není skladem, cena 0 Kč."
+  "note": "Datart uvádí výšku pro vestavbu 420 mm (výška skříňky, ne výška desky). Výška desky nenalezena. Celkový výkon 7,2 kW (u plynu nezapisován). Materiál desky v textu rozporný (sklo / nerez)."
  },
  {
   "brand": "Candy",
@@ -2619,7 +2619,7 @@
   "avail": true,
   "source": "https://aio.lv/en/product--dedietrich-dpi4420b--11111852.md",
   "verify": true,
-  "note": "Zdroj je lotyšský prodejce. Výška a napětí nejsou uvedeny, připojení jen odkazem na montážní návod. Dostupnost: na objednávku, 2 ks skladem (údaj z prodejní stránky, aktualizace 2026-01-13)."
+  "note": "Zdroj je lotyšský prodejce. Výška a napětí nejsou uvedeny, připojení jen odkazem na montážní návod."
  },
  {
   "brand": "De Dietrich",
@@ -2657,7 +2657,7 @@
   "avail": true,
   "source": "https://www.alza.cz/de-dietrich-dpi4831w-d12902000.htm",
   "verify": true,
-  "note": "Výřez a příkon nejsou uvedeny. Stránka uvádí 230 V i 400 V. Skladem: více než 5 ks u dodavatele."
+  "note": "Výřez a příkon nejsou uvedeny. Stránka uvádí 230 V i 400 V."
  },
  {
   "brand": "De Dietrich",
@@ -2676,7 +2676,7 @@
   "avail": null,
   "source": "https://witt.dk/Files/Documents/Ebooks/De_Dietrich_2022_ENG/page_168.html",
   "verify": true,
-  "note": "Katalog distributora Witt (DK) z roku 2022. Údaje o zabudování (56x558x488) uvedeny jako výřez, není to ověřeno jinak. Napětí: 220-240 V a 400 V (16 A). Zástrčka ani dostupnost nejsou uvedeny."
+  "note": "Zdroj je distributor Witt (DK). Údaje o zabudování (56x558x488) uvedeny jako výřez, není to ověřeno jinak. Napětí: 220-240 V a 400 V (16 A). Zástrčka ani dostupnost nejsou uvedeny."
  },
  {
   "brand": "De Dietrich",
@@ -2695,7 +2695,7 @@
   "avail": null,
   "source": "https://www.appliancesdirect.co.uk/p/dpi7670xu/de-dietrich-dpi7670xu-corium-4-zone-induction-hob-hob",
   "verify": true,
-  "note": "Prodejce uvádí výřez 560x490 a rozměr 65x52x7 cm. Napětí a instalační výška nejsou uvedené. Příkon 7,4 kW podle katalogu witt.dk (zdroj neuveden)."
+  "note": "Prodejce uvádí výřez 560x490 a rozměr 65x52x7 cm. Napětí a instalační výška nejsou uvedené. Příkon 7,4 kW podle witt.dk (zdroj neuveden)."
  },
  {
   "brand": "De Dietrich",
@@ -2733,7 +2733,7 @@
   "avail": false,
   "source": "https://witt.dk/Files/Documents/Ebooks/De_Dietrich_2022_ENG/page_166.html",
   "verify": true,
-  "note": "Katalog Witt 2022: přiřazení sloupců k modelům podle pozice, nejisté (šířka 783 mm neodpovídá 80cm modelu, ověřit). Napětí 220-240 V (32 A) nebo 400 V (16 A). Prodejce digitec.ch uvádí 'momentálně není skladem'."
+  "note": "Zdroj Witt: přiřazení sloupců k modelům podle pozice, nejisté (šířka 783 mm neodpovídá 80cm modelu, ověřit). Napětí 220-240 V (32 A) nebo 400 V (16 A)."
  },
  {
   "brand": "De Dietrich",
@@ -2752,7 +2752,7 @@
   "avail": null,
   "source": "https://witt.dk/Files/Documents/Ebooks/De_Dietrich_2022_ENG/page_164.html",
   "verify": true,
-  "note": "Zdroj je katalóg distribútora witt.dk, nie výrobcu. Údaj 'Built-in HxWxD 60x900x490' je interpretovaný ako zabudovacia výška 60 mm a výřez 900x490 mm. Výška desky chýba. Zástrčka nie je uvedená."
+  "note": "Zdroj je distribútor witt.dk, nie výrobcu. Údaj 'Built-in HxWxD 60x900x490' je interpretovaný ako zabudovacia výška 60 mm a výřez 900x490 mm. Výška desky chýba. Zástrčka nie je uvedená."
  },
  {
   "brand": "Electrolux",
@@ -2809,7 +2809,7 @@
   "avail": false,
   "source": "https://www.ox.ee/en/product/1576695",
   "verify": true,
-  "note": "Údaje z e-shopu ox.ee (Estónsko). Podľa e-shopu nie je skladom, očakávaná dodávka 20.12.2026. Zabudovacia výška chýba. Zástrčka nie je uvedená."
+  "note": "Údaje z e-shopu ox.ee (Estónsko). Zabudovacia výška chýba. Zástrčka nie je uvedená."
  },
  {
   "brand": "Electrolux",
@@ -2961,7 +2961,7 @@
   "avail": true,
   "source": "https://www.alza.cz/electrolux-kgs6426sx-d5360166.htm",
   "verify": true,
-  "note": "Zdroj prodejce; výřez nezjištěn; skladem"
+  "note": "Zdroj prodejce; výřez nezjištěn"
  },
  {
   "brand": "Electrolux",
@@ -2980,7 +2980,7 @@
   "avail": false,
   "source": "https://www.datart.cz/indukcni-varna-deska-electrolux-kiv634i-cerna.html",
   "verify": true,
-  "note": "Zdroj prodejce; napětí 220-240 V; výška a výkon nezjištěny; prodejce uvádí V x Š 56 x 49 cm, nejasné zda výřez; aktuálně není skladem"
+  "note": "Zdroj prodejce; napětí 220-240 V; výška a výkon nezjištěny; prodejce uvádí V x Š 56 x 49 cm, nejasné zda výřez"
  },
  {
   "brand": "Electrolux",
@@ -3265,7 +3265,7 @@
   "avail": true,
   "source": "https://www.alza.cz/gorenje-ect321bcsc-d5450138.htm",
   "verify": true,
-  "note": "Oficiální stránka Gorenje (tn.gorenje.com) přesměrovala, použit obchod; výřez a příkon chybí; skladem (dle obchodu)."
+  "note": "Oficiální stránka Gorenje (tn.gorenje.com) přesměrovala, použit obchod; výřez a příkon chybí."
  },
  {
   "brand": "Gorenje",
@@ -3550,7 +3550,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/guzzanti-gz-8201/",
   "verify": true,
-  "note": "Srovnávač zbozi.cz; celkový výkon 3,88 kW (2 hořáky, plyn); výřez nezjištěn; skladem u více prodejců Doplněno z nákresu v návodu výrobce (guzzanti.cz)."
+  "note": "Srovnávač zbozi.cz; celkový výkon 3,88 kW (2 hořáky, plyn); výřez nezjištěn. Doplněno z nákresu v návodu výrobce (guzzanti.cz)."
  },
  {
   "brand": "Guzzanti",
@@ -3683,7 +3683,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/guzzanti-gz-8302a/",
   "verify": true,
-  "note": "Dotykové ovládanie, 4 plotýnky. Skladom u OnlineShop (agregátor zbozi.cz). Výrez a napätie nenájdené, potvrdiť v návode. Doplněno z nákresu v návodu výrobce (guzzanti.cz)."
+  "note": "Dotykové ovládanie, 4 plotýnky. Výrez a napätie nenájdené, potvrdiť v návode. Doplněno z nákresu v návodu výrobce (guzzanti.cz)."
  },
  {
   "brand": "Guzzanti",
@@ -3911,7 +3911,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/hoover-hh64dct/",
   "verify": true,
-  "note": "Výška 46,5 mm z agregátora zbozi.cz (zaokrúhlené na 47 mm). Šírka 59 cm v parametroch, v popise 60 cm. Výrez, napätie a príkon nenájdené. Skladom u viacerých predajcov."
+  "note": "Výška 46,5 mm z agregátora zbozi.cz (zaokrúhlené na 47 mm). Šírka 59 cm v parametroch, v popise 60 cm. Výrez, napätie a príkon nenájdené."
  },
  {
   "brand": "Hoover",
@@ -3930,7 +3930,7 @@
   "avail": true,
   "source": "https://www.zbozi.cz/vyrobek/hoover-hh64dbb3p/",
   "verify": true,
-  "note": "Zoznam uvádza sklokeramiku, zbozi.cz opisuje ako indukčnú sklokeramickú dosku (rozpor, nepotvrdené). Výška 50,5 mm, skladom u 2jakost.cz (agregátor). Výrez a napätie nenájdené."
+  "note": "Zoznam uvádza sklokeramiku, zbozi.cz opisuje ako indukčnú sklokeramickú dosku (rozpor, nepotvrdené). Výška 50,5 mm. Výrez a napätie nenájdené."
  },
  {
   "brand": "IKEA",
@@ -4272,7 +4272,7 @@
   "avail": false,
   "source": "https://klarstein.co.uk/Home-Appliances/Masterzone-90-Slim-Flex-induction-hob-built-in-4-hobs-2-flex-zones-ThermoBoost-Smart-Flex-Technology-max-7200-watts.html",
   "verify": false,
-  "note": "Rozměry a výřez z výrobcovy stránky (klarstein.co.uk), rozměry uvedeny jako 90 x 6 x 38 cm (WxHxD). Napětí 230/400 V vyplněno z dvojího uvedení napětí, přepojitelnost nebo typ zapojení na štítku nepotvrzen. Výška pod deskou nezjištěna. Produkt aktuálně není skladem. Doplněno z instalačního nákresu v návodu výrobce (klarstein, chal-tec)."
+  "note": "Rozměry a výřez z výrobcovy stránky (klarstein.co.uk), rozměry uvedeny jako 90 x 6 x 38 cm (WxHxD). Napětí 230/400 V vyplněno z dvojího uvedení napětí, přepojitelnost nebo typ zapojení na štítku nepotvrzen. Výška pod deskou nezjištěna. Doplněno z instalačního nákresu v návodu výrobce (klarstein, chal-tec)."
  },
  {
   "brand": "Klarstein",
@@ -4291,7 +4291,7 @@
   "avail": false,
   "source": "https://www.klarstein.co.uk/Home-Appliances/MultiChef-4-induction-and-gas-hobs-4-cooking-zones-2-gas-burners-2-induction-hobs-FlexZone-Black.html",
   "verify": false,
-  "note": "Rozměry uvedeny jako 60 x 11 x 51 cm (WxHxD), výška 11 cm zapsána jako h=110 mm. Výřez, zabudovací výška a napětí zdroj neuvádí. Produkt není skladem. Návod na manualslib obsahuje jen popis zón, bez rozměrů."
+  "note": "Rozměry uvedeny jako 60 x 11 x 51 cm (WxHxD), výška 11 cm zapsána jako h=110 mm. Výřez, zabudovací výška a napětí zdroj neuvádí. Návod na manualslib obsahuje jen popis zón, bez rozměrů."
  },
  {
   "brand": "Klarstein",
@@ -5013,7 +5013,7 @@
   "avail": null,
   "source": "https://www.planeo.cz/mora-vdst-651-ff",
   "verify": true,
-  "note": "Rozměry, napětí a příkon z katalogu prodejce (planeo), ne od výrobce; výřez a připojení nenalezeny."
+  "note": "Rozměry, napětí a příkon od prodejce (planeo), ne od výrobce; výřez a připojení nenalezeny."
  },
  {
   "brand": "Mora",
@@ -5288,9 +5288,9 @@
   "w": 572,
   "d": 512,
   "h": 56,
-  "cw": null,
-  "cd": null,
-  "ih": null,
+  "cw": 576,
+  "cd": 516,
+  "ih": 56,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -5309,7 +5309,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -5328,7 +5328,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -5347,7 +5347,7 @@
   "h": 45,
   "cw": 560,
   "cd": 480,
-  "ih": null,
+  "ih": 45,
   "volt": null,
   "plug": null,
   "kw": null,
@@ -5366,7 +5366,7 @@
   "h": 54,
   "cw": 560,
   "cd": 480,
-  "ih": null,
+  "ih": 45,
   "volt": null,
   "plug": null,
   "kw": null,
@@ -5385,7 +5385,7 @@
   "h": 58,
   "cw": 610,
   "cd": 480,
-  "ih": null,
+  "ih": 45,
   "volt": null,
   "plug": null,
   "kw": null,
@@ -5404,7 +5404,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
   "kw": 4.6,
@@ -5423,7 +5423,7 @@
   "h": 51,
   "cw": 880,
   "cd": 330,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": false,
   "kw": 7.4,
@@ -5442,7 +5442,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230 V",
   "plug": null,
   "kw": 7.4,
@@ -5499,7 +5499,7 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
+  "ih": 51,
   "volt": "230/400 V",
   "plug": null,
   "kw": 7.4,
@@ -5868,7 +5868,7 @@
   "avail": null,
   "source": "https://www.manualslib.de/manual/1266125/Aeg-Hkb64453Nb.html",
   "verify": true,
-  "note": "Návod na manualslib uvádí plynové hoření (8,5 kW plyn), zatímco seznam uvádí Sklokeramika; rozměry ve zdroji nejsou jednoznačné. Ověřit. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Návod na manualslib uvádí plynové hoření (8,5 kW plyn), zatímco seznam uvádí Sklokeramika; rozměry ve zdroji nejsou jednoznačné. Ověřit. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -5963,7 +5963,7 @@
   "avail": null,
   "source": "https://dwn.alza.cz/Files/infolist/13024092/949598234_HU.PDF",
   "verify": true,
-  "note": "Technický list potvrzuje vestavnou indukci s 5 zónami (kruhové zóny 21 cm), spotřebu 188,2 Wh/kg a normu EN 60350-2. Rozměry, výřez, napětí a příkon chybí. Stránka alza.hu nebyla načtena, dokument je v maďarštině. Doplnit z webu výrobce. Doplněno z instalačního diagramu (katalog AEG 2026/27). Varianta zapuštěná: výřez 774 × 514 mm."
+  "note": "Technický list potvrzuje vestavnou indukci s 5 zónami (kruhové zóny 21 cm), spotřebu 188,2 Wh/kg a normu EN 60350-2. Rozměry, výřez, napětí a příkon chybí. Stránka alza.hu nebyla načtena, dokument je v maďarštině. Doplnit z webu výrobce. Doplněno z instalačního diagramu. Varianta zapuštěná: výřez 774 × 514 mm."
  },
  {
   "brand": "AEG",
@@ -5982,7 +5982,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "Baumatic",
@@ -6400,7 +6400,7 @@
   "avail": null,
   "source": "https://witt.dk/Files/Documents/Ebooks/De_Dietrich_2022_ENG/page_83.html",
   "verify": true,
-  "note": "Katalog distributora uvádí 'built-in' rozměry H60 x W560 x D490; interpretováno jako výřez, není potvrzeno. Chybí napětí a způsob připojení. Zdroj není výrobce."
+  "note": "Distributor uvádí 'built-in' rozměry H60 x W560 x D490; interpretováno jako výřez, není potvrzeno. Chybí napětí a způsob připojení. Zdroj není výrobce."
  },
  {
   "brand": "De Dietrich",
@@ -6419,7 +6419,7 @@
   "avail": null,
   "source": "https://witt.dk/Files/Documents/Ebooks/De_Dietrich_2022_ENG/page_82.html",
   "verify": true,
-  "note": "Katalog distributora sdílí údaje s DPI7670W/X: built-in H60 x W560 x D490, 7,4 kW. Oficiální stránka dedietrich.co.uk nemá rozměry ani napětí. Chybí napětí a připojení."
+  "note": "Distributor sdílí údaje s DPI7670W/X: built-in H60 x W560 x D490, 7,4 kW. Oficiální stránka dedietrich.co.uk nemá rozměry ani napětí. Chybí napětí a připojení."
  },
  {
   "brand": "De Dietrich",
@@ -6434,11 +6434,11 @@
   "volt": null,
   "plug": null,
   "kw": 7.4,
-  "conn": "katalog uvádí možnost připojení na třífázovou síť",
+  "conn": "zdroj uvádí možnost připojení na třífázovou síť",
   "avail": null,
   "source": "https://witt.dk/Files/Documents/Ebooks/De_Dietrich_2022_ENG/page_78.html",
   "verify": true,
-  "note": "Katalog distributora uvádí 'built-in' rozměry H60 x W560 x D490; interpretováno jako výřez, není potvrzeno. Chybí napětí a způsob připojení. Zdroj není výrobce."
+  "note": "Distributor uvádí 'built-in' rozměry H60 x W560 x D490; interpretováno jako výřez, není potvrzeno. Chybí napětí a způsob připojení. Zdroj není výrobce."
  },
  {
   "brand": "De Dietrich",
@@ -6495,7 +6495,7 @@
   "avail": null,
   "source": "https://www.mediamarkt.nl/en/product/_electrolux-lir60430-induction-hob-built-in-induction-width-56-cm-power-adapter-144357940.html",
   "verify": true,
-  "note": "Zdroj prodejce, rozměry desky nezjištěny (jen šířka 56 cm v názvu); výřez přibližně 560x490; napětí 220-240 V; v názvu zmíněn power adapter, zástrčka nejistá Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+  "note": "Zdroj prodejce, rozměry desky nezjištěny (jen šířka 56 cm v názvu); výřez přibližně 560x490; napětí 220-240 V; v názvu zmíněn power adapter, zástrčka nejistá"
  },
  {
   "brand": "Fagor",
@@ -6818,7 +6818,7 @@
   "avail": null,
   "source": "https://www.netrauta.fi/induktioliesitaso-kluge-kpi3003bb-2-keittoaluetta",
   "verify": true,
-  "note": "Finský e-shop: 2 varné zóny, cena 189 EUR. Rozměry, výřez, napětí ani příkon se ve stažené stránce nenašly (stránka se zkrátila, zdroj jen navigace a metadata). Doplnit z návodu KLUGE."
+  "note": "Finský e-shop: 2 varné zóny. Rozměry, výřez, napětí ani příkon se ve stažené stránce nenašly (stránka se zkrátila, zdroj jen navigace a metadata). Doplnit z návodu KLUGE."
  },
  {
   "brand": "Kluge",
@@ -6837,7 +6837,7 @@
   "avail": true,
   "source": "https://aio.lv/en/product--kluge-kpi6015b--11646801.md",
   "verify": true,
-  "note": "Lotyšský prodejce: 4 zóny, nominální výkony zón 1500/1200/1200/1500 W, booster 2100/1500/1500/2100 W (součet nominálních zón 5,4 kW, celkový příkon zdroj neuvádí). Rozměry a výřez nenalezeny, jen fráze 'kompatibilní výřez'. Skladem 2 ks k datu zdroje."
+  "note": "Lotyšský prodejce: 4 zóny, nominální výkony zón 1500/1200/1200/1500 W, booster 2100/1500/1500/2100 W (součet nominálních zón 5,4 kW, celkový příkon zdroj neuvádí). Rozměry a výřez nenalezeny, jen fráze 'kompatibilní výřez'."
  },
  {
   "brand": "Kluge",
@@ -6989,7 +6989,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7008,7 +7008,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7027,7 +7027,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7046,7 +7046,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7065,7 +7065,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7084,7 +7084,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7103,7 +7103,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7122,7 +7122,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7141,7 +7141,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7160,7 +7160,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7179,7 +7179,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7198,7 +7198,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7217,7 +7217,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7236,7 +7236,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7255,7 +7255,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7274,7 +7274,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7293,7 +7293,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7312,7 +7312,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7331,7 +7331,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7350,7 +7350,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7369,7 +7369,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7388,7 +7388,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7407,7 +7407,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7426,7 +7426,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7445,7 +7445,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7464,7 +7464,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7483,7 +7483,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7502,7 +7502,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7521,7 +7521,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7540,7 +7540,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7559,7 +7559,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7597,7 +7597,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7616,7 +7616,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7635,7 +7635,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7654,7 +7654,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7673,7 +7673,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7692,7 +7692,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7711,7 +7711,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7730,7 +7730,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7749,7 +7749,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7768,7 +7768,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7787,7 +7787,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7806,7 +7806,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7825,7 +7825,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -7844,7 +7844,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7863,7 +7863,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7882,7 +7882,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7901,7 +7901,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7920,7 +7920,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7939,7 +7939,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7958,7 +7958,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7977,7 +7977,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -7996,7 +7996,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8015,7 +8015,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8034,7 +8034,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8053,7 +8053,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8072,7 +8072,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8091,7 +8091,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8110,7 +8110,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8129,7 +8129,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8148,7 +8148,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8167,7 +8167,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8186,7 +8186,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8205,7 +8205,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8224,7 +8224,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8243,7 +8243,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8262,7 +8262,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8281,7 +8281,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8300,7 +8300,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8319,7 +8319,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8338,7 +8338,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8357,7 +8357,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8376,7 +8376,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8395,7 +8395,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "AEG",
@@ -8414,7 +8414,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Electrolux",
@@ -8433,7 +8433,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry ŠxH. Výřez doplnit z návodu."
+  "note": "Výřez doplnit z návodu."
  },
  {
   "brand": "Gorenje",
@@ -8850,7 +8850,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Prac. deska 38–40 mm, okolo min. 50 mm, pod deskou min. 50 mm.",
+  "note": "Prac. deska 38–40 mm, okolo min. 50 mm, pod deskou min. 50 mm.",
   "brand": "Concept"
  },
  {
@@ -8869,7 +8869,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Domino. Prac. deska 38–40 mm, pod deskou min. 50 mm.",
+  "note": "Domino. Prac. deska 38–40 mm, pod deskou min. 50 mm.",
   "brand": "Concept"
  },
  {
@@ -8888,7 +8888,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Plyn G20 / PB po výměně trysek, přípojka G1/2\". Pod deskou min. 25 mm.",
+  "note": "Plyn G20 / PB po výměně trysek, přípojka G1/2\". Pod deskou min. 25 mm.",
   "brand": "Concept"
  },
  {
@@ -8907,7 +8907,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Rozměry převzaty z PDV7460wh, ověřit.",
+  "note": "Rozměry převzaty z PDV7460wh, ověřit.",
   "brand": "Concept"
  },
  {
@@ -8926,7 +8926,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Zapojení do běžné zásuvky 230 V, zabudování do roviny. Rozměry nenalezeny.",
+  "note": "Zapojení do běžné zásuvky 230 V, zabudování do roviny. Rozměry nenalezeny.",
   "brand": "Concept"
  },
  {
@@ -8938,15 +8938,15 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
-  "volt": null,
+  "ih": 51,
+  "volt": "220-240 V",
   "plug": null,
   "kw": 7.4,
   "conn": null,
   "avail": null,
   "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/vareni-a-peceni/varne-desky/indukcni-desky/EH65KHFB1E",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Výřez 560 × 490–500, prac. deska min. 16 mm, od zdi min. 40 mm."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Výřez 560 × 490–500, prac. deska min. 16 mm, od zdi min. 40 mm."
  },
  {
   "brand": "Siemens",
@@ -8957,15 +8957,15 @@
   "h": 51,
   "cw": 560,
   "cd": 490,
-  "ih": null,
-  "volt": null,
+  "ih": 51,
+  "volt": "220-240 V",
   "plug": null,
   "kw": 7.4,
   "conn": null,
   "avail": null,
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED65KHSB1E.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Výřez 560 × 490–500 (stejný výkres jako EH65KHFB1E)."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Výřez 560 × 490–500 (stejný výkres jako EH65KHFB1E)."
  },
  {
   "brand": "Siemens",
@@ -8976,15 +8976,15 @@
   "h": 51,
   "cw": 750,
   "cd": 490,
-  "ih": null,
-  "volt": null,
+  "ih": 51,
+  "volt": "220-240 V",
   "plug": null,
   "kw": 7.4,
   "conn": null,
   "avail": null,
   "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EH85KHFB1E.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Výřez 750 × 490–500, prac. deska min. 16 mm."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Výřez 750 × 490–500, prac. deska min. 16 mm."
  },
  {
   "brand": "Gorenje",
@@ -9003,7 +9003,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Stejné rozměry jako GI6421SYB."
+  "note": "Rozměry z gorenje.com. Stejné rozměry jako GI6421SYB."
  },
  {
   "brand": "Gorenje",
@@ -9022,7 +9022,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Classico, béžová."
+  "note": "Rozměry z gorenje.com. Classico, béžová."
  },
  {
   "brand": "Gorenje",
@@ -9041,7 +9041,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Classico, černá. Převzato z EC642CLI."
+  "note": "Rozměry z gorenje.com. Classico, černá. Převzato z EC642CLI."
  },
  {
   "brand": "Gorenje",
@@ -9060,7 +9060,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry dle standardu Gorenje 60 cm, ověřit."
+  "note": "Rozměry z gorenje.com. Rozměry dle standardu Gorenje 60 cm, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -9079,7 +9079,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Výřez dle řady GW642, ověřit."
+  "note": "Rozměry z gorenje.com. Výřez dle řady GW642, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -9098,7 +9098,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Výřez dle řady GW642, ověřit."
+  "note": "Rozměry z gorenje.com. Výřez dle řady GW642, ověřit."
  },
  {
   "brand": "Gorenje",
@@ -9117,7 +9117,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Výřez dle řady GW642, ověřit."
+  "note": "Rozměry z gorenje.com. Výřez dle řady GW642, ověřit."
  },
  {
   "brand": "Hisense",
@@ -9136,7 +9136,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Hisense",
@@ -9155,7 +9155,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Mican",
@@ -9174,7 +9174,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Mican 01/2026. 6,6 kW."
+  "note": "6,6 kW."
  },
  {
   "brand": "Mican",
@@ -9193,7 +9193,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Mican 01/2026. 7,4 kW."
+  "note": "7,4 kW."
  },
  {
   "brand": "Dieter Knoll",
@@ -9212,7 +9212,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Rám nerez. Pod deskou min. 60 mm, prac. deska min. 28 mm."
+  "note": "Rám nerez. Pod deskou min. 60 mm, prac. deska min. 28 mm."
  },
  {
   "brand": "Dieter Knoll",
@@ -9231,7 +9231,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Rám nerez. Rozměry převzaty z DKEI6640XB, ověřit."
+  "note": "Rám nerez. Rozměry převzaty z DKEI6640XB, ověřit."
  },
  {
   "brand": "Dieter Knoll",
@@ -9250,7 +9250,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Šířka 80 cm, rám nerez. Rozměry ověřit."
+  "note": "Šířka 80 cm, rám nerez. Rozměry ověřit."
  },
  {
   "brand": "Mora",
@@ -9269,7 +9269,7 @@
   "avail": null,
   "source": null,
   "verify": false,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). PureMatt, broušené hrany, 7,2 kW. Výřez 560–562 × 490–492."
+  "note": "PureMatt, broušené hrany, 7,2 kW. Výřez 560–562 × 490–492."
  },
  {
   "brand": "Mora",
@@ -9288,7 +9288,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). PureMatt. Výřez dle řady Mora, ověřit."
+  "note": "PureMatt. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9307,7 +9307,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). PureMatt, 80 cm. Výřez dle řady Mora, ověřit."
+  "note": "PureMatt, 80 cm. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9326,7 +9326,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Přední hrana zkosená. Výřez dle řady Mora, ověřit."
+  "note": "Přední hrana zkosená. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9345,7 +9345,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix).  Výřez dle řady Mora, ověřit."
+  "note": "Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9364,7 +9364,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Nerez rámeček. Výřez dle řady Mora, ověřit."
+  "note": "Nerez rámeček. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9383,7 +9383,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Broušené hrany. Výřez dle řady Mora, ověřit."
+  "note": "Broušené hrany. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9402,7 +9402,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Nerez rámeček. Výřez dle řady Mora, ověřit."
+  "note": "Nerez rámeček. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9421,7 +9421,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Bílá, broušené hrany. Výřez dle řady Mora, ověřit."
+  "note": "Bílá, broušené hrany. Výřez dle řady Mora, ověřit."
  },
  {
   "brand": "Mora",
@@ -9440,7 +9440,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Domino 30 cm, výřez dle řady VDST 3.., ověřit."
+  "note": "Domino 30 cm, výřez dle řady VDST 3.., ověřit."
  },
  {
   "brand": "Mora",
@@ -9459,7 +9459,7 @@
   "avail": null,
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). Plyn na skle, WOK 3,8 kW, G1/2\". Výřez dle řady VDP 645, ověřit."
+  "note": "Plyn na skle, WOK 3,8 kW, G1/2\". Výřez dle řady VDP 645, ověřit."
  },
  {
   "brand": "Whirlpool",
@@ -9479,5 +9479,1487 @@
   "source": null,
   "verify": false,
   "note": "Nákres od užívateľa 12/2026. Výřez 560–562 × 480–492; zapuštěně 593–595 × 513–515, hloubka 6. Prac. deska min. 28 nad troubou / min. 12 s mezerou 10 mm nad zásuvkou. Od zdi min. 35 (vzadu), vpředu 100."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PKE61RAA2E",
+  "type": "sklokeramika",
+  "w": 592,
+  "d": 522,
+  "h": 45,
+  "cw": 560,
+  "cd": 490,
+  "ih": 45,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKE61RAA2E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PKE645FP2E",
+  "type": "sklokeramika",
+  "w": 583,
+  "d": 513,
+  "h": 48,
+  "cw": 560,
+  "cd": 490,
+  "ih": 48,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKE645FP2E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PKF375FP2E",
+  "type": "sklokeramika",
+  "w": 306,
+  "d": 527,
+  "h": 38,
+  "cw": 270,
+  "cd": 490,
+  "ih": 38,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 3.5,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKF375FP2E.pdf",
+  "verify": false,
+  "note": "Výřez 270 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PKF631BB2E",
+  "type": "sklokeramika",
+  "w": 592,
+  "d": 522,
+  "h": 45,
+  "cw": 560,
+  "cd": 490,
+  "ih": 45,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.6,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKF631BB2E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PKN645BA2E",
+  "type": "sklokeramika",
+  "w": 583,
+  "d": 513,
+  "h": 48,
+  "cw": 560,
+  "cd": 490,
+  "ih": 48,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.5,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PKN645BA2E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE61ABB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61ABB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE61RBB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61RBB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE631HB1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE631HB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE631HC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE631HC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE63KBB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE63KBB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE63KHC1Z",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE63KHC1Z.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIE645BB5E",
+  "type": "indukce",
+  "w": 583,
+  "d": 513,
+  "h": 55,
+  "cw": 560,
+  "cd": 490,
+  "ih": 55,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE645BB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIF612BB1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIF612BB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIF61ABB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIF61ABB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIF631HB1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIF631HB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIX61AHC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIX61AHC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PIX631HC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIX631HC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PUE611BB5D",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 3.7,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE611BB5D.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PUE611BB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 4.6,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE611BB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PUE61RBB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE61RBB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PUE64KBB5E",
+  "type": "indukce",
+  "w": 583,
+  "d": 513,
+  "h": 55,
+  "cw": 560,
+  "cd": 490,
+  "ih": 55,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 4.6,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE64KBB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVQ611BB6E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ611BB6E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVQ61RBB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ61RBB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVQ631HC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVQ631HC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS61AHC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS61AHC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS631HB1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS631HB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS63KBB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS63KBB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS81AHC1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS81AHC1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVW81CHB1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVW81CHB1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVW831HB1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVW831HB1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PWP611BB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 4.6,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PWP611BB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PXE675DC1E",
+  "type": "indukce",
+  "w": 606,
+  "d": 527,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXE675DC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PXV831HC1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXV831HC1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PXV875DC1E",
+  "type": "indukce",
+  "w": 816,
+  "d": 527,
+  "h": 51,
+  "cw": null,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXV875DC1E.pdf",
+  "verify": false,
+  "note": "Výřez 750–780 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PXX375FB1E",
+  "type": "indukce",
+  "w": 306,
+  "d": 527,
+  "h": 51,
+  "cw": 270,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 3.7,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXX375FB1E.pdf",
+  "verify": false,
+  "note": "Výřez 270 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PXY83KHC1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXY83KHC1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PGH6B5K90",
+  "type": "plyn",
+  "w": 582,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PGH6B5K90.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PNK6B6K40",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PNK6B6K40.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PNP6B6K40",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PNP6B6K40.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "POH6B6K30",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/POH6B6K30.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PPP6A6I10",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PPP6A6I10.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PPP6AAI40",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PPP6AAI40.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PRP6A6H40",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PRP6A6H40.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PCQ7A5I95",
+  "type": "plyn",
+  "w": 750,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PCQ7A5I95.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PPQ7A6I10",
+  "type": "plyn",
+  "w": 752,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PPQ7A6I10.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Bosch",
+  "model": "PVS611BB6E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PVS611BB6E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ER3A6AI10",
+  "type": "plyn",
+  "w": 302,
+  "d": 520,
+  "h": 45,
+  "cw": 270,
+  "cd": 490,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ER3A6AI10.pdf",
+  "verify": false,
+  "note": "Výřez 270 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ER3A6BI40",
+  "type": "plyn",
+  "w": 302,
+  "d": 520,
+  "h": 45,
+  "cw": 270,
+  "cd": 490,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ER3A6BI40.pdf",
+  "verify": false,
+  "note": "Výřez 270 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ET375FFP1E",
+  "type": "sklokeramika",
+  "w": 302,
+  "d": 520,
+  "h": 38,
+  "cw": 270,
+  "cd": 490,
+  "ih": 38,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 3.5,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ET375FFP1E.pdf",
+  "verify": false,
+  "note": "Výřez 270 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX375FXB1E",
+  "type": "indukce",
+  "w": 302,
+  "d": 520,
+  "h": 51,
+  "cw": 270,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 3.7,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX375FXB1E.pdf",
+  "verify": false,
+  "note": "Výřez 270 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED651HQB1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED651HQB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED651HSB1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED651HSB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED651HSC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED651HSC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED677HSC1E",
+  "type": "indukce",
+  "w": 602,
+  "d": 520,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.9,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED677HSC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED81AHWB1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED81AHWB1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED851HSB1E",
+  "type": "indukce",
+  "w": 802,
+  "d": 522,
+  "h": 51,
+  "cw": 750,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED851HSB1E.pdf",
+  "verify": false,
+  "note": "Výřez 750 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ED877HWC1E",
+  "type": "indukce",
+  "w": 812,
+  "d": 520,
+  "h": 51,
+  "cw": null,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ED877HWC1E.pdf",
+  "verify": false,
+  "note": "Výřez 750–780 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EH61ABFB5E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EH61ABFB5E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EH675LFC1E",
+  "type": "indukce",
+  "w": 602,
+  "d": 520,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EH675LFC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EH677HFC1E",
+  "type": "indukce",
+  "w": 602,
+  "d": 520,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EH677HFC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX601LXC1E",
+  "type": "indukce",
+  "w": 572,
+  "d": 512,
+  "h": 56,
+  "cw": 576,
+  "cd": 516,
+  "ih": 56,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX601LXC1E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX607NYV6E",
+  "type": "indukce",
+  "w": 572,
+  "d": 512,
+  "h": 56,
+  "cw": 576,
+  "cd": 516,
+  "ih": 56,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX607NYV6E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX61AHYC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX61AHYC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX651HEC1E",
+  "type": "indukce",
+  "w": 592,
+  "d": 522,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX651HEC1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX67BNYV6E",
+  "type": "indukce",
+  "w": 602,
+  "d": 520,
+  "h": 51,
+  "cw": 560,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX67BNYV6E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX801HVC1E",
+  "type": "indukce",
+  "w": 792,
+  "d": 512,
+  "h": 56,
+  "cw": 796,
+  "cd": 516,
+  "ih": 56,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX801HVC1E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX807NYV6E",
+  "type": "indukce",
+  "w": 792,
+  "d": 512,
+  "h": 56,
+  "cw": 796,
+  "cd": 516,
+  "ih": 56,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX807NYV6E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX875HVC1E",
+  "type": "indukce",
+  "w": 812,
+  "d": 520,
+  "h": 51,
+  "cw": null,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX875HVC1E.pdf",
+  "verify": false,
+  "note": "Výřez 750–780 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX877NYV6E",
+  "type": "indukce",
+  "w": 812,
+  "d": 520,
+  "h": 51,
+  "cw": null,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX877NYV6E.pdf",
+  "verify": false,
+  "note": "Výřez 750–780 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX87BNYV6E",
+  "type": "indukce",
+  "w": 812,
+  "d": 520,
+  "h": 51,
+  "cw": null,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX87BNYV6E.pdf",
+  "verify": false,
+  "note": "Výřez 750–780 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX975LVV1E",
+  "type": "indukce",
+  "w": 912,
+  "d": 520,
+  "h": 51,
+  "cw": 880,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 11.1,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX975LVV1E.pdf",
+  "verify": false,
+  "note": "Výřez 880 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EX977NXV6E",
+  "type": "indukce",
+  "w": 912,
+  "d": 520,
+  "h": 51,
+  "cw": 880,
+  "cd": 490,
+  "ih": 51,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 11.1,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EX977NXV6E.pdf",
+  "verify": false,
+  "note": "Výřez 880 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "EZ907KZY1E",
+  "type": "indukce",
+  "w": 892,
+  "d": 512,
+  "h": 76,
+  "cw": 896,
+  "cd": 516,
+  "ih": 76,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 7.4,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EZ907KZY1E.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "EP7A6QI10",
+  "type": "plyn",
+  "w": 752,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/EP7A6QI10.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ER6A6PH40",
+  "type": "plyn",
+  "w": 590,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ER6A6PH40.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ER7A6RH40",
+  "type": "plyn",
+  "w": 752,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 480,
+  "ih": 45,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ER7A6RH40.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 480–490 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ET631BNB1E",
+  "type": "sklokeramika",
+  "w": 592,
+  "d": 522,
+  "h": 45,
+  "cw": 560,
+  "cd": 490,
+  "ih": 45,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 6.7,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ET631BNB1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
+ },
+ {
+  "brand": "Siemens",
+  "model": "ET675FNP1E",
+  "type": "sklokeramika",
+  "w": 602,
+  "d": 520,
+  "h": 45,
+  "cw": 560,
+  "cd": 490,
+  "ih": 45,
+  "volt": "220-240 V",
+  "plug": null,
+  "kw": 8.3,
+  "conn": null,
+  "avail": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/ET675FNP1E.pdf",
+  "verify": false,
+  "note": "Výřez 560 × 490–500 mm."
  }
 ]

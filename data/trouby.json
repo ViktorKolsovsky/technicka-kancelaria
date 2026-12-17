@@ -71,7 +71,7 @@
   ],
   "source": "https://www.datart.cz/trouba-aeg-mastery-bse792380m-nerez.html",
   "verify": true,
-  "note": "Datart: není skladem, cena 0 Kč (zjavný placeholder). Popis uvádza 59,4 × 56 × 55 cm, tabuľka 594 × 595 × 567 mm, rozpor. Výklenok nie je uvedený."
+  "note": "Popis uvádza 59,4 × 56 × 55 cm, tabuľka 594 × 595 × 567 mm, rozpor. Výklenok nie je uvedený."
  },
  {
   "brand": "AEG",
@@ -238,7 +238,7 @@
   ],
   "source": "https://www.zbozi.cz/vyrobek/aeg-nbp9s831at/",
   "verify": true,
-  "note": "Rozpor ve zdroji: popis uvádí 590 × 560 × 550, tabulka parametrů 594 × 595 × 567 (uvedeno tabulka). Výklenek a montážní poznámky nejsou uvedeny. Parní funkce ano. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Rozpor ve zdroji: popis uvádí 590 × 560 × 550, tabulka parametrů 594 × 595 × 567 (uvedeno tabulka). Výklenek a montážní poznámky nejsou uvedeny. Parní funkce ano. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -294,7 +294,7 @@
   ],
   "source": "https://www.zbozi.cz/vyrobek/aeg-nbu5a21sb/",
   "verify": true,
-  "note": "Hĺbka a výklenok nie sú uvedené. Parné funkcie nie sú v popise (voda/para len na čistenie). Skladom u cca 10 predajcov. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Hĺbka a výklenok nie sú uvedené. Parné funkcie nie sú v popise (voda/para len na čistenie). Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -318,7 +318,7 @@
   ],
   "source": "https://www.zbozi.cz/vyrobek/aeg-nkk9n821t/",
   "verify": true,
-  "note": "Retailer uvadi 'rozmery pro instalaci' 450 x 560 x 550 a sirku trouby 59,5 cm; vysku ani hloubku spotrebice nemame. Objem 44 l. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Retailer uvadi 'rozmery pro instalaci' 450 x 560 x 550 a sirku trouby 59,5 cm; vysku ani hloubku spotrebice nemame. Objem 44 l. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -367,7 +367,7 @@
   ],
   "source": "https://www.datart.cz/trouba-amica-fs-18-tob-cerna.html",
   "verify": true,
-  "note": "Parná trúba a prídavná para uvedené ako Ne. Tabuľka uvádza výšku 590 mm, hlavička 595 mm, rozpor. Dostupnosť podľa Datartu: skladom, doručenie odhadom 8. 12. 2026."
+  "note": "Parná trúba a prídavná para uvedené ako Ne. Tabuľka uvádza výšku 590 mm, hlavička 595 mm, rozpor."
  },
  {
   "brand": "Amica",
@@ -589,7 +589,7 @@
   "rows": [],
   "source": "https://www.zbozi.cz/vyrobek/amica-txh-212-rx/",
   "verify": true,
-  "note": "Údaje z katalogu zbozi.cz, ne od výrobce. Objem 77 l. Výklenek nenalezen."
+  "note": "Údaje ze zbozi.cz, ne od výrobce. Objem 77 l. Výklenek nenalezen."
  },
  {
   "brand": "Beko",
@@ -1624,7 +1624,7 @@
   ],
   "source": "https://www.e-catalog.com/ELECTROLUX-STEAMBAKE-OED-5H70X.htm",
   "verify": true,
-  "note": "Katalog uvádí model OED 5H70X (SteamBake, kód 949 499 041), nejbližší nalezená shoda k zadanému EOD5H70X. Shodu s přesným označením je nutné ověřit. Objem 72 l."
+  "note": "Zdroj uvádí model OED 5H70X (SteamBake, kód 949 499 041), nejbližší nalezená shoda k zadanému EOD5H70X. Shodu s přesným označením je nutné ověřit. Objem 72 l."
  },
  {
   "brand": "Electrolux",
@@ -1812,7 +1812,7 @@
   ],
   "source": "https://media3.bsh-group.com/Documents/29691960_Siemens-zabudovatelne-spotrebice-2026-2027.pdf",
   "verify": false,
-  "note": "Údaje z katalógu Siemens 2026/2027 (SK), výklenok je uvedený ako rozsah. Parná funkcia v zozname funkcií chýba. Výšku triedy určujem z rozsahu výklenku, nie z explicitného údaja."
+  "note": "Údaje Siemens, výklenok je uvedený ako rozsah. Parná funkcia v zozname funkcií chýba. Výšku triedy určujem z rozsahu výklenku, nie z explicitného údaja."
  },
  {
   "brand": "AEG",
@@ -1881,7 +1881,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -1905,7 +1905,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -1929,7 +1929,7 @@
   ],
   "source": "https://www.diy-kitchens.com/appliances/cooking/single-ovens/aeg-9000-pro-assist-with-steampro-built-in-oven-nbp9s831ab",
   "verify": true,
-  "note": "Parná funkcia (SteamPro) potvrdená na stránke predajcu. Rozmery a výklenok sa na stránke nepodarilo zistiť, zdroj je predajca, nie výrobca. Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Parná funkcia (SteamPro) potvrdená na stránke predajcu. Rozmery a výklenok sa na stránke nepodarilo zistiť, zdroj je predajca, nie výrobca. Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -1953,7 +1953,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -1977,7 +1977,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -2001,7 +2001,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -2025,7 +2025,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -2049,7 +2049,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+  "note": "Doplněno z instalačního diagramu."
  },
  {
   "brand": "AEG",
@@ -2344,7 +2344,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG578ES7.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2363,7 +2363,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EB3.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2382,7 +2382,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG578BB7.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -2790,7 +2790,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+  "note": null
  },
  {
   "brand": "Electrolux",
@@ -2908,7 +2908,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+  "note": null
  },
  {
   "brand": "Electrolux",
@@ -5096,7 +5096,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM656GBS1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5115,7 +5115,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB234AEB3.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5134,7 +5134,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB578G0S00.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5153,7 +5153,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB578GFS7.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5172,7 +5172,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB635GNS1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5191,7 +5191,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB675G0S1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5210,7 +5210,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB736G1B1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5229,7 +5229,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB836GVB6.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5248,7 +5248,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB974GLB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5267,7 +5267,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB976GMB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5286,7 +5286,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HN678G4S1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5305,7 +5305,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HN678G4S6.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5324,7 +5324,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HN978GMB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5343,7 +5343,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HR976GMB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5362,7 +5362,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS658GXS7.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5381,7 +5381,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS736G1B1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -5400,7 +5400,7 @@
    "p": ""
   },
   "rows": [],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS958GCB1.pdf",
   "verify": false,
   "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
  },
@@ -6004,7 +6004,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6024,7 +6024,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6043,7 +6043,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6063,7 +6063,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6083,7 +6083,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6103,7 +6103,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6122,7 +6122,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6142,7 +6142,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450"
   ],
@@ -6161,7 +6161,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6180,7 +6180,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450"
   ],
@@ -6199,7 +6199,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6219,7 +6219,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450"
   ],
@@ -6238,7 +6238,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6258,7 +6258,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6278,7 +6278,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6298,7 +6298,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6317,7 +6317,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6336,7 +6336,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6355,7 +6355,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6374,7 +6374,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6393,7 +6393,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6412,7 +6412,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6432,7 +6432,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6451,7 +6451,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6470,7 +6470,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6489,7 +6489,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6509,7 +6509,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6529,7 +6529,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6549,7 +6549,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450",
    "Parní"
@@ -6569,7 +6569,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6588,7 +6588,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6607,7 +6607,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6627,7 +6627,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6646,7 +6646,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6666,7 +6666,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6686,7 +6686,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6705,7 +6705,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6724,7 +6724,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6743,7 +6743,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6762,7 +6762,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6781,7 +6781,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -6800,7 +6800,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6820,7 +6820,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -6840,7 +6840,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450"
   ],
@@ -6859,7 +6859,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450"
   ],
@@ -6878,7 +6878,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -6895,7 +6895,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -6914,7 +6914,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -6931,7 +6931,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -6948,7 +6948,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -6965,7 +6965,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -6984,7 +6984,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7001,7 +7001,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7018,7 +7018,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7035,7 +7035,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7052,7 +7052,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7072,7 +7072,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7092,7 +7092,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Kompaktní 450"
   ],
@@ -7111,7 +7111,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7130,7 +7130,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7150,7 +7150,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -7169,7 +7169,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7189,7 +7189,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -7208,7 +7208,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7228,7 +7228,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7248,7 +7248,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7268,7 +7268,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -7287,7 +7287,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7307,7 +7307,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7327,7 +7327,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7347,7 +7347,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -7366,7 +7366,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -7385,7 +7385,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7404,7 +7404,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7421,7 +7421,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7438,7 +7438,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7457,7 +7457,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7476,7 +7476,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7495,7 +7495,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7514,7 +7514,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7533,7 +7533,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7552,7 +7552,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7569,7 +7569,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [],
   "f": {
    "t": "",
@@ -7586,7 +7586,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -7605,7 +7605,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590",
    "Parní"
@@ -7625,7 +7625,7 @@
   "rows": [],
   "source": null,
   "verify": false,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "note": null,
   "tags": [
    "Standard 590"
   ],
@@ -7644,7 +7644,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – rozměry v ceníku chybí – doplnit z návodu.",
+  "note": "Rozměry doplnit z návodu.",
   "tags": [
    "Parní"
   ],
@@ -8553,7 +8553,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/OVEN-BO3CO4C02-1-BOSB6737E06X-GOR/p/000000000000738437",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8577,7 +8577,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8601,7 +8601,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8625,7 +8625,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/OVEN-BO3PY4C01-5-BPS6737E04DBG-GOR/p/000000000000743231",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8649,7 +8649,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8673,7 +8673,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8697,7 +8697,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8721,7 +8721,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/OVEN-BO3PY4C02-5-BPS6737E02B-GOR/p/000000000000738978",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8745,7 +8745,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/OVEN-BO3PE6C02-5-BOP6737E02BK-GOR/p/000000000000743809",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8769,7 +8769,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/OVEN-BO3PE6C01-5-BOP6373E02EBG-GOR/p/000000000000746025",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8793,7 +8793,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8817,7 +8817,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8842,7 +8842,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8867,7 +8867,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8891,7 +8891,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "brand": "Gorenje",
@@ -8915,7 +8915,7 @@
   ],
   "source": "https://cz.gorenje.com/spotrebice/vareni-a-peceni/vestavne-pecici-trouby/c/gocook01",
   "verify": true,
-  "note": "Doplněno z cz.gorenje.com 12/2026 (Exa, katalog řady G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
+  "note": "Doplněno z cz.gorenje.com 12/2026 (řada G400/G600). Rozměry převzaty ze shodné platformy 595 × 595 × 564, ověřit na stránce modelu."
  },
  {
   "model": "ETV8260bcN",
@@ -8938,7 +8938,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Návod concept.cz.",
+  "note": "Návod concept.cz.",
   "brand": "Concept"
  },
  {
@@ -8962,7 +8962,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Rozměry převzaty z ETV8260bcN (stejná řada), ověřit.",
+  "note": "Rozměry převzaty z ETV8260bcN (stejná řada), ověřit.",
   "brand": "Concept"
  },
  {
@@ -8986,7 +8986,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Rozměry převzaty z ETV8260bcN (stejná řada), ověřit.",
+  "note": "Rozměry převzaty z ETV8260bcN (stejná řada), ověřit.",
   "brand": "Concept"
  },
  {
@@ -9010,7 +9010,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Rozměry převzaty z ETV8260bcN (stejná řada), ověřit.",
+  "note": "Rozměry převzaty z ETV8260bcN (stejná řada), ověřit.",
   "brand": "Concept"
  },
  {
@@ -9034,7 +9034,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Návod concept.cz, objem 70 l.",
+  "note": "Návod concept.cz, objem 70 l.",
   "brand": "Concept"
  },
  {
@@ -9059,7 +9059,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Parní trouba Steam+, návod concept.cz.",
+  "note": "Parní trouba Steam+, návod concept.cz.",
   "brand": "Concept"
  },
  {
@@ -9083,7 +9083,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Výklenek dle concept.cz (v × š × h 590 × 560 × 570).",
+  "note": "Výklenek dle concept.cz (v × š × h 590 × 560 × 570).",
   "brand": "Concept"
  },
  {
@@ -9107,7 +9107,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Concept 0634 (9/2026–6/2027). Kombinovaná trouba s mikrovlnami 50 l, návod concept.cz.",
+  "note": "Kombinovaná trouba s mikrovlnami 50 l, návod concept.cz.",
   "brand": "Concept"
  },
  {
@@ -9130,9 +9130,9 @@
     "560–568 × 585–595 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB776G3B1.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy)."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy)."
  },
  {
   "brand": "Siemens",
@@ -9154,9 +9154,9 @@
     "560–568 × 585–595 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB774G2B1.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy)."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy)."
  },
  {
   "brand": "Siemens",
@@ -9178,9 +9178,9 @@
     "560–568 × 585–595 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB734G2B1.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy)."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy)."
  },
  {
   "brand": "Siemens",
@@ -9202,9 +9202,9 @@
     "560–568 × 585–595 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB279GBB3.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy)."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy)."
  },
  {
   "brand": "Siemens",
@@ -9227,9 +9227,9 @@
     "560–568 × 585–595 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HR232GEB3.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Přídavná pára addedSteam."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Přídavná pára addedSteam."
  },
  {
   "brand": "Siemens",
@@ -9251,9 +9251,9 @@
     "560–568 × 585–595 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HM776GKB1.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Trouba s mikrovlnami."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Trouba s mikrovlnami."
  },
  {
   "brand": "Siemens",
@@ -9275,9 +9275,9 @@
     "560–568 × 450–455 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM736GAB1.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Kompaktní trouba s mikrovlnami."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Kompaktní trouba s mikrovlnami."
  },
  {
   "brand": "Siemens",
@@ -9300,9 +9300,9 @@
     "560–568 × 450–455 × 550"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS736G1B1.pdf",
   "verify": false,
-  "note": "Katalog Siemens vestavné 2026/27; rozměry z BSH (siemens-home / technické nákresy). Kompaktní parní trouba."
+  "note": "Rozměry z BSH (siemens-home / technické nákresy). Kompaktní parní trouba."
  },
  {
   "brand": "Gorenje",
@@ -9326,7 +9326,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -9350,7 +9350,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -9374,7 +9374,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -9398,7 +9398,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+  "note": "Rozměry z gorenje.com."
  },
  {
   "brand": "Gorenje",
@@ -9417,7 +9417,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Kompaktní trouba s mikrovlnami 45 cm, rozměry ověřit."
+  "note": "Rozměry z gorenje.com. Kompaktní trouba s mikrovlnami 45 cm, rozměry ověřit."
  },
  {
   "brand": "Hisense",
@@ -9442,7 +9442,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Hisense",
@@ -9467,7 +9467,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Hisense",
@@ -9492,7 +9492,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Hisense",
@@ -9516,7 +9516,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit."
  },
  {
   "brand": "Hisense",
@@ -9540,7 +9540,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense: rozměry 59,5 × 59,5 × 56,4 cm. Výklenek dle platformy Gorenje, ověřit."
+  "note": "Rozměry 59,5 × 59,5 × 56,4 cm. Výklenek dle platformy Gorenje, ověřit."
  },
  {
   "brand": "Hisense",
@@ -9560,7 +9560,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. Kompaktní parní trouba s mikrovlnami."
+  "note": "Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. Kompaktní parní trouba s mikrovlnami."
  },
  {
   "brand": "Mican",
@@ -9579,7 +9579,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Mican 01/2026. 65 l. Výklenek v katalogu neuveden."
+  "note": "65 l. Výklenek neuveden."
  },
  {
   "brand": "Mican",
@@ -9598,7 +9598,7 @@
   "rows": [],
   "source": null,
   "verify": true,
-  "note": "Katalog Mican 01/2026. 65 l. Výklenek v katalogu neuveden."
+  "note": "65 l. Výklenek neuveden."
  },
  {
   "brand": "Electrolux",
@@ -9623,7 +9623,7 @@
   ],
   "source": "https://www.electrolux.cz/kitchen/cooking/ovens/oven/kocap3xh/",
   "verify": false,
-  "note": "Katalog Electrolux 2026. Parní SteamCrisp, pyrolýza."
+  "note": "Parní SteamCrisp, pyrolýza."
  },
  {
   "brand": "Dieter Knoll",
@@ -9647,7 +9647,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBOV190DE00002."
+  "note": "Výkres PSGBOV190DE00002."
  },
  {
   "brand": "Dieter Knoll",
@@ -9671,7 +9671,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBOV190DE00002."
+  "note": "Výkres PSGBOV190DE00002."
  },
  {
   "brand": "Dieter Knoll",
@@ -9695,7 +9695,7 @@
   ],
   "source": null,
   "verify": false,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres PSGBOV190DE00002."
+  "note": "Výkres PSGBOV190DE00002."
  },
  {
   "brand": "Dieter Knoll",
@@ -9719,7 +9719,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. Výkres převzat z DKP37903BK, ověřit."
+  "note": "Výkres převzat z DKP37903BK, ověřit."
  },
  {
   "brand": "Mora",
@@ -9743,7 +9743,7 @@
   ],
   "source": null,
   "verify": true,
-  "note": "Leták Mora Optimal 9/2026 (Möbelix). 77 l, nerez. Výklenek dle platformy Gorenje, ověřit."
+  "note": "77 l, nerez. Výklenek dle platformy Gorenje, ověřit."
  },
  {
   "brand": "Whirlpool",
@@ -9813,8 +9813,2744 @@
     "prostor 320 × 115 mm"
    ]
   ],
-  "source": null,
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA514BB3.pdf",
   "verify": false,
   "note": "Nákres od užívateľa 12/2026."
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA573BB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA573BB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG632BS1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG632BS1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG635BB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG635BB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG635BS1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG635BS1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG635NS1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG635NS1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG655NS1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG655NS1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG6750S1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG6750S1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA334EB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA334EB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA512ES0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA512ES0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA514BS0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA514BS0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA534EB0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 2"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA534EB0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA534ES0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 2"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA534ES0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA574BB0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA574BB0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRA574BS0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRA574BS0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRG5580S0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG5580S0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CDG714XB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CDG714XB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CBG7341B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CBG7341B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CSG7361B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CSG7361B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CSG7364B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CSG7364B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CSG7384B2",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CSG7384B2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CMG7241B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CMG7241B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CMG7241W1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CMG7241W1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CMG7361B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CMG7361B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CMG7761B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CMG7761B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "CMG778NB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/CMG778NB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HMG7361B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HMG7361B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HMG7764B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HMG7764B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HMG778NB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HMG778NB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA334EB4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA334EB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA534BW3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA534BW3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA534EB3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA534EB3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA534ES3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA534ES3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA572BB4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA572BB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBA572EM3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBA572EM3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBF153EB0",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "575–597 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBF153EB0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG537EB4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG537EB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG539EB3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG539EB3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG572EB4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG572EB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG572EB5",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG572EB5.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG578EW3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG578EW3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG579BS3F",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG579BS3F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG724AB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG724AB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG724BB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG724BB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG732BB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG732BB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG7341W1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG7341W1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG7742B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG7742B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG774KB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG774KB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG7764B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG7764B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HBG7764BG",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBG7764BG.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HQA334EB4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQA334EB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HQA514ES3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQA514ES3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HQA534BB3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQA534BB3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HQA534EB3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQA534EB3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HQG572EB4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EB4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HQG572EM3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EM3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRG532BB3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG532BB3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRG7361B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG7361B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRG776KB2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG776KB2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HRG778NB2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG778NB2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HSG7361B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HSG7361B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HSG7364B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HSG7364B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "HSG738DB2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HSG738DB2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HN978GQM1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HN978GQM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BD711C1B0",
+  "has": true,
+  "a": 141,
+  "b": 594,
+  "c": 518,
+  "tags": [
+   "Jiná výška",
+   "Parní"
+  ],
+  "f": {
+   "t": "j",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "144 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BD711C1B0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BD911C1B0",
+  "has": true,
+  "a": 141,
+  "b": 594,
+  "c": 518,
+  "tags": [
+   "Jiná výška"
+  ],
+  "f": {
+   "t": "j",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "144 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BD911C1B0.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CD714GXB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CD714GXB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CD914GXB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CD914GXB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CS736G1B2",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS736G1B2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CS936GAB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS936GAB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CS936GCM1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS936GCM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CS938GCB2",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS938GCB2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CS938GCM1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS938GCM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CS938GDD2",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CS938GDD2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HQ574AER3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HQ574AER3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HR572GBS3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HR572GBS3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HR736G1B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HR736G1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HR776G3B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HR776G3B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS736G3B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS736G3B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS738G3B2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS738G3B2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS936GAB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS936GAB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS936GCM1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS936GCM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS938GCB2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS938GCB2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS938GDD2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS938GDD2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS938GDM1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS938GDM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS938GEB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS938GEB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HS938GED2",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590",
+   "Parní"
+  ],
+  "f": {
+   "t": "s",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HS938GED2.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CB734G1B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CB734G1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CB974GKB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CB974GKB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CM724G1B1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM724G1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CM776GKB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM776GKB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CM936GAB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM936GAB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CM936GCM1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM936GCM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CM978GMM1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM978GMM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "CM978GNB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Kompaktní 450"
+  ],
+  "f": {
+   "t": "k",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–455 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/CM978GNB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HM736GAB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HM736GAB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HM778GMB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HM778GMB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HM976GMB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HM976GMB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HM976GMM1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HM976GMM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HM978GNB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HM978GNB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB272ABM3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB272ABM3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB479G5A7F",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB479G5A7F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB517GBS3",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB517GBS3.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB554AER3F",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB554AER3F.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB572ABS4",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB572ABS4.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB734G1B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB734G1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB774G1B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB774G1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB776G1B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB776G1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB778G3B1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB778G3B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB934GBB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB934GBB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB974GLM1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB974GLM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB976GMM1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB976GMM1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "HB978GMB1",
+  "has": true,
+  "a": 595,
+  "b": 594,
+  "c": 548,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s",
+   "p": "n"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "585–595 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB978GMB1.pdf",
+  "verify": false,
+  "note": null
  }
 ]
