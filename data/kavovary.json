@@ -1,0 +1,1331 @@
+[
+ {
+  "brand": "Electrolux",
+  "model": "KBC95T",
+  "has": true,
+  "a": 456,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × min. 550"
+   ]
+  ],
+  "source": "https://www.electrolux.sk/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/kbc95t/",
+  "verify": false,
+  "note": "Katalog Electrolux 2026; rozměry z electrolux.cz. Matná černá."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBC85X",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × min. 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/kbc85x/",
+  "verify": false,
+  "note": "Katalog Electrolux 2026; rozměry z electrolux.cz. Nerez."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "CM4G8BG",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 405,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × min. 550"
+   ],
+   [
+    "Kabel",
+    "1800 mm"
+   ]
+  ],
+  "source": "https://cz.gorenje.com/spotrebice/priprava-pokrmu/varice-kavy-a-mlynky-na-kavu/COFF-MAC-CAT-MCIA-CM4G8BG-GOR/p/000000000000744271",
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026."
+ },
+ {
+  "brand": "Hisense",
+  "model": "CM4340DBG",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 405,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × min. 550"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Leták Hisense studia 9/2026: 59,5 × 45,5 × 40,5 cm. Výklenek převzat z Gorenje CM4G8BG (stejná platforma), ověřit."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "WD1410BG",
+  "has": true,
+  "a": 140,
+  "b": 595,
+  "c": 560,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Gorenje CZ 2026: 14 × 59,5 × 56 cm. Výklenek neuveden, ověřit."
+ },
+ {
+  "brand": "Hisense",
+  "model": "WDH14BG",
+  "has": true,
+  "a": 140,
+  "b": 595,
+  "c": 560,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Leták Hisense studia 9/2026: 59,5 × 14 × 56 cm. Výklenek neuveden, ověřit."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKC9N8T",
+  "has": true,
+  "a": 456,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.co.uk/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/nkc9n8t/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKC9N8B",
+  "has": true,
+  "a": 456,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/nkc9n8b/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKC8N7T",
+  "has": true,
+  "a": 456,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/nkc8n7t/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKC8N7B",
+  "has": true,
+  "a": 456,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/nkc8n7b/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBC85Z",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/kbc85z/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EBC95T",
+  "has": true,
+  "a": 456,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/ebc95t/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBC85T",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 450,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/compact-built-in-range/built-in-coffee-machine/kbc85t/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKD914T",
+  "has": true,
+  "a": 139,
+  "b": 596,
+  "c": 530,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "141 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.si/kitchen/cooking/warming-drawers/warming-drawer/nkd914t/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKD914B",
+  "has": true,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.aeg.cz/kitchen/cooking/warming-drawers/nkd914b/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry neuvedeny – ověřit. Výklenek neuveden."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKV914T",
+  "has": true,
+  "a": 140,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "139 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.cz/kitchen/cooking/vacuum-sealers/integrated-vacuum-sealer/nkv914t/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry spotřebiče na webu nejasné (uvedeny vnitřní), převzat výklenek – ověřit."
+ },
+ {
+  "brand": "AEG",
+  "model": "NKV914B",
+  "has": true,
+  "a": 140,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "139 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.aeg.cz/kitchen/cooking/vacuum-sealers/integrated-vacuum-sealer/nkv914b/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry spotřebiče na webu nejasné (uvedeny vnitřní), převzat výklenek – ověřit."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBD4Z",
+  "has": true,
+  "a": 139,
+  "b": 594,
+  "c": 530,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "141 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/warming-drawers/warming-drawer/kbd4z2/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LBD4T",
+  "has": true,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "141 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/warming-drawers/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry neuvedeny – ověřit."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EBD4X",
+  "has": true,
+  "a": 139,
+  "b": 596,
+  "c": 530,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "141 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/warming-drawers/warming-drawer/ebd4x2/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBV14T",
+  "has": true,
+  "a": 140,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "139 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/vacuum-sealers/integrated-vacuum-sealer/kbv14t/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry spotřebiče na webu nejasné (uvedeny vnitřní), převzat výklenek – ověřit."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBV4T",
+  "has": true,
+  "a": 140,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "139 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooking/vacuum-sealers/integrated-vacuum-sealer/kbv4t/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry spotřebiče na webu nejasné (uvedeny vnitřní), převzat výklenek – ověřit."
+ },
+ {
+  "brand": "Bosch",
+  "model": "CTL7181B0",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 385,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "449 × 558 × 376"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/cz/cs/mkt-product/kavovary/vestavne-plne-automaticke-kavovary/CTL7181B0",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "CT718L1B0",
+  "has": true,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "449 × 558 × 376"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/kavovary/kavovary-s-home-connect/CT718L1B0",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Rozměry neuvedeny – ověřit."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BIC7101B1",
+  "has": true,
+  "a": 140,
+  "b": 594,
+  "c": 518,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/cz/cs/mkt-product/vareni-a-peceni/ohrevne-zasuvky/platewarmerswarmingdrawers/BIC7101B1",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "BI710C1B1",
+  "has": true,
+  "a": 140,
+  "b": 594,
+  "c": 518,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140 × 560–568 × 550"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/BI710C1B1",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "CVA 7440",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 475,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450-452 x 560-568 x 500"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/11164770/vestavny-kavovar-cva-7440-nerezova-ocel-cista-ocel",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "CVA 7840",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 475,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450-452 x 560-568 x 500"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/11303760/vestavny-kavovar-cva-7840-nerezova-ocel-cista-ocel",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "CVA 7845",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 475,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450-452 x 560-568 x 550"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/11164800/vestavny-kavovar-s-directwater-cva-7845-obsidian-cerna",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "ESW 7010",
+  "has": true,
+  "a": 141,
+  "b": 595,
+  "c": 570,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.miele.cz/product/11103100/nahrivac-gourmet-bez-rukojeti-o-vysce-14-cm-esw-7010-obsidian-cerna",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Miele",
+  "model": "ESW 7030",
+  "has": true,
+  "a": 317,
+  "b": 595,
+  "c": 570,
+  "tags": [
+   "Ohřevná zásuvka",
+   "32 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.miele.cz/product/11284550/nahrivac-nadobi-bez-rukojeti-vyska-32-cm-pro-vyklenek-vysoky-90-cm-esw-7030-obsidian-cerna",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Miele",
+  "model": "EVS 7010",
+  "has": true,
+  "a": 141,
+  "b": 595,
+  "c": 570,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.miele.cz/product/11103190/vestavna-vakuovaci-zasuvka-bez-rukojeti-vyska-14-cm-evs-7010-obsidian-cerna",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CMS4104G",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 470,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CMS4104G",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CMS4303X",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 470,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CMS4303X",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CMS4604NR",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 470,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CMS4604NR",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPRT615NR",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 538,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPRT615NR",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPRT115G",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 538,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPRT115G",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPR615NR",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 538,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPR615NR",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPR315N",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 517,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPR315N",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPR315X",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 517,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPR315X",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPR215B",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 517,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPR215B",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPR215S",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 517,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPR215S",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPV315X",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 570,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPV315X",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "CMA9200UX",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 381,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://cz.gorenje.com/spotrebice/priprava-pokrmu/varice-kavy-a-mlynky-na-kavu/COFF-MAC-CAT-MCIA-CMA9200UX-GOR/p/000000000000465211",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "CLC 855 GM BX",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 412,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/clc-855-gm-bx_41598030/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "CLC 855 GM BK",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 412,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/clc-855-gm-bk_111630004/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "CLC 855 GM SM",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 412,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/clc-855-gm-sm_111630001/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "CLC 855 GM ST",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 412,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/clc-855-gm-st_111630003/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "CLC 85-G1 GM",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 412,
+  "tags": [
+   "Kávovar",
+   "45 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/clc-85-g1-gm_111630007/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "CP 150 GS",
+  "has": true,
+  "a": 140,
+  "b": 595,
+  "c": 557,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.teka.com/cs-cz/produkt/cp-150-gs_111600003/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Teka",
+  "model": "VS 1520 GS",
+  "has": true,
+  "a": 140,
+  "b": 595,
+  "c": 557,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.teka.com/cs-cz/produkt/vs-1520-gs_111600004/",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Concept",
+  "model": "OZ4022",
+  "has": true,
+  "a": 141,
+  "b": 595,
+  "c": 561,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.concept.cz/img.asp?attid=14223959",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Concept",
+  "model": "OZ4022bc",
+  "has": true,
+  "a": 141,
+  "b": 595,
+  "c": 561,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.concept.cz/img.asp?attid=31765788",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "WD1410X",
+  "has": true,
+  "a": 140,
+  "b": 595,
+  "c": 560,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140 × 564–570 × 550"
+   ]
+  ],
+  "source": "https://international.gorenje.com/products/cooking-and-baking/warming-drawers/WRM-DRAW-723-01G01-WD1410X-GOR/p/000000000000466188",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "WD14ST",
+  "has": true,
+  "a": 140,
+  "b": 595,
+  "c": 560,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140–? × 564–570 × 550"
+   ]
+  ],
+  "source": "https://dk.gorenje.com/produkter/gastronomi/varmeskuffer/WRM-DRAW-723-81S01-WD14ST-GOR/p/000000000000466181",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "ODV8127S",
+  "has": true,
+  "a": 140,
+  "b": 590,
+  "c": 550,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140 × 560-568 × 550"
+   ]
+  ],
+  "source": "https://partners.gorenje.com/fts/GetDigitDoc.aspx?docName=713096-ifui-asko-odv8127a-odv8127s-odv8128g_en.pdf&jezik=en&sifra=563506&tipVsebine=1",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "ODV8128G",
+  "has": true,
+  "a": 140,
+  "b": 590,
+  "c": 550,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140 × 560-568 × 550"
+   ]
+  ],
+  "source": "https://partners.gorenje.com/fts/GetDigitDoc.aspx?docName=713096-ifui-asko-odv8127a-odv8127s-odv8128g_en.pdf&jezik=en&sifra=563506&tipVsebine=1",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "ODV61SS",
+  "has": true,
+  "a": 140,
+  "b": 597,
+  "c": 550,
+  "tags": [
+   "Vakuovací zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "140 × 560-568 × 550"
+   ]
+  ],
+  "source": "https://partners.gorenje.com/fts/GetDigitDoc.aspx?docName=945152+ifuis+asko+odv61xx_a1_en.pdf&jezik=en&sifra=745482&tipVsebine=1",
+  "verify": false,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "ESW 7020",
+  "has": true,
+  "a": 289,
+  "b": 595,
+  "c": 570,
+  "tags": [
+   "Ohřevná zásuvka",
+   "29 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.miele.cz/product/11103130/nahrivac-gourmet-bez-rukojeti-o-vysce-29-cm-esw-7020-obsidian-cerna",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CPR915P",
+  "has": true,
+  "a": 135,
+  "b": 597,
+  "c": 517,
+  "tags": [
+   "Ohřevná zásuvka",
+   "14 cm"
+  ],
+  "f": {
+   "t": "z"
+  },
+  "rows": [],
+  "source": "https://www.smeg.com/cz/produkt/CPR915P",
+  "verify": true,
+  "note": "Rozměry z webu výrobce (rešerše 12/2026). Výklenek neuveden."
+ }
+]

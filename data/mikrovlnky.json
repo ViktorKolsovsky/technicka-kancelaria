@@ -1,0 +1,3838 @@
+[
+ {
+  "brand": "AEG",
+  "model": "KME721000M",
+  "has": true,
+  "a": 440,
+  "b": 595,
+  "c": 546,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": "https://www.alza.cz/aeg-mastery-kme721000m-d5098208.htm",
+  "verify": true,
+  "note": "Údaje z predajcu Alza (Recessed, gril). Horkovzdušný režim, výklenok a dostupnosť nie sú v zdroji uvedené."
+ },
+ {
+  "brand": "AEG",
+  "model": "KMK721880B",
+  "has": true,
+  "a": 450,
+  "b": 595,
+  "c": 567,
+  "tags": [
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": ""
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": "https://www.alza.cz/aeg-mastery-quickgrill-kmk721880b-d9934346.htm",
+  "verify": true,
+  "note": "Rozmery a gril z predajcu alza.cz, nie z výrobcu. Typ zabudovania a výklenok nie sú v zdroji uvedené."
+ },
+ {
+  "brand": "AEG",
+  "model": "MBB1756SEM",
+  "has": true,
+  "a": 371,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "V prodeji",
+    "ano"
+   ]
+  ],
+  "source": "https://www.rdo.co.uk/products/aeg-built-in-microwave-mbb1756sem-black-stainless-steel",
+  "verify": true,
+  "note": "Predajca RDO (Built-in / built-under). Stránka uvádza dočasne nie je skladom, možná objednávka. Výrobcovú stránku sa pre tento model nepodarilo načítať."
+ },
+ {
+  "brand": "AEG",
+  "model": "MBE2658DEM",
+  "has": true,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 562 × 500 (zdroj uvádí jen hodnoty 450, 562, 500 bez popisu; poradie předpokladané H × W × D)"
+   ],
+   [
+    "Zabudování",
+    "Zdroj odkazuje na návod k montáži výrobce; konkrétní pokyny nejsou na stránce uvedeny."
+   ]
+  ],
+  "source": "https://www.winnings.com.au/manuals/ak/c/7/3/8/c73893af93a19a169f86e24489de15131bd59570_MBE2658DEM_AEG_Specifications_Sheet_2.pdf",
+  "verify": true,
+  "note": "Specifikační list z prodejce (AU). Typ vestavná podle názvu produktu. Rozměry skříně nejsou jednoznačně označeny."
+ },
+ {
+  "brand": "AEG",
+  "model": "MBE2658SEM",
+  "has": true,
+  "a": 459,
+  "b": 596,
+  "c": 404,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.applianceworldonline.com/hub/wp-content/uploads/2020/10/Datasheet_MBE2658SEM.pdf",
+  "verify": true,
+  "note": "Údaje z technického listu na webe applianceworldonline. Výrobca aeg.co.uk konkrétne rozmery neuvádza. Technický list má aj druhú nepomenovanú sadu rozmerov 450 × 562 × 500, nejasné, neuvádzam."
+ },
+ {
+  "brand": "AEG",
+  "model": "MSB2547D-M",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 400,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": "https://www.alza.cz/aeg-mastery-msb2547d-m-d5098185.htm",
+  "verify": true,
+  "note": "Údaje z predajcu Alza (Recessed, gril 1000 W). Výklenok a dostupnosť nie sú uvedené."
+ },
+ {
+  "brand": "AEG",
+  "model": "NMB6S171SB",
+  "has": true,
+  "a": 371,
+  "b": 594,
+  "c": 316,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Zabudování",
+    "Vhodná do 60 cm skriniek, kombinovateľná s 60 cm rúrami; výrobca uvádza hĺbku montáže 30 cm."
+   ]
+  ],
+  "source": "https://www.aeg.de/kitchen/cooking/compact-built-in-range/built-in-microwaves/nmb6s171sb",
+  "verify": false,
+  "note": "Hĺbka 316 mm bez presahu dvierok. Výklenok v zdroji nie je uvedený, minDepth je hĺbka montáže z tej istej stránky."
+ },
+ {
+  "brand": "Amica",
+  "model": "AMGF20E2I",
+  "has": true,
+  "a": 263,
+  "b": 452,
+  "c": 355,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "g": "n",
+   "t": "f"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "V prodeji",
+    "ne"
+   ]
+  ],
+  "source": "https://www.mediaexpert.pl/agd-male/do-kuchni/kuchnie-mikrofalowe/kuchenka-mikrofalowa-amica-amgf20e2i",
+  "verify": true,
+  "note": "Poľský predajca: voľne stojaca, bez grilu, dočasne nedostupná. Horkovzdušný režim nie je uvedený."
+ },
+ {
+  "brand": "Amica",
+  "model": "AMM 25 BI",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 405,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Instalaci má provést kvalifikovaný technik; rámeček a instalační dokumentace jsou součástí dodávky."
+   ],
+   [
+    "V prodeji",
+    "ne"
+   ]
+  ],
+  "source": "https://business.currys.co.uk/catalogue/domestic-appliances/small-kitchen-appliances/built-in-microwaves/amica-amm25bi-built-in-microwave-with-grill-stainless-steel/B182890B",
+  "verify": true,
+  "note": "Údaje z prodejce Currys (UK). Grilovací výkon 1000 W, kombinovaný režim. Při načtení byl produkt vyprodán. Horký vzduch neuveden."
+ },
+ {
+  "brand": "Amica",
+  "model": "AMMB25E3SGB",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 388,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380 × 560 × 550"
+   ],
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "V prodeji",
+    "ano"
+   ]
+  ],
+  "source": "https://www.planeo.cz/amica-ammb25e3sgb",
+  "verify": true,
+  "note": "Predajca Planeo: vestavná, gril 1000 W, Combi-Grill, horkovzdušný režim nie je. Výklenok 38×56×55 bez jednotiek v zdroji, prevedené na mm. Skladom 3 ks."
+ },
+ {
+  "brand": "Amica",
+  "model": "AMMB25E5SGVB",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 388,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Zasunout do vestavného prostoru podle výkresu výřezu výrobce; připojit na uzemněnou zásuvku."
+   ]
+  ],
+  "source": "https://aio.lv/en/product--amica-ammb25e5sgvb--11695769.md",
+  "verify": true,
+  "note": "Údaje z prodejce aio.lv (LV), kopie stránky z července 2026, aktuální dostupnost neověřena. Grilovací výkon 1000 W, režim kombinovaného grilu. Horký vzduch neuveden. Výřez není uveden v číslech."
+ },
+ {
+  "brand": "Amica",
+  "model": "TMI 20 BDFB",
+  "has": true,
+  "a": 389,
+  "b": 594,
+  "c": 325,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": "https://www.alza.cz/amica-tmi-20-bdfb-d7618417.htm",
+  "verify": true,
+  "note": "Údaje z predajcu Alza (Recessed, gril 900 W). Výklenok a dostupnosť nie sú uvedené."
+ },
+ {
+  "brand": "Amica",
+  "model": "TMI 25 BXB",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 388,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380 × 560 × 550 (zdroj uvádí 38 × 56 × 55 bez jednotek, předpoklad cm)"
+   ],
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Volitelná instalace nabízena prodejcem; další pokyny k vestavbě na stránce nejsou."
+   ]
+  ],
+  "source": "https://www.planeo.cz/amica-tmi-25-bxb",
+  "verify": true,
+  "note": "Údaje z českého prodejce planeo.cz. Grill 1000 W, bez horkého vzduchu. Dostupnost v kopii z října 2026 neověřena."
+ },
+ {
+  "brand": "Amica",
+  "model": "TMI 25 CXW",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 403,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "V prodeji",
+    "ano"
+   ]
+  ],
+  "source": "https://www.alza.cz/amica-tmi-25-cxw-d5625983.htm",
+  "verify": true,
+  "note": "Údaje z alza.cz (vestavná, gril 1000 W, skladom 2 ks). Nie z výrobcu, výklenok nie je uvedený."
+ },
+ {
+  "brand": "Baumatic",
+  "model": "BMM204SS",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 330,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Zabudování",
+    "Built-in aj built-under: nezakrývať vetracie štrbiny, medzera 20 × 500 mm pod policou a pod doskou, nad zariadením nesmie byť indukčná varná doska, susediace materiály odolné 85 °C."
+   ],
+   [
+    "Výklenek (v × š × h)",
+    "382 × 560–570 × min. 320"
+   ]
+  ],
+  "source": "https://www.notice-facile.com/en/manual/1240798/baumatic+bmm204ss",
+  "verify": true,
+  "note": "Návod (nie oficiálna stránka výrobcu). Hĺbka výklenku 320 mm; minimálna hĺbka zvlášť nie je uvedená. Gril ani horkovzduch nie sú v zdroji uvedené. Doplněno z výkresu výrobce (baumatic.cz)."
+ },
+ {
+  "brand": "Beko",
+  "model": "BMGB20212B",
+  "has": true,
+  "a": 387,
+  "b": 594,
+  "c": 333,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": "https://www.beko.com/mt-en/products/built-in-microwaves/built-in-microwave-800-w-20-l-bmgb-20212-b",
+  "verify": false,
+  "note": "Stránka výrobce uvádí grill 1000 W. Výřez je uveden jako 56 × 30 × 38 bez jednotek, proto není převeden. Kombinovaný režim ani horký vzduch nejsou uvedeny."
+ },
+ {
+  "brand": "Beko",
+  "model": "BMGB25332BG",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 400,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "V prodeji",
+    "ne"
+   ]
+  ],
+  "source": "https://www.beko.co.uk/appliances/integrated-appliances/microwaves/product/microwave-grill-bmgb25332bg-stainless-steel",
+  "verify": false,
+  "note": "Výrobca na stránke uvádza model ako vyradený (discontinued). Kombinovaná funkcia gril + mikrovlny."
+ },
+ {
+  "brand": "Beko",
+  "model": "BMGB25333DX",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 392,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": "https://www.beko.com/mt-en/products/built-in-microwaves/built-in-microwave-900-w-25-l-bmgb-25333-dx",
+  "verify": false,
+  "note": "Výrobcov produktový web: vestavná, gril 1000 W. Rozmery z tej istej stránky. Údaj o výklenku na stránke (38×56×50) je zjavne chybný, preto null. Kombinovaná funkcia nie je uvedená."
+ },
+ {
+  "brand": "Beko",
+  "model": "BMOB20231BG",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 340,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362 × 560 × 470"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ]
+  ],
+  "source": "https://www.beko.com/mt-en/products/built-in-microwaves/built-in-microwave-800-w-20-l-bmob-20231-bg",
+  "verify": false,
+  "note": "Len mikrovlnný režim (alza.cz to potvrdzuje, gril 0 W). Hĺbka výklenku 470 mm z tabuľky výrobcu je podozrivá (pri ostatných modeloch ~300 mm), overiť z montážneho nákresu."
+ },
+ {
+  "brand": "Beko",
+  "model": "MOC20100BFB",
+  "has": true,
+  "a": 243,
+  "b": 446,
+  "c": 345,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "g": "",
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.beko.com/mt-en/products/freestanding-microwaves/freestanding-microwave-700-w-20-l-moc20100bfb",
+  "verify": false,
+  "note": "Výrobcov produktový web: voľne stojaca. Gril a kombinácia nie sú na stránke uvedené."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BEL554MS0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 388,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × 550"
+   ],
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Vysoká skriňa; integrovaný chladiaci ventilátor; rozmery podľa montážneho nákresu (nákres nie je v zdroji)."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/en-ZA/BEL554MS0.pdf",
+  "verify": false,
+  "note": "Technický list Bosch. Gril 1200 W, kombinácia mikrovlny a grilu; horkovzdušný režim nie je uvedený. Poradie rozmerov výklenku v zdroji nie je jednoznačné, prevzaté ako V × Š × H."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BEL634GS1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "382 × 560 × 300"
+   ],
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Vestavba do 60 cm širokej skrinky; dodržať technický výkres výrobcu. Vetranie a odstupy na liste nie sú uvedené."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/de-AT/BEL634GS1.pdf",
+  "verify": false,
+  "note": "Technický list Bosch, řada 8. Grill 1,3 kW, kombinace mikrovln a grilu. Horký vzduch neuveden."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BEL7321B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/de/de/product/kochen-backen/microwaves/einbau-mikrowellen/BEL7321B1",
+  "verify": false,
+  "note": "Údaje z nemeckej stránky výrobcu. Heißluft uvedená ako nepoužiteľná, teda combo false. Výklenok je uvedený ako rozsah výšky a šírky."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BER7321B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Údaje o výklenku sú v montážnom nákrese, ktorý spec sheet neobsahuje."
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/en-MT/BER7321B1.pdf",
+  "verify": false,
+  "note": "Výrobcov spec sheet: vestavná s grilom. Výklenok ani minimálna hĺbka nie sú v zdroji uvedené."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL523MB3",
+  "has": true,
+  "a": 382,
+  "b": 495,
+  "c": 335,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "365 × 460 × 320"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ],
+   [
+    "Zabudování",
+    "Rozmery a montáž podľa technického nákresu (nákres nie je v zdroji)."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/de-AT/BFL523MB3.pdf",
+  "verify": false,
+  "note": "Technický list Bosch (nemecká verzia), pre skrinku 50 cm, iba mikrovlnný režim. Marketing uvádza výklenok 38 cm, tabuľka 365 mm, použitá tabuľka."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL523MS0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "365 × 560 × 300"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ],
+   [
+    "Zabudování",
+    "Vestavba do 60 cm širokej skrinky; dodržať technický výkres výrobcu."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/de-AT/BFL523MS0.pdf",
+  "verify": false,
+  "note": "Technický list Bosch, řada 4. Pouze mikrovlnná trouba, bez grilu a horkého vzduchu."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL523MW3",
+  "has": true,
+  "a": 382,
+  "b": 495,
+  "c": 335,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 460–468 × 320"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "320 mm"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/at/de/product/kochen-backen/mikrowellen/einbau/BFL523MW3",
+  "verify": false,
+  "note": "Užší model (495 mm), výklenok pre 45 cm skrinku. Gril na stránke výrobcu nie je uvedený."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL524MS0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ],
+   [
+    "Zabudování",
+    "Vhodná do vysokej skrine. Pozri montážny nákres v návode."
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/en-MT/BFL524MS0.pdf",
+  "verify": false,
+  "note": "Výrobcov spec sheet: iba mikrovlnná funkcia. Výklenok je uvedený ako rozsah rozmerov."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL623MB3",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 335,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "365 × 560 × 320"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ],
+   [
+    "Zabudování",
+    "Vestavba do 60 cm širokej skrinky; dodržať technický výkres výrobcu."
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/de-LU/BFL623MB3.pdf",
+  "verify": false,
+  "note": "Technický list Bosch. Pouze mikrovlnná trouba, bez grilu a horkého vzduchu."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL634GB1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "382 × 560 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/de-LU/BFL634GB1.pdf",
+  "verify": false,
+  "note": "Technický list výrobcu uvádza len mikrovlnný režim (gril nie je uvedený), overiť."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL634GS1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ],
+   [
+    "Zabudování",
+    "Vhodná do vysokej skrine. Pozri montážny nákres v návode."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/en-IE/BFL634GS1B.pdf",
+  "verify": false,
+  "note": "Spec sheet (varianta BFL634GS1B) uvádza iba mikrovlnnú funkciu, čo je v rozpore s názvom modelu (GS naznačuje gril). Gril preto ponechané ako null, overiť."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL634GW1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ],
+   [
+    "Zabudování",
+    "Vstavaná do skrinky 60 cm, min. hĺbka 30 cm; dutina 220 × 350 × 270 mm; kábel 150 cm; rozmery podľa montážneho nákresu (nie je v zdroji)."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/ro-RO/BFL634GW1.pdf",
+  "verify": false,
+  "note": "Technický list Bosch (rumunská verzia). Iba mikrovlnný režim. Poradie rozmerov výklenku prevzaté podľa konvencie výrobcu."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL7221W1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Zabudování",
+    "Vestavba do 60 cm širokej skrinky; levé otevírání dveří, nelze přeměnit. Hloubka skříňky min. 30 cm."
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/sv-SE/BFL7221W1.pdf",
+  "verify": false,
+  "note": "Technický list Bosch ve švédštině. Typ mikrovlnná, grill a horký vzduch nejsou uvedeny. Minimální hloubka 300 mm je z údaje o skříňce, ne výslovně z nákresu výřezu."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFR634GS1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × 300"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "300 mm"
+   ],
+   [
+    "Gril",
+    "ne"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ne"
+   ]
+  ],
+  "source": "https://media3.bosch-home.com/Documents/specsheet/de-CH/BFR634GS1.pdf",
+  "verify": false,
+  "note": "Technický list výrobcu uvádza len mikrovlnný režim. Montážny nákres nebol k dispozícii."
+ },
+ {
+  "brand": "Bosch",
+  "model": "CEG732XB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 564,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ],
+   [
+    "Min. hloubka výklenku",
+    "550 mm"
+   ],
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "Zabudování",
+    "Zabudovanie do vysokej skrine. Pevné elektrické pripojenie elektrikárom, 16 A poistka, 220–240 V. Pozri montážny návod ohľadom vetrania."
+   ]
+  ],
+  "source": "https://media3.bsh-group.com/Documents/specsheet/en-GB/CEG732XB1B.pdf",
+  "verify": false,
+  "note": "Výrobcov spec sheet pre variant CEG732XB1B (rovnaký model, iná koncovka). Gril 1,9 kW, kombinácia mikrovlna + gril."
+ },
+ {
+  "brand": "Candy",
+  "model": "MIC G 25 GDFW",
+  "has": true,
+  "a": 460,
+  "b": 594,
+  "c": 382,
+  "tags": [
+   "Vestavná",
+   "Gril",
+   "Kombinovaná"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ],
+   [
+    "Horkovzduch / kombinovaná",
+    "ano"
+   ],
+   [
+    "V prodeji",
+    "ne"
+   ]
+  ],
+  "source": "https://www.digitec.ch/en/s1/product/candy-mic-g25-gdfw-integrated-combi-microwave-25-l-microwave-ovens-16467954",
+  "verify": true,
+  "note": "Údaje z prodejce digitec.ch. Grill 1000 W, kombinovaný režim. Při načtení vyprodáno. Výřez není uveden, jen rozměry dutiny."
+ },
+ {
+  "brand": "AEG",
+  "model": "KMK721000M",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "AEG",
+  "model": "MBB1756SEB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "AEG",
+  "model": "MSB2057D-B",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "AEG",
+  "model": "NMB6G261UB",
+  "has": true,
+  "a": 459,
+  "b": 595,
+  "c": 418,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × min. 560 × min. 500"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z instalačního diagramu (katalog AEG 2026/27)."
+ },
+ {
+  "brand": "Amica",
+  "model": "AMGB20E3GB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Amica",
+  "model": "AMMB20E5SGV",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "V prodeji",
+    "ano"
+   ]
+  ],
+  "source": "https://aio.lv/en/product--amica-ammb20e5sgv--12024765.md",
+  "verify": true,
+  "note": "Údaje z predajcu aio.lv (vstavaný typ, na sklade 4 ks). Rozmery a funkcie v zdroji nie sú, montážny nákres sa nepodarilo načítať."
+ },
+ {
+  "brand": "Amica",
+  "model": "AMMB20WE2SGB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Amica",
+  "model": "AMMB34E2GB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Amica",
+  "model": "TMI 20 AXX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Baumatic",
+  "model": "BMM174SS",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Beko",
+  "model": "BMGB25333GG",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Beko",
+  "model": "BMGB25333WG",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Bosch",
+  "model": "BFL524MW0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Candy",
+  "model": "CA20FMW7NG",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 364,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362 × 560 × min. 340"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (candy-home.com). Hloubka 343,5 + 20 mm čelo."
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FMW8NB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MIC 201",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MIC 201 EX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MIC 256 EX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MIC20GDFBA",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MICG20GDFB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MICG25GDFB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "MIS 1730 X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Concept",
+  "model": "KTV8050bc",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV3020",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z montážního nákresu výrobce (concept.cz)."
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV3125",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z montážního nákresu výrobce (concept.cz)."
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV4020bc",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z montážního nákresu výrobce (concept.cz)."
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV6925bc",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z montážního nákresu výrobce (concept.cz)."
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV6925wh",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV7525ds",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV8034bc",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV8034wh",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z montážního nákresu výrobce (concept.cz)."
+ },
+ {
+  "brand": "Concept",
+  "model": "MTV9038ds",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DKC7340A",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DME1135W",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DME1140X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DME4310H",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DME7120X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DME7121A",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "De Dietrich",
+  "model": "DME7121X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMS21400S",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMS21400W",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMS26004OW",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMS4253TEX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMZ421MMK",
+  "has": true,
+  "a": 262,
+  "b": 442,
+  "c": 345,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMZ421MMTI",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMZ725MMK",
+  "has": true,
+  "a": 280,
+  "b": 469,
+  "c": 363,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Rozměry doplněny z ceníku AEG/Electrolux CZ/SK 12/2026."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EVK6E40Z",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KVKDE40X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Franke",
+  "model": "FMWO 25 SM2 XS",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM 201 INI",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM201AG1X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM235CLB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM235CLI",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM251SG2WG",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BMX201AG1BG",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Guzzanti",
+  "model": "GZ 8602",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H4MWID49G6NQB",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 585,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "440–450 × min. 560 × min. 560"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (haier-europe.com)."
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO38MG2BHXBD",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO38MG2HXB",
+  "has": true,
+  "a": 386,
+  "b": 595,
+  "c": 407,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380 × 560 × min. 550"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (haier-europe.com)."
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO38MG2IHXBD",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 476,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380 × 560 × min. 550"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (haier-europe.com)."
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO38MG6HXBD",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO45NB6B0B1",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Hoover",
+  "model": "HMC440TVX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Hoover",
+  "model": "HMG20C5SB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Hoover",
+  "model": "HMG450B",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Hoover",
+  "model": "HMGV28GDFB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Klarstein",
+  "model": "Fine Dinesty",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Klarstein",
+  "model": "Julieta",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Klarstein",
+  "model": "Verosteel (mikrovlnka)",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Klarstein",
+  "model": "Victoria 20 (mikrovlnka)",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Kluge",
+  "model": "KTM2620B",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "LG",
+  "model": "MG7Z2593B",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "LG",
+  "model": "MG7Z2593D",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "LG",
+  "model": "MH6535NBS",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "LG",
+  "model": "MS2044V",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "LG",
+  "model": "MS23NECBW",
+  "has": true,
+  "a": 272,
+  "b": 476,
+  "c": 346,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z obrázků rozměrů výrobce (lg.com). Volně stojící."
+ },
+ {
+  "brand": "LG",
+  "model": "MS2595CIS",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 445 X",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 380,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × min. 500"
+   ]
+  ],
+  "source": "https://www.mora.cz",
+  "verify": false,
+  "note": "Doplněno z montážního nákresu výrobce (mora.cz). Rám přesahuje 20 mm."
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 452 X",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Philco",
+  "model": "PMD 2012 BiX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z instalačního nákresu výrobce (philco.cz / data.fast.eu)."
+ },
+ {
+  "brand": "Philco",
+  "model": "PMD 2085 BIB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z instalačního nákresu výrobce (philco.cz / data.fast.eu)."
+ },
+ {
+  "brand": "Philco",
+  "model": "PMD 2085 BIX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z instalačního nákresu výrobce (philco.cz / data.fast.eu)."
+ },
+ {
+  "brand": "Philco",
+  "model": "PMD 258 BiX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z instalačního nákresu výrobce (philco.cz / data.fast.eu)."
+ },
+ {
+  "brand": "Samsung",
+  "model": "MG22M8254AK",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Samsung",
+  "model": "MG23A7013CB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z nákresu v návodu výrobce (samsung.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "BE732L1B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF425LMB0",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF523LMB3",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF634LGS1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF722R1B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "BF922R1B1",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "CE732GXB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 564,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "CE932GXB1",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 564,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "CO565AGS0",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": 545,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického listu výrobce (media3.bosch-home.com)."
+ },
+ {
+  "brand": "Siguro",
+  "model": "D110B Multifunkční",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siguro",
+  "model": "MO-B130S Element",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siguro",
+  "model": "MO-B150B Cook",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siguro",
+  "model": "MO-C190S Grill",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Siguro",
+  "model": "Prima M170B",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Teka",
+  "model": "ML 82-G1 BIS L",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 334,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "min. 370 × min. 568 × min. 320"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (teka.com)."
+ },
+ {
+  "brand": "Teka",
+  "model": "ML 8200 BI BK",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 319,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "min. 380 × min. 568 × min. 550"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (teka.com)."
+ },
+ {
+  "brand": "Teka",
+  "model": "MLS 820 BIS",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Teka",
+  "model": "MWR 22 BI VNBS",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 334,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380 × min. 568"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z technického výkresu výrobce (teka.com)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "AMW 423/IX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "AMW 730 IX",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "AMW 730 WH",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "MBNA900B",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 316,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "360–363 × 560–568 × min. 300"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z rozměrového výkresu výrobce (whirlpool.cz)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "MBNA910X",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 316,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "360–363 × 560–568 × min. 300"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z rozměrového výkresu výrobce (whirlpool.cz)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "W11I MW161",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "WMW47HMB",
+  "has": false,
+  "a": null,
+  "b": null,
+  "c": null,
+  "tags": [],
+  "f": {},
+  "rows": [],
+  "source": null,
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KMSD253TBH",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "TMS5G25IEM",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 348,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMS4253TBX",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 347,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMS4253TBX",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMS4253TBH",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMS4253TBW",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMS4253TBK",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "MFB295DB",
+  "has": true,
+  "a": 302,
+  "b": 495,
+  "c": 380,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Volně stojící",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "f"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KMFE172TEX",
+  "has": true,
+  "a": 371,
+  "b": 594,
+  "c": 296,
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KMFD264TEX",
+  "has": true,
+  "a": 459,
+  "b": 594,
+  "c": 417,
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMS2203EMX",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 347,
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMS2203EMK",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 347,
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EMZ421MMW",
+  "has": true,
+  "a": 262,
+  "b": 442,
+  "c": 345,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Volně stojící",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "f"
+  }
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LMF4263TET",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "OMB6G261TT",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 377,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "OS5GM251EB",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 400,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "OS5MG20EB",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 318,
+  "rows": [
+   [
+    "Gril",
+    "ano"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "TB6SM171DB",
+  "has": true,
+  "a": 371,
+  "b": 594,
+  "c": 316,
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "AEG",
+  "model": "TB6SM261FB",
+  "has": true,
+  "a": 459,
+  "b": 596,
+  "c": 404,
+  "rows": [
+   [
+    "Gril",
+    "ne"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Doplněno z ceníku AEG/Electrolux CZ/SK 12/2026 (prodejce) – jen rozměry VxŠxH.",
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  }
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 315 B",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 320,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "370–380 × 560–568 × min. 300 (horní skříňka) / min. 500 (vysoká skříň)"
+   ],
+   [
+    "Hloubka",
+    "300 + čelo 20 mm"
+   ],
+   [
+    "Přesah rámu",
+    "výklenek 380: nahoře 4,5 / dole 3,5 mm; výklenek 370: nahoře 9,5 / dole 8,5 mm"
+   ],
+   [
+    "Montáž",
+    "u horní skříňky nutné odstranit zadní stěnu; vysoká skříň vzadu volno 45 mm, horní 18 mm"
+   ]
+  ],
+  "source": "https://www.mora.cz/vestavna-mikrovlnna-trouba-vmt-315-b-746065/",
+  "verify": false,
+  "note": "17 l, bez grilu. Nákres od užívateľa 12/2026."
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 325 X",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 315,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568"
+   ]
+  ],
+  "source": "https://www.mora.cz/vestavna-mikrovlnna-trouba-vmt-325-x-738328/",
+  "verify": false,
+  "note": "20 l, vhodná do horní skříňky hl. min. 32 cm. Výklenek z informačního listu výrobce. Doplněno 12/2026 (Exa)."
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 445 W",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 375,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × min. 500 (dle VMT 445 X)"
+   ]
+  ],
+  "source": "https://www.mora.cz/vestavna-mikrovlnna-trouba-vmt-445-w-738330/",
+  "verify": true,
+  "note": "25 l, gril, bílé sklo. Výklenek převzat z VMT 445 X. Doplněno 12/2026 (Exa)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "MBNA920B",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 316,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "360–363 × 560–568 × min. 300"
+   ],
+   [
+    "Hloubka",
+    "299 + čelo 17 mm; dvířka sklopná, otevřená 593 mm pod hranou"
+   ]
+  ],
+  "source": "https://www.whirlpool.cz/w/vestavna-mikrovlnna-trouba-whirlpool-cerna-barva-mbna920b/859991659360",
+  "verify": false,
+  "note": "22 l, gril. Výklenek z webu výrobce. Doplněno 12/2026 (Exa). Nákres od užívateľa 12/2026."
+ },
+ {
+  "model": "MTV8034bcN",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 456,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380⁺² × 560⁺⁸ × min. 500 (bez zadní stěny, ventilace)"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Concept 0634 (9/2026–6/2027). 34 l, výklopná dvířka, návod concept.cz. Instalace min. 85 cm nad podlahou.",
+  "brand": "Concept"
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM341M3DBGH",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 456,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × min. 500"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM201SG3DBG",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × min. 300"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM201SG3BG",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–382 × 560–568 × min. 300"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM235G1SYB",
+  "has": true,
+  "a": 390,
+  "b": 592,
+  "c": 368,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "365–380 × 566 × min. 400"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM235ORAB",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 351,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "365–380 × 560–566 × min. 550"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BMI251SG3BG",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": 403,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × 550"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM251SG2BG",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BM201AG1BG",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "BMI201AG1X",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Gorenje CZ 2026; rozměry z gorenje.com. Rozměry neověřeny, doplnit z webu výrobce."
+ },
+ {
+  "brand": "Hisense",
+  "model": "BIM325GI63DBG",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "g": "n",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Leták Hisense studia 9/2026 (Möbelix). Platforma Gorenje, rozměry převzaty ze shodných modelů – ověřit. 25 l, invertor."
+ },
+ {
+  "brand": "Mican",
+  "model": "MGM17SCBG",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 320,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "362–365 × 560–568 × min. 300 (horní skříňka) / min. 500 (nad troubou)"
+   ],
+   [
+    "Rámeček nad výklenkem",
+    "18 mm (horní skříňka) / 45 mm (vysoká skříň)"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Katalog Mican 01/2026. Výklenek dle nákresu od užívateľa 12/2026. 17 l."
+ },
+ {
+  "brand": "Dieter Knoll",
+  "model": "DKK57303BK",
+  "has": true,
+  "a": 385,
+  "b": 595,
+  "c": 360,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380 × 560 × min. 500 (instalace min. 850 mm)"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. 20 l. Výkres PSGBMC230DE00001, ověřit."
+ },
+ {
+  "brand": "Dieter Knoll",
+  "model": "DKK57304BK",
+  "has": true,
+  "a": 450,
+  "b": 600,
+  "c": null,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Dieter Knoll 2026 (Möbelix) s technickými výkresy. 42 l, kompaktní 45 cm. Rozměry ověřit."
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 445 B",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 375,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × min. 500 (dle VMT 445 X)"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Leták Mora Optimal 9/2026 (Möbelix). 25 l, černá."
+ },
+ {
+  "brand": "Mora",
+  "model": "VMT 745 B",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 375,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "380–382 × 560–568 × min. 500 (dle VMT 445 X)"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Leták Mora Optimal 9/2026 (Möbelix). 25 l, dotykové ovládání."
+ },
+ {
+  "brand": "Bosch",
+  "model": "BE623LMB3",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 335,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "g": "a",
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek – vysoká skříň (v × š × h)",
+    "380–382 × 560–568 × min. 550; vzadu volno 35 mm"
+   ],
+   [
+    "Výklenek – horní skříňka (v × š × h)",
+    "362–365 × 560–568 × min. 320; vzadu volno 16 mm"
+   ],
+   [
+    "Hloubka",
+    "315 mm + čelo 20 mm"
+   ]
+  ],
+  "source": null,
+  "verify": false,
+  "note": "Nákres od užívateľa 12/2026. Zadní stěna výklenku volná."
+ }
+]

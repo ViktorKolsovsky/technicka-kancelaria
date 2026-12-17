@@ -1,0 +1,898 @@
+[
+ {
+  "brand": "Electrolux",
+  "model": "EWN7F447WI",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "553 mm"
+   ],
+   [
+    "Instalace",
+    "plně integrovaná (skrytý panel)"
+   ],
+   [
+    "Náplň",
+    "7 kg, 1400 ot./min"
+   ],
+   [
+    "Kabel / napouštění / vypouštění",
+    "1,62 m / 150 cm / 145 cm"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/laundry/laundry/washing-machines/built-in-washing-machine/ewn7f447wi/",
+  "verify": false,
+  "note": "Katalog Electrolux 2026; rozměry z electrolux.cz. Výklenek výrobce na stránce neuvádí."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EW7W467WCI",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "553 mm"
+   ],
+   [
+    "Instalace",
+    "plně integrovaná (skrytý panel)"
+   ],
+   [
+    "Náplň",
+    "praní 7 kg / sušení 4 kg"
+   ],
+   [
+    "Kabel / napouštění / vypouštění",
+    "1,7 m / 130 cm / 140 cm"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/laundry/laundry/washer-dryers/built-in-washer-dryer/ew7w467wci/",
+  "verify": false,
+  "note": "Katalog Electrolux 2026; rozměry z electrolux.cz. Výklenek výrobce na stránce neuvádí."
+ },
+ {
+  "brand": "AEG",
+  "model": "L7FNE48SI",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "553 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.aeg.cz/laundry/laundry/washing-machines/built-in-washing-machine/l7fne48si/",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "L8FBE48SCI",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "553 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "AEG",
+  "model": "L8WBE68SIC",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "553 mm"
+   ],
+   [
+    "Náplň",
+    "8 / 4 kg"
+   ]
+  ],
+  "source": "https://www.aeg.cz/laundry/laundry/washer-dryers/built-in-washer-dryer/l8wbe68sic/",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EW7F348SCI",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "553 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/laundry/laundry/washing-machines/built-in-washing-machine/ew7f348sci/",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EW7W368SI",
+  "has": true,
+  "a": 819,
+  "b": 596,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820 × 600 × 560"
+   ],
+   [
+    "Hloubka s dvířky",
+    "544 mm"
+   ],
+   [
+    "Náplň",
+    "8 / 4 kg"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Bosch",
+  "model": "WIW24342EU",
+  "has": true,
+  "a": 818,
+  "b": 596,
+  "c": 544,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "574 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/cz/cs/mkt-product/prani-a-suseni/pracky/builtin/WIW24342EU",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Bosch",
+  "model": "WIW28443",
+  "has": true,
+  "a": 818,
+  "b": 596,
+  "c": 544,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "574 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/de/de/product/waschen-trocknen/waschmaschinen/einbau/WIW28443",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Bosch",
+  "model": "WIW28542EU",
+  "has": true,
+  "a": 818,
+  "b": 596,
+  "c": 544,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "574 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/it/it/mkt-product/WIW28542EU",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Siemens",
+  "model": "WI14W542EU",
+  "has": true,
+  "a": 818,
+  "b": 596,
+  "c": 544,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Hloubka s dvířky",
+    "574 mm"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/prani-a-suseni/pracky/built-in-washing-machines/WI14W542EU",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "WK14D490EU",
+  "has": true,
+  "a": 820,
+  "b": 596,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "8 / 5 kg"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/prani-a-suseni/kombinace-prackasusicka/built-in-wash-dryers/WK14D490EU",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "WK14D543EU",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 584,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 / 4 kg"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/prani-a-suseni/kombinace-prackasusicka/built-in-wash-dryers/WK14D543EU",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "BI WMWG 81485E EU",
+  "has": true,
+  "a": 815,
+  "b": 595,
+  "c": 545,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–900 × min. 600 × 570"
+   ],
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.whirlpool.es/w/lavadora-carga-frontal-de-encastre-whirlpool-lavadora-de-encastre-whirlpool-8-0kg-bi-wmwg-81485e-eu/869991664650",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "BI WMWG 71483E EU N",
+  "has": true,
+  "a": 815,
+  "b": 595,
+  "c": 545,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–900 × min. 600 × 570"
+   ],
+   [
+    "Náplň",
+    "7 kg"
+   ]
+  ],
+  "source": "https://www.whirlpool.es/w/lavadora-carga-frontal-de-encastre-whirlpool-lavadora-de-encastre-whirlpool-7-0kg-bi-wmwg-71483e-eu-n/869991620860",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "BI WDWG 861485 EU",
+  "has": true,
+  "a": 815,
+  "b": 595,
+  "c": 545,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–900 × min. 600 × 570"
+   ],
+   [
+    "Náplň",
+    "8 / 6 kg"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "BI WDWG 751482 EU N",
+  "has": true,
+  "a": 815,
+  "b": 595,
+  "c": 545,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–900 × min. 600 × 570"
+   ],
+   [
+    "Náplň",
+    "7 / 5 kg"
+   ]
+  ],
+  "source": "https://www.whirlpool.bg/r/produkti/peralni/vgradena-peralnya-s-s-sushilnya-whirlpool-7-0-kg-bi-wdwg-751482-eu-n/859991620880",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "BC4S68M6D8J-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31801217-bc4s68m6d8j-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "BC448M4D8J-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31801220-bc448m4d8j-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "BC449M4D8J-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "9 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31801215-bc449m4d8j-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "BC4S69M6D8J-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "9 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31801212-bc4s69m6d8j-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "BC4S485M4D8-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "8 / 5 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31801158-bc4s485m4d8-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "BC4S695M6D8-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "9 / 5 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31801164-bc4s695m6d8-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "CBW 48TWME-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "8 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/it_IT/products/31800951-cbw-48twme-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "CBW 27D1E-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/it_IT/products/31800952-cbw-27d1e-s",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Candy",
+  "model": "BCTD H7A2TE-S",
+  "has": true,
+  "a": 850,
+  "b": 596,
+  "c": 492,
+  "tags": [
+   "Vestavná",
+   "Sušička"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 kg"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/31900556-bctd-h7a2te-s",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit. Sušička: výška 850 mm dle výrobce – zkontrolovat montážní nákres."
+ },
+ {
+  "brand": "Haier",
+  "model": "BHA6SD696M6DB9-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 525,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "9 / 6 kg"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/31801163-bha6sd696m6db9-s",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Haier",
+  "model": "HWDQ90B416FWBB-S",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "9 / 5 kg"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/31801018-hwdq90b416fwbb-s",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Haier",
+  "model": "HDBI H7A2TBEX-S",
+  "has": true,
+  "a": 850,
+  "b": 596,
+  "c": 484,
+  "tags": [
+   "Vestavná",
+   "Sušička"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 kg"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/31900543-hdbi-h7a2tbex-s",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit. Sušička: výška 850 mm dle výrobce – zkontrolovat montážní nákres."
+ },
+ {
+  "brand": "Beko",
+  "model": "B3WBT691415W",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 550,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "9 kg"
+   ]
+  ],
+  "source": "https://www.beko.com/cz-cs/produkty/pracky/b3wbt691415w",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Beko",
+  "model": "B3WBT671415W",
+  "has": true,
+  "a": 820,
+  "b": 600,
+  "c": 550,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 kg"
+   ]
+  ],
+  "source": "https://www.beko.com/cz-cs/produkty/vestavne-pracky/pracka-7-kg-1200-ot-min-b3wbt671415w",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Smeg",
+  "model": "LBI147",
+  "has": true,
+  "a": 818,
+  "b": 596,
+  "c": 546,
+  "tags": [
+   "Vestavná",
+   "Pračka"
+  ],
+  "f": {
+   "t": "p"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 kg"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/LBI147",
+  "verify": false,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Smeg",
+  "model": "LSIA147",
+  "has": true,
+  "a": 820,
+  "b": 596,
+  "c": 560,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 / 4 kg"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/LSIA147",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ },
+ {
+  "brand": "Amica",
+  "model": "AWDBIC7514ELiStO",
+  "has": true,
+  "a": 817,
+  "b": 597,
+  "c": 544,
+  "tags": [
+   "Vestavná",
+   "Pračka se sušičkou"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Náplň",
+    "7 / 5 kg"
+   ]
+  ],
+  "source": "https://www.amica.pl/pralko-suszarka-ladowana-od-frontu-awdbic7514elisto",
+  "verify": true,
+  "note": "Vestavný, plně integrovaný. Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Ověřit."
+ }
+]

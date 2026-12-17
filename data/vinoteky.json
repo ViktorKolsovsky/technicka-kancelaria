@@ -1,0 +1,1294 @@
+[
+ {
+  "brand": "AEG",
+  "model": "AWS4020B5B",
+  "has": true,
+  "a": 820,
+  "b": 295,
+  "c": 571,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "822 × 300"
+   ],
+   [
+    "Lahve / zóny",
+    "20 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.aeg.co.uk/kitchen/cooling/wine-appliances/aws4020b5b/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "AEG",
+  "model": "AWS4052B5B",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "822 × 600 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "52 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.aeg.de/kitchen/cooling/wine-appliances/aws4052b5b/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Amica",
+  "model": "WBA 2455 DB",
+  "has": true,
+  "a": 455,
+  "b": 590,
+  "c": 608,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 59 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "28 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://amica-group.cz/vinoteka-wba-2455-db",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Amica",
+  "model": "WBA 4060 DB",
+  "has": true,
+  "a": 595,
+  "b": 590,
+  "c": 608,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 59 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "44 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://amica-group.cz/vinoteka-wba-4060-db",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Amica",
+  "model": "WFG 3860 DB",
+  "has": true,
+  "a": 825,
+  "b": 595,
+  "c": 570,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://amica-group.cz/vinoteka-wfg-3860-db",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Bosch",
+  "model": "KUW20VHF0",
+  "has": true,
+  "a": 818,
+  "b": 298,
+  "c": 567,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820 × 300"
+   ],
+   [
+    "Lahve / zóny",
+    "21 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.bosch-home.ie/en/mkt-product/fridges-and-freezers/wine-cabinets/KUW20VHF0G",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Bosch",
+  "model": "KUW21AHG0",
+  "has": true,
+  "a": 818,
+  "b": 598,
+  "c": 581,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820 × 600 × 560"
+   ],
+   [
+    "Lahve / zóny",
+    "44 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.bosch-home.com/de/de/category/kuehlen-gefrieren/weinkuehlschraenke",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Candy",
+  "model": "CCVB 15/1",
+  "has": true,
+  "a": 865,
+  "b": 145,
+  "c": 475,
+  "tags": [
+   "Pod desku",
+   "Šířka 14 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "7 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/34901202-ccvb-15-1",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Candy",
+  "model": "CCVB 30/1",
+  "has": true,
+  "a": 813,
+  "b": 295,
+  "c": 575,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "20 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/34901207-ccvb-30-1",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Candy",
+  "model": "CCVB 60D/1",
+  "has": true,
+  "a": 813,
+  "b": 595,
+  "c": 562,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/34901209-ccvb-60d-1",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EWS4020B5B",
+  "has": true,
+  "a": 820,
+  "b": 295,
+  "c": 571,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "822 × 300"
+   ],
+   [
+    "Lahve / zóny",
+    "20 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooling/wine-appliances/ews4020b5b/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EWS4052B5B",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "822 × 600"
+   ],
+   [
+    "Lahve / zóny",
+    "52 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.electrolux.cz/kitchen/cooling/wine-appliances/ews4052b5b/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "EWUS020B5B",
+  "has": true,
+  "a": 820,
+  "b": 295,
+  "c": 571,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "20 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://eprel.ec.europa.eu/informationsheet/Fiche_923825_EN.pdf",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "KBW6X",
+  "has": true,
+  "a": 455,
+  "b": 594,
+  "c": null,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 59 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550 (kompaktní 45)"
+   ]
+  ],
+  "source": null,
+  "verify": true,
+  "note": "Katalog Electrolux 2026, kompaktní vinotéka 45 cm. Rozměry ověřit."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "WCIU3090A1",
+  "has": true,
+  "a": 825,
+  "b": 295,
+  "c": 570,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "19 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://th.gorenje.com/products/cooling-and-freezing/wine-storages/WCIU3090A1",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Gorenje",
+  "model": "WCIU609BA2",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 570,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "46 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://th.gorenje.com/th/products/cooling/models/wine-coolers/wciu609ba2/735796",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Haier",
+  "model": "HUC44GDEH1",
+  "has": true,
+  "a": 816,
+  "b": 597,
+  "c": 575,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "44 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/34901646-huc44gdeh1",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Hotpoint",
+  "model": "WZ 24",
+  "has": true,
+  "a": 450,
+  "b": 560,
+  "c": 540,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 56 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "34 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.centar.cz/vinoteka-wz-24-hotpoint-ariston-vestavna-97436.html",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Hotpoint",
+  "model": "WZ 36",
+  "has": true,
+  "a": 714,
+  "b": 598,
+  "c": 560,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "32 lahví"
+   ]
+  ],
+  "source": "https://www.centar.cz/vinoteka-wz-36-hotpoint-ariston-vestavna-70476.html",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "EWPi 9470",
+  "has": true,
+  "a": 1770,
+  "b": 559,
+  "c": 546,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 56 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "1772–1788 × 560–570 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "75 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/ewpi-9470-3066552",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "EWPi 9471",
+  "has": true,
+  "a": 1770,
+  "b": 559,
+  "c": 546,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 56 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "1772–1788 × 560–570 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "75 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/ewpi-9471-3066552",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "UWTES 1672",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 577,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–870 × 600 × 580"
+   ],
+   [
+    "Lahve / zóny",
+    "34 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.topchlazeni.cz/e-shop/liebherr-uwtes-1672",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "UWgb 3631",
+  "has": true,
+  "a": 820,
+  "b": 597,
+  "c": 575,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–890 × 600 × 580"
+   ],
+   [
+    "Lahve / zóny",
+    "44 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/uwgb-3631-3066552",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "UWpri 3661",
+  "has": true,
+  "a": 820,
+  "b": 597,
+  "c": 575,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–890 × 600 × 580"
+   ],
+   [
+    "Lahve / zóny",
+    "44 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/uwpri-3661-3066552",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "UWpri 3761",
+  "has": true,
+  "a": 820,
+  "b": 597,
+  "c": 575,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–890 × 600 × 580"
+   ],
+   [
+    "Lahve / zóny",
+    "44 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/uwpri-3761-3066552",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "UWpri 3762",
+  "has": true,
+  "a": 820,
+  "b": 597,
+  "c": 578,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/uwpri-3762-3066560",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "WKEes 553",
+  "has": true,
+  "a": 455,
+  "b": 557,
+  "c": 553,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 56 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "18 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/ledni%c4%8dky-mraz%c3%a1ky/vestavna-chladnicka-na-vino-s-jednou-zonou-3066551",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Liebherr",
+  "model": "WKEgb 582",
+  "has": true,
+  "a": 455,
+  "b": 557,
+  "c": 553,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 56 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 × 560 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "18 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.liebherr.com/cs-cz/p/wkegb-582-3066552",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWT 6422 iG-1",
+  "has": true,
+  "a": 906,
+  "b": 595,
+  "c": 572,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "874–890 × 560–570 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "33 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/12364280/vestavna-temperujici-vinoteka-vyska-vyklenku-88-cm-kwt-6422-ig-1-sklo-obsidian-cerna",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWT 6722 iGS-1",
+  "has": true,
+  "a": 1816,
+  "b": 595,
+  "c": 572,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "1772–1780 × 560–570 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "83 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/12364310/vestavna-temperujici-vinoteka-vyska-vyklenku-178-cm-kwt-6722-igs-1-prosklena-dvirka",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWT 7112 iG",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 559,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450–452 × 560–570 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "18 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/11186580/vestavna-temperujici-vinoteka-vyska-vyklenku-45-cm-kwt-7112-ig-sklo-obsidian-cerna",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWTUS 7054 F",
+  "has": true,
+  "a": 819,
+  "b": 597,
+  "c": 576,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–880 × 600–604 × 565"
+   ],
+   [
+    "Lahve / zóny",
+    "44 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/12519490/podstavna-vinoteka-vyska-vyklenku-82-88-cm-kwtus-7054-f-sklo-obsidian-cerna",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWTUS 7074 F",
+  "has": true,
+  "a": 819,
+  "b": 597,
+  "c": 576,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–880 × 600–604 × 565"
+   ],
+   [
+    "Lahve / zóny",
+    "32 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/12519510/podstavna-vinoteka-vyska-vyklenku-82-88-cm-kwtus-7074-f-sklo-obsidian-cerna",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWTUS 7096 E",
+  "has": true,
+  "a": 819,
+  "b": 597,
+  "c": 579,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–880 × 600–604 × 565"
+   ],
+   [
+    "Lahve / zóny",
+    "32 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.miele.cz/product/12519560/podstavna-vinoteka-vyska-vyklenku-82-88-cm-kwtus-7096-e-sklo-obsidian-cerna",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Miele",
+  "model": "KWTUS 7196 E",
+  "has": true,
+  "a": 859,
+  "b": 597,
+  "c": 579,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "860–920 × 600–604 × 560"
+   ],
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.miele.de/product/12519660/unterbau-weintemperierschrank-86-92cm-nischenhohe-kwtus-7196-e-obsidianschwarz-glas",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "KU20WVHF0",
+  "has": true,
+  "a": 818,
+  "b": 298,
+  "c": 567,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820 × 300"
+   ],
+   [
+    "Lahve / zóny",
+    "21 lahví"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/KU20WVHF0",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Siemens",
+  "model": "KU21WAHG0",
+  "has": true,
+  "a": 818,
+  "b": 598,
+  "c": 581,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820 × 600 × 560"
+   ],
+   [
+    "Lahve / zóny",
+    "44 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.siemens-home.bsh-group.com/cz/cs/mkt-product/chlazeni-a-mrazeni/vinoteky/coolingwinecoolersbuiltunderwinecoolers/KU21WAHG0",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI040BE",
+  "has": true,
+  "a": 913,
+  "b": 596,
+  "c": 570,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "874 × 560 × 550"
+   ],
+   [
+    "Lahve / zóny",
+    "40 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI040BE",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI120B3E",
+  "has": true,
+  "a": 457,
+  "b": 596,
+  "c": 560,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "20 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI120B3E",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI121B3",
+  "has": true,
+  "a": 457,
+  "b": 596,
+  "c": 560,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "21 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI121B3",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI138LG",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 566,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–870 výška"
+   ],
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI138LG",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI338LX3",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 566,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–870 výška"
+   ],
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI338LX3",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI621NR3",
+  "has": true,
+  "a": 457,
+  "b": 596,
+  "c": 560,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "21 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI621NR3",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Smeg",
+  "model": "CVI638RWN3",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 566,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "820–870 výška"
+   ],
+   [
+    "Lahve / zóny",
+    "38 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.smeg.com/products/CVI638RWN3",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "RVI 10024 GBK",
+  "has": true,
+  "a": 455,
+  "b": 590,
+  "c": 557,
+  "tags": [
+   "Kompaktní 45 cm",
+   "Šířka 59 cm"
+  ],
+  "f": {
+   "t": "k"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "450 výška"
+   ],
+   [
+    "Lahve / zóny",
+    "24 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/rvi-10024-g_113600009/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Teka",
+  "model": "RVI 20046 GBK",
+  "has": true,
+  "a": 886,
+  "b": 590,
+  "c": 557,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 59 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Výklenek (v × š × h)",
+    "880 výška"
+   ],
+   [
+    "Lahve / zóny",
+    "42 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.teka.com/cs-cz/produkt/rvi-20046-g_113600011/",
+  "verify": false,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026)."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "WHW60D2B",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 559,
+  "tags": [
+   "Do vysoké skříně",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "21 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.whirlpool.cz/w/vestavna-vinoteka-whirlpool-whw60d2b/859991711960",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "WHWBU30S2HB",
+  "has": true,
+  "a": 820,
+  "b": 295,
+  "c": 565,
+  "tags": [
+   "Pod desku",
+   "Šířka 30 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "14 lahví, 1 zóna"
+   ]
+  ],
+  "source": "https://www.whirlpool.cz/w/vestavna-vinoteka-whirlpool-whwbu30s2hb/859991711940",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "WHWBU60D2B",
+  "has": true,
+  "a": 820,
+  "b": 595,
+  "c": 564,
+  "tags": [
+   "Pod desku",
+   "Šířka 60 cm"
+  ],
+  "f": {
+   "t": "d"
+  },
+  "rows": [
+   [
+    "Lahve / zóny",
+    "44 lahví, 2 zóny"
+   ]
+  ],
+  "source": "https://www.whirlpool.cz/static_assets/pdf/CZ/26-02_WHP_BI_letak_jaro_CZ_compressed.pdf",
+  "verify": true,
+  "note": "Rozměry z webu výrobce / e-shopů (rešerše 12/2026). Výklenek neuveden – ověřit."
+ }
+]
