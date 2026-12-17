@@ -8,6 +8,7 @@ KOREN = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(KOREN / "nastroje"), str(KOREN / "zdroje")]
 import aktualizuj as a  # noqa: E402
 import bsh  # noqa: E402
+import electrolux  # noqa: E402
 from PIL import Image, ImageDraw  # noqa: E402
 
 RURA = """Serie 4, Vestavná trouba s přídavnou párou, 60 x 60 cm, černá
@@ -54,4 +55,8 @@ assert stary == {"brand": "Bosch", "model": "X", "w": 600, "d": 522, "source": "
 kresba = Image.new("RGB", (1200, 1200), "white")
 ImageDraw.Draw(kresba).rectangle((200, 200, 900, 900), outline="black", width=4)
 assert a.je_vykres(kresba) and not a.je_vykres(Image.new("RGB", (1200, 1200), (90, 90, 90)))
+montazna = "INSTALACE / INŠTALÁCIA (*mm) 559 548 21 600 550 560 576 589 594 595 453 198 523 1500"
+assert electrolux.je_strana_vykresov(2, montazna)
+assert not electrolux.je_strana_vykresov(9, montazna), "montážna strana je len na začiatku návodu"
+assert not electrolux.je_strana_vykresov(2, "2.1 Installation Only a qualified person must install this appliance.")
 print("testy v poriadku")

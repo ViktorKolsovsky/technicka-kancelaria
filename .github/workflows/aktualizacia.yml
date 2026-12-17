@@ -6,7 +6,7 @@ on:
       vyrobca:
         description: Výrobca
         type: choice
-        options: [vsetci, Bosch, Siemens]
+        options: [vsetci, Bosch, Siemens, AEG, Electrolux]
       kategoria:
         description: Kategória
         type: choice
@@ -36,6 +36,7 @@ jobs:
           KATEGORIA: ${{ inputs.kategoria }}
           ULOHA: ${{ inputs.uloha }}
           ZNOVA: ${{ inputs.znova && '--znova' || '' }}
+          EXA_API_KEY: ${{ secrets.EXA_API_KEY }}
         run: python3 -u nastroje/aktualizuj.py --vyrobca "$VYROBCA" --kategoria "$KATEGORIA" --uloha "$ULOHA" $ZNOVA | tee -a "$GITHUB_STEP_SUMMARY"
       - run: python3 nastroje/kontrola.py
       - name: Uložiť

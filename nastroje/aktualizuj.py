@@ -24,8 +24,9 @@ from zostav import KATEGORIE, nacitaj, obsah_js
 
 sys.path.insert(0, str(KOREN / "zdroje"))
 import bsh  # noqa: E402
+import electrolux  # noqa: E402
 
-VYROBCOVIA = {z: bsh for z in bsh.ZNACKY}
+VYROBCOVIA = {z: m for m in (bsh, electrolux) for z in m.ZNACKY}
 DNES = datetime.date.today().isoformat()
 
 
@@ -60,7 +61,7 @@ def je_vykres(obrazok):
     return maly.histogram()[235:] and sum(maly.histogram()[235:]) / 4096 > 0.55
 
 
-def precitaj_list(pdf, je_strana_vykresov):
+def precitaj_list(pdf, je_strana_vykresov, ako_strana=False):
     """Text listu a výkresy zo strán, ktoré výrobca vyhradil rozmerovým výkresom."""
     with tempfile.TemporaryDirectory() as tmp:
         f = Path(tmp) / "list.pdf"
@@ -69,6 +70,15 @@ def precitaj_list(pdf, je_strana_vykresov):
         vykresy = []
         for i, strana in enumerate(text.split("\f")[:-1], 1):
             if not je_strana_vykresov(i, strana):
+                continue
+            if ako_strana:
+                # Výkres je kreslený priamo v PDF, nie ako obrázok.
+                subprocess.run(["pdftoppm", "-r", "150", "-gray", "-png", "-f", str(i), "-l", str(i), f, f"{tmp}/s"], check=True)
+                for o in Path(tmp).glob(f"s-*{i}.png"):
+                    b = io.BytesIO()
+                    Image.open(o).save(b, "WEBP", quality=88)
+                    vykresy.append(b.getvalue())
+                    o.unlink()
                 continue
             subprocess.run(["pdfimages", "-all", "-p", "-f", str(i), "-l", str(i), f, f"{tmp}/o"], check=True, capture_output=True)
             for o in sorted(Path(tmp).glob(f"o-{i:03d}-*")):
@@ -90,12 +100,12 @@ def precitaj_list(pdf, je_strana_vykresov):
 def najdi_list(zdroj, znacka, model, cache):
     """(adresa, text, výkresy) overeného listu, alebo (None, dôvod, skúšané adresy)."""
     adresy = list(zdroj.adresy_listov(znacka, model))
-    dovod = "výrobca list na oficiálnej adrese nemá"
+    dovod = getattr(zdroj, "NENAJDENE", "výrobca list na oficiálnej adrese nemá")
     for url in adresy:
         pdf = stiahni(url, cache)
         if not pdf or not pdf.startswith(b"%PDF"):
             continue
-        text, vykresy = precitaj_list(pdf, zdroj.je_strana_vykresov)
+        text, vykresy = precitaj_list(pdf, zdroj.je_strana_vykresov, getattr(zdroj, "VYKRES_JE_STRANA", False))
         if re.search(rf"(?<![A-Z0-9]){re.escape(model)}(?![A-Z0-9])", text):
             return url, text, vykresy
         dovod = "list neobsahuje presné označenie modelu"
@@ -165,6 +175,10 @@ def main():
     praca = []  # (značka, model na adresu, kategória, existujúci záznam)
     for znacka in VYROBCOVIA if a.vyrobca == "vsetci" else [a.vyrobca]:
         zdroj = VYROBCOVIA[znacka]
+        if getattr(zdroj, "chyba", lambda: None)():
+            report["chyby"].append(zdroj.chyba())
+            continue
+        cita = getattr(zdroj, "CITA_UDAJE", True)
         zname = set()
         for k in KATEGORIE:
             for d in data[k]:
@@ -172,7 +186,7 @@ def main():
                     continue
                 zname |= {norm(x) for x in [d["model"], *d["model"].split(" / ")]}
                 bez_vykresu = (k, d["brand"], d["model"]) in hladane
-                if v_kategorii(k) and " / " not in d["model"] and (chce("udaje") or (chce("vykresy") and bez_vykresu)):
+                if v_kategorii(k) and " / " not in d["model"] and ((chce("udaje") and cita) or (chce("vykresy") and bez_vykresu)):
                     praca.append((znacka, d["model"].replace(" ", ""), k, d))
         if chce("modely"):
             for model, k, _ in zdroj.modely(znacka, lambda u: stiahni(u, a.cache)):
@@ -189,7 +203,7 @@ def main():
         report["skontrolovane"] += 1
         try:
             url, text, vykresy = najdi_list(zdroj, znacka, model, a.cache)
-        except (OSError, subprocess.CalledProcessError) as e:
+        except (OSError, subprocess.CalledProcessError, KeyError, ValueError) as e:
             report["chyby"].append(f"{znacka} {model}: {e}")
             continue
         kluc = d and (k, d["brand"], d["model"])
