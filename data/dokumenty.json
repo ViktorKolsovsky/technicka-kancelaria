@@ -39846,6 +39846,376 @@
   ]
  },
  {
+  "subor": "drawings/najdene/smeg-cms4104g-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CMS4104G/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "8e7e00b0bf1f4dcf2773c789873b4e0e39e0696088b669129aaa7768f024f624",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CMS4104G",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CMS4104G/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CMS4303X",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CMS4303X/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CMS4604NR",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CMS4604NR/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cpr315n-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CPR315N/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "c581709eab29b1e16f2692bf0c239859d6ddd87494b4539dbdb246035378b3f1",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPR315N",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPR315N/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPR315X",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPR315X/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPR215B",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPR215B/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPR215S",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPR215S/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPR915P",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPR915P/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cprt615nr-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CPRT615NR/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "8d7755bba7854768e672f6b890e190cb7245361bae98ae5facec310d41336253",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPRT615NR",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPRT615NR/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPRT115G",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPRT115G/cs-CZ"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPR615NR",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPR615NR/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cpv315x-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CPV315X/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "9280d55eadcd047bc24ae932e1c5a4a1b8d322570d38f1693119e50084ebc6a0",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Smeg",
+    "model": "CPV315X",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CPV315X/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cvi040be-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CVI040BE/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "c015fd7b61a3731f253488e14f03ff87d1ce86453a9d7b4da51958734cec7919",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI040BE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI040BE/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cvi120b3e-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CVI120B3E/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "cd22bd61ba13d8cc85f4037a5219cb1a49af21eb40894d776b80a447cf4e1bc0",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI120B3E",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI120B3E/cs-CZ"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI121B3",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI121B3/cs-CZ"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI621NR3",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI621NR3/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cvi138lg-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CVI138LG/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "dfce9efb041339dc66767680ad52ca0736107d0bb482057701cb43dc829feba3",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI138LG",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI138LG/cs-CZ"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI338LX3",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI338LX3/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-cvi638rwn3-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/CVI638RWN3/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "9feb67f89dfcf94c54168369298258516432411366ed831fdb01f808f08b8262",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Smeg",
+    "model": "CVI638RWN3",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/CVI638RWN3/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-kbt700xe-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KBT700XE/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "96e1688364b157c90f59409c920f112bfaf4c82974d20f63fe266d24bcdacb56",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KBT700XE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KBT700XE/cs-CZ"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KBT900XE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KBT900XE/cs-CZ"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KBT900NE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KBT900NE/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-kbt9l4vn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KBT9L4VN/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "161d6f9dd3d13b309812eb1a7cb223dc8c4513ddf0db7e15cc574badd0b7e39b",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KBT9L4VN",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KBT9L4VN/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-kd90hne-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KD90HNE/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "a02bcbce8d30288feca66eb2a42c9360ce37c55b58e9f2afa0f6b10b5ff947a7",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KD90HNE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KD90HNE/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-ki90xe-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KI90XE/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "ef3ff324ad1cae280881b9acb741da7ac6623b5b60de8245f9940d712aef5176",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KI90XE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KI90XE/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-kt110ble-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KT110BLE/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "aec1115cc192ededad34e441cbe5ba385fa0f087ddaa7dc58bc2d28019b7c62b",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KT110BLE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KT110BLE/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-kt90ble-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KT90BLE/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "bce1d0e090ec7123fdd3af37e095ce4ed92b77d14aae522a178bcdad9e075c88",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KT90BLE",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KT90BLE/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-kv694r-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/KV694R/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "b5055e20e8f4cd4873df0b6e67ab0b8e4fe967614c2e8ca39640f1efc67839b2",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "SMEG",
+    "model": "KV694R",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/KV694R/cs-CZ"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/smeg-lbi147-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://pi-exchange.smeg.it/catalog/LBI147/cs-CZ",
+  "pridane": "2026-12-18",
+  "sha256": "0930ce8186880dbf7d5027a8380a13b5fc882590f48361e2b5a70e31b0e1e48b",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Smeg",
+    "model": "LBI147",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/LBI147/cs-CZ"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Smeg",
+    "model": "LSIA147",
+    "poradie": 1,
+    "zdroj": "https://pi-exchange.smeg.it/catalog/LSIA147/cs-CZ"
+   }
+  ]
+ },
+ {
   "subor": "drawings/nba5p531ab-2.webp",
   "druh": "vykres",
   "stav": "prevzate",

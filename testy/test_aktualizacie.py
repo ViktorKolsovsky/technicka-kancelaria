@@ -64,4 +64,6 @@ obsah = "OBSAH\n" + "\n".join(f"{n}. INSTALACE A NASTAVENI ........ {n*7}" for n
 assert not electrolux.je_strana_vykresov(2, obsah), "obsah návodu nie je výkres"
 udaje = "9. TECHNICAL DATA installation " + "Cooking zone Left front power 1800 W " * 25
 assert not electrolux.je_strana_vykresov(16, udaje), "strana technických údajov bez kót v mm nie je výkres"
+import smeg
+assert smeg.najdi("Smeg", "KBT700XE", lambda u: b"<html>")[0] is None, "bez PDF listu sa nič neuloží"
 print("testy v poriadku")

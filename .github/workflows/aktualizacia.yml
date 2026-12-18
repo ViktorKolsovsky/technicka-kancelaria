@@ -6,7 +6,7 @@ on:
       vyrobca:
         description: Výrobca
         type: choice
-        options: [vsetci, Bosch, Siemens, AEG, Electrolux, Candy, Hoover, Haier]
+        options: [vsetci, Bosch, Siemens, AEG, Electrolux, Candy, Hoover, Haier, Smeg]
       kategoria:
         description: Kategória
         type: choice

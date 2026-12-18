@@ -1124,27 +1124,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KBT700XE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KT90BLE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KT110BLE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "AMICA",
   "model": "OKC 6726 I / OKC 653 SW",
   "ine": [],
@@ -1424,48 +1403,6 @@
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "TRIBE ISLAND PRF0150293",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KBT900XE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KBT900NE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KBT9L4VN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KD90HNE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KI90XE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "SMEG",
-  "model": "KV694R",
   "ine": [],
   "hladane": []
  },
@@ -7886,6 +7823,15 @@
     "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
    }
   ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Electrolux",
+  "model": "EHF46547XK",
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -14591,20 +14537,6 @@
  },
  {
   "kategoria": "pracky",
-  "znacka": "Smeg",
-  "model": "LBI147",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Smeg",
-  "model": "LSIA147",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "pracky",
   "znacka": "Amica",
   "model": "AWDBIC7514ELiStO",
   "ine": [],
@@ -14971,83 +14903,6 @@
  },
  {
   "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CMS4104G",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CMS4303X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CMS4604NR",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPRT615NR",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPRT115G",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPR615NR",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPR315N",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPR315X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPR215B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPR215S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPV315X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
   "znacka": "Gorenje",
   "model": "CMA9200UX",
   "ine": [],
@@ -15155,13 +15010,6 @@
   "kategoria": "kavovary",
   "znacka": "Miele",
   "model": "ESW 7020",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Smeg",
-  "model": "CPR915P",
   "ine": [],
   "hladane": []
  },
@@ -15447,55 +15295,6 @@
   "kategoria": "vinoteky",
   "znacka": "Miele",
   "model": "KWTUS 7196 E",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI040BE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI120B3E",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI121B3",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI138LG",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI338LX3",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI621NR3",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Smeg",
-  "model": "CVI638RWN3",
   "ine": [],
   "hladane": []
  },
