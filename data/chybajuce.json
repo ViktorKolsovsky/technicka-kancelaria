@@ -571,14 +571,32 @@
   "znacka": "AEG",
   "model": "DGE5861HM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/29eb2cc6-8fa5-4f26-aee6-c4deab608a76/E4RM3Q/0830f6ea-d4f3-4e16-bd3a-76be932d143f/ORIGINAL/0830f6ea-d4f3-4e16-bd3a-76be932d143f.pdf"
+    ],
+    "dotaz": "DGE5861HM",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "DGB3523S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/af968ba5-1220-4a50-a7e2-e7a355da9111/E4RM3Q/cab57edf-63f0-42d9-a670-75486a84a97f/ORIGINAL/cab57edf-63f0-42d9-a670-75486a84a97f.pdf"
+    ],
+    "dotaz": "DGB3523S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1100,7 +1118,16 @@
   "znacka": "AEG",
   "model": "DPB5652M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/cbbc93b7-f06a-44f7-906c-4f274b8a2f46/2c1a99be-5ac9-4b6a-b0ed-8eaca7209609-pdf.pdf"
+    ],
+    "dotaz": "DPB5652M",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1240,7 +1267,16 @@
   "znacka": "AEG",
   "model": "GV77D61SB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dd451c1a-8feb-4aa6-956f-12f0b4e16a2a/E4RM3Q/260128CV0O/PDF/260128CV0O.pdf"
+    ],
+    "dotaz": "GV77D61SB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1275,14 +1311,32 @@
   "znacka": "AEG",
   "model": "NDB6791HB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/4ff29b01-6cc8-46a4-98ff-bc644e9d0965/240801OHSS-pdf.pdf,https:/electrolux.bynder.com/asset/9a03d5ac-55b8-45aa-9fd8-ec6b721a57f8/240801OHSS-pdf.pdf"
+    ],
+    "dotaz": "NDB6791HB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "NDC7791SB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/7f7fc0d2-0279-4e2c-ac7b-7ca7da97f919/E4RM3Q/240801M7GD/PDF/240801M7GD.pdf"
+    ],
+    "dotaz": "NDC7791SB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1887,77 +1941,172 @@
   "znacka": "AEG",
   "model": "GV77D91SB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dd451c1a-8feb-4aa6-956f-12f0b4e16a2a/E4RM3Q/260128CV0O/PDF/260128CV0O.pdf"
+    ],
+    "dotaz": "GV77D91SB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "GV77D61SZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "GV77D61SZ",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "NDV8791CZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/05bf1a57-f40d-42e4-a47a-a8cc4fbeb54e/E4RM3Q/2411059VHY/PDF/2411059VHY.pdf"
+    ],
+    "dotaz": "NDV8791CZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "GDE689HB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b31acdaf-07d3-4c7f-9ffe-f394e4dfaa2a/E4RM3Q/32672eff-63ef-4f49-a4d6-760241516f1e/ORIGINAL/32672eff-63ef-4f49-a4d6-760241516f1e.pdf"
+    ],
+    "dotaz": "GDE689HB",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "DBB4950M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/297a80e9-271d-4996-a785-d303732215b2/E4RM3Q/08defc5d-19cd-4ea8-ba85-ddacb92857a3/ORIGINAL/08defc5d-19cd-4ea8-ba85-ddacb92857a3.pdf"
+    ],
+    "dotaz": "DBB4950M",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "GB67D91HL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/4ff29b01-6cc8-46a4-98ff-bc644e9d0965/240801OHSS-pdf.pdf,https:/electrolux.bynder.com/asset/9a03d5ac-55b8-45aa-9fd8-ec6b721a57f8/240801OHSS-pdf.pdf"
+    ],
+    "dotaz": "GB67D91HL",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "NDB6761HB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/4ff29b01-6cc8-46a4-98ff-bc644e9d0965/240801OHSS-pdf.pdf,https:/electrolux.bynder.com/asset/9a03d5ac-55b8-45aa-9fd8-ec6b721a57f8/240801OHSS-pdf.pdf"
+    ],
+    "dotaz": "NDB6761HB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "NDV7791SB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dd451c1a-8feb-4aa6-956f-12f0b4e16a2a/E4RM3Q/260128CV0O/PDF/260128CV0O.pdf"
+    ],
+    "dotaz": "NDV7791SB",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "PA9000VT90",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "PA9000VT90",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "GB87D91CB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/3c71f1da-5250-4bcd-9359-727d13ccf75e/E4RM3Q/260128UDKP/PDF/260128UDKP.pdf"
+    ],
+    "dotaz": "GB87D91CB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "AEG",
   "model": "GI87D91CB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d7395cb6-3c34-4e17-a6f0-6cc1c34d096b/E4RM3Q/2410125SOA/PDF/2410125SOA.pdf"
+    ],
+    "dotaz": "GI87D91CB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2223,13 +2372,6 @@
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
-  "model": "CCE84751CB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
   "model": "CDB8001CC",
   "ine": [],
   "hladane": []
@@ -2239,7 +2381,16 @@
   "znacka": "AEG",
   "model": "KCC84450CZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/1bd3fb9a-c0e4-49ec-bd55-d4160e1073c2/dac252bd-86ea-446f-865f-d8ebba287dec-pdf.pdf"
+    ],
+    "dotaz": "KCC84450CZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2551,34 +2702,6 @@
  },
  {
   "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "NCT84C13CB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "NCT84C33CZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "NCT84G33CZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "NCU84F43CB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
   "model": "ECC63410CB",
   "ine": [
@@ -2609,13 +2732,6 @@
  },
  {
   "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "NCT84B00CB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
   "model": "ECC8344",
   "ine": [],
@@ -2624,72 +2740,92 @@
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
-  "model": "TH84CB03CB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "TH84CC23CZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
   "model": "TT64CB00CB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d0ad1853-3d34-454a-b884-8dacaf2aa909/E4RM3Q/260210JBDB/PDF/260210JBDB.pdf"
+    ],
+    "dotaz": "TT64CB00CB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
   "model": "TT84CB00CT",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "TT84CB00CB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "TT84CB00CT",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
   "model": "NCH74B01CB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "NCH74B01CB",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
   "model": "NCH84B03AB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "TT84CC13CB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/6bf33695-ebbe-483e-8655-c81e1da9c642/E4RM3Q/260318LZ8A/PDF/260318LZ8A.pdf"
+    ],
+    "dotaz": "NCH84B03AB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
   "model": "PE9000B80",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "PE9000B80",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
   "model": "NCH74B01AB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/0c681666-c597-465a-b919-046513449555/E4RM3Q/87cb538c-1d23-41b6-a590-aa1ab5c51489/ORIGINAL/87cb538c-1d23-41b6-a590-aa1ab5c51489.pdf"
+    ],
+    "dotaz": "NCH74B01AB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2724,7 +2860,16 @@
   "znacka": "AEG",
   "model": "SKE818E1DC",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ce6e1b23-43a5-40ad-9973-77d46ef0d712/E4RM3Q/04f7b96f-0044-4ea1-8c6b-ae62aa2ee3ee/ORIGINAL/04f7b96f-0044-4ea1-8c6b-ae62aa2ee3ee.pdf"
+    ],
+    "dotaz": "SKE818E1DC",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3184,21 +3329,48 @@
   "znacka": "AEG",
   "model": "ABE818E6NC",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/342e97b5-677a-4091-98f7-578f644004ce/E4RM3Q/3a28d1f9-d50c-422d-ac6d-df128b4d1150/ORIGINAL/3a28d1f9-d50c-422d-ac6d-df128b4d1150.pdf"
+    ],
+    "dotaz": "ABE818E6NC",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "SCE818E8TS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/156db119-5b96-42b8-8656-842d0e86188a/E4RM3Q/39ed211b-e041-4af1-8ce9-68e19be09da5/ORIGINAL/39ed211b-e041-4af1-8ce9-68e19be09da5.pdf"
+    ],
+    "dotaz": "SCE818E8TS",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "TSC5S142ES",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/c6bf440c-2468-4049-a70e-dd5fb56a2599/E4RM3Q/f1dd1a85-c25a-4bf8-a8aa-c979579042e4/ORIGINAL/f1dd1a85-c25a-4bf8-a8aa-c979579042e4.pdf"
+    ],
+    "dotaz": "TSC5S142ES",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3538,7 +3710,14 @@
   "znacka": "AEG",
   "model": "EWUD41B8B1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EWUD41B8B1",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3563,13 +3742,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "KUA7NE18S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "KBW6H",
   "ine": [],
@@ -3578,44 +3750,35 @@
  {
   "kategoria": "lednice",
   "znacka": "AEG",
-  "model": "RMB954E9VX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "NSK7D181ES",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "OSC7C181DC",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
   "model": "TB7AA181EC",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "TC8MS181CC",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/5da5a470-ebd6-4da2-bd01-b4c782921992/261018IMSA-pdf.pdf"
+    ],
+    "dotaz": "TB7AA181EC",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "TC9MS181BC",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/149c88c8-bdad-4f84-8621-557017d42081/260317MEEX-pdf.pdf",
+     "https://electrolux.bynder.com/asset/9d831819-47ca-4aa0-ac59-043eeb3b3e72/260317ZT3V-pdf.pdf"
+    ],
+    "dotaz": "TC9MS181BC",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3636,21 +3799,16 @@
   "znacka": "AEG",
   "model": "AWS4020B5B",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "TCTCS191ES",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "TC9MS181AC",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/26f17ad4-1825-410c-94ea-4f49ea6208be/E4RM3Q/251119WKES/PDF/251119WKES.pdf"
+    ],
+    "dotaz": "AWS4020B5B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3682,22 +3840,8 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "AWS4052B5B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "KBW6X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "AWCT89B9M",
   "ine": [],
   "hladane": []
  },
@@ -3780,13 +3924,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "LUL6LE88S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LXS3SE82R",
   "ine": [],
@@ -3804,28 +3941,47 @@
   "znacka": "AEG",
   "model": "NSC9M181CS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/8ca12525-0519-40d5-a387-ec4856353a9b/260213J8QO-pdf.pdf",
+     "https://electrolux.bynder.com/asset/c76ea5e1-ce6e-4198-9a47-62057d959470/260213NSJE-pdf.pdf"
+    ],
+    "dotaz": "NSC9M181CS",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "OAB3F821EF",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "OAB3F821EF",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "OSF3S821EF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "TC8MS191CS",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/38fed0a0-c5e6-4af2-8095-f42eacdf2671/260116X5IQ-pdf.pdf"
+    ],
+    "dotaz": "OSF3S821EF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3839,14 +3995,14 @@
   "znacka": "AEG",
   "model": "TK7DS181EC",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "TK9CS181DC",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "TK7DS181EC",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3858,30 +4014,18 @@
  {
   "kategoria": "lednice",
   "znacka": "AEG",
-  "model": "NSC7C18GES",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "NSC7T751ES",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "OSC7C191DS",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
   "model": "TC7CS181ES",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/f99a67cd-179f-402f-96dd-6239efac8900/260514E3DR-pdf.pdf"
+    ],
+    "dotaz": "TC7CS181ES",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3901,13 +4045,6 @@
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "ENA7CE19S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "RTB411E1AW",
   "ine": [],
   "hladane": []
  },
@@ -3937,35 +4074,30 @@
   "znacka": "AEG",
   "model": "AWCD280B6B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2fb00379-2a3a-42f1-b72a-355ad8e15640/E4RM3Q/2601240DZQ/PDF/2601240DZQ.pdf"
+    ],
+    "dotaz": "AWCD280B6B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "TC8MS181CS",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "TC7CS181DS",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "NSC8T751DS",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "NSC8M192DS",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "TC8MS181CS",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4007,14 +4139,32 @@
   "znacka": "AEG",
   "model": "NKW8P21KAB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b75bbb0a-6531-4714-a126-78d958c63061/E4RM3Q/241116JKDS/PDF/241116JKDS.pdf"
+    ],
+    "dotaz": "NKW8P21KAB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "AEG",
   "model": "NKW8P21KAT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b75bbb0a-6531-4714-a126-78d958c63061/E4RM3Q/241116JKDS/PDF/241116JKDS.pdf"
+    ],
+    "dotaz": "NKW8P21KAT",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4667,70 +4817,144 @@
   "znacka": "AEG",
   "model": "HK654070FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ffab5ecb-b9c5-4649-87bc-c3a3c7142d16/E4RM3Q/82a7dc3c-787a-4e55-a238-419fb89bfcc5/ORIGINAL/82a7dc3c-787a-4e55-a238-419fb89bfcc5.pdf"
+    ],
+    "dotaz": "HK654070FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "HK654400XB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/7e2ec20a-1b24-4f15-b459-8b243e3b20b9/E4RM3Q/f35f06e1-3ed2-4e7c-927a-029d622a80d9/ORIGINAL/f35f06e1-3ed2-4e7c-927a-029d622a80d9.pdf"
+    ],
+    "dotaz": "HK654400XB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IAE64413XB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/c504aaa7-5895-4c5d-a622-9eba942168f7/6066454f-85c0-4bf0-a5e1-81acca152f9f-pdf.pdf"
+    ],
+    "dotaz": "IAE64413XB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IAE64431FB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "IKB64413FB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/0f8a8148-f6da-4abf-bbaa-e40f4b82a898/E4RM3Q/7ba65537-bc31-4132-a672-f7c9bd004457/ORIGINAL/7ba65537-bc31-4132-a672-f7c9bd004457.pdf"
+    ],
+    "dotaz": "IAE64431FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IKB64431XB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/3c063ac1-c3df-46cd-814d-a19c21b0f899/E4RM3Q/eb9594d0-8463-4ddc-bf74-f6cad552cd7a/ORIGINAL/eb9594d0-8463-4ddc-bf74-f6cad552cd7a.pdf"
+    ],
+    "dotaz": "IKB64431XB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IKE64441FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/7b909ee4-b991-4e97-bc89-c8d146dba9d2/E4RM3Q/f5c96681-eab9-4fda-9703-35413098efe4/ORIGINAL/f5c96681-eab9-4fda-9703-35413098efe4.pdf"
+    ],
+    "dotaz": "IKE64441FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IKE64471FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2ed53364-e784-4e02-b467-4e983930a9e7/E4RM3Q/78427899-def3-43da-819c-6738cc8a70ac/ORIGINAL/78427899-def3-43da-819c-6738cc8a70ac.pdf"
+    ],
+    "dotaz": "IKE64471FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IKE85753IB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/de31d964-4afa-4c55-9310-da424464e664/E4RM3Q/6106ccfb-a102-4997-8fd8-b7687ea2904b/ORIGINAL/6106ccfb-a102-4997-8fd8-b7687ea2904b.pdf"
+    ],
+    "dotaz": "IKE85753IB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IPE84531FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/11c19c15-b6b8-4aca-b3a6-890c37c6388d/E4RM3Q/a4a79118-2308-479e-8bc2-ff0cc2c848eb/ORIGINAL/a4a79118-2308-479e-8bc2-ff0cc2c848eb.pdf"
+    ],
+    "dotaz": "IPE84531FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6035,26 +6259,37 @@
   "znacka": "AEG",
   "model": "IAE84431FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/42ce2be9-a3d7-4138-bffe-84e39b921ba7/E4RM3Q/f9c14013-a81a-4feb-a73e-7015b95fad2b/ORIGINAL/f9c14013-a81a-4feb-a73e-7015b95fad2b.pdf"
+    ],
+    "dotaz": "IAE84431FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IAE84881FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/269e60c4-be7b-4e01-bc60-11eeba9eff23/E4RM3Q/07498e9b-1f82-43d5-9802-6a3f1d9dd116/ORIGINAL/07498e9b-1f82-43d5-9802-6a3f1d9dd116.pdf"
+    ],
+    "dotaz": "IAE84881FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "IKB64301XB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "NIG85M30AB",
   "ine": [],
   "hladane": []
  },
@@ -6531,7 +6766,16 @@
   "znacka": "AEG",
   "model": "TO64IA00IB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/bb95366a-487b-4155-a5db-0a7604cfa18a/E4RM3Q/240514T873/PDF/240514T873.pdf"
+    ],
+    "dotaz": "TO64IA00IB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6566,28 +6810,48 @@
   "znacka": "AEG",
   "model": "TM64IA00CL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/bc86ba41-1187-480f-aa87-416dab73008f/E4RM3Q/251125GENA/PDF/251125GENA.pdf"
+    ],
+    "dotaz": "TM64IA00CL",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "TO64IB00IB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d00ebb0d-20c7-4643-b92c-48878bcada98/E4RM3Q/241101T2K5/PDF/241101T2K5.pdf"
+    ],
+    "dotaz": "TO64IB00IB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "ORN64A02XB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "ORO64A07FB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/6ef6001f-0819-4f21-ae1e-dafbcb460421/E4RM3Q/251101BRRS/PDF/251101BRRS.pdf"
+    ],
+    "dotaz": "ORN64A02XB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6608,21 +6872,30 @@
   "znacka": "AEG",
   "model": "HKB75423NL",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "TI84IB10FB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/70f852ce-334b-419a-9342-35962cd88516/E4RM3Q/251011ZS9E/PDF/251011ZS9E.pdf"
+    ],
+    "dotaz": "HKB75423NL",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "TI84IB10IZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "TI84IB10IZ",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6634,16 +6907,18 @@
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
-  "model": "IKE42640KB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
   "model": "NIK85M30IB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/c222538f-3781-4e08-8909-86c925dcf056/E4RM3Q/2de370e3-5993-4ac5-944b-a3fb32461141/ORIGINAL/2de370e3-5993-4ac5-944b-a3fb32461141.pdf"
+    ],
+    "dotaz": "NIK85M30IB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6727,7 +7002,16 @@
   "znacka": "AEG",
   "model": "TI64IB10IZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/66307d4b-af74-4d88-9f59-4cd47fce7351/E4RM3Q/985f1f59-9ed9-487b-858c-2c5b60d671b1/ORIGINAL/985f1f59-9ed9-487b-858c-2c5b60d671b1.pdf"
+    ],
+    "dotaz": "TI64IB10IZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6741,63 +7025,64 @@
   "znacka": "AEG",
   "model": "TI64IB30FB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "TI64IG00FB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/1151fac3-4856-4f68-85bb-3f3b04c0e7c9/E4RM3Q/3e8a22ef-a7ba-433f-a213-e89308c953d6/ORIGINAL/3e8a22ef-a7ba-433f-a213-e89308c953d6.pdf"
+    ],
+    "dotaz": "TI64IB30FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "TN64IA00FB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "TN64IA00XB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "TO64IC00FB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/787aca98-8977-4544-9177-73527377e98c/E4RM3Q/240514ALFD/PDF/240514ALFD.pdf"
+    ],
+    "dotaz": "TN64IA00FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "TO64IM00XB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/8e75ee0f-e27c-4674-99b7-cfe834a7bdc4/E4RM3Q/240731K4ST/PDF/240731K4ST.pdf"
+    ],
+    "dotaz": "TO64IM00XB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "HKB75453NB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "HGB64420SM",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "HKB64420NB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a0747ca4-7d31-4026-9b17-8bed0703a13f/E4RM3Q/f9ebb4db-5f79-45ea-bde3-74d48e454300/ORIGINAL/f9ebb4db-5f79-45ea-bde3-74d48e454300.pdf"
+    ],
+    "dotaz": "HKB75453NB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6871,20 +7156,6 @@
  },
  {
   "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "TO64RA07CB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "NII64B30AZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIS67453",
   "ine": [],
@@ -6915,13 +7186,6 @@
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV64453",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "NII84B30AZ",
   "ine": [],
   "hladane": []
  },
@@ -6986,28 +7250,48 @@
   "znacka": "AEG",
   "model": "NIH64B30AB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b0897f40-00bb-4d47-996a-ae9e97768a1e/E4RM3Q/250427COME/PDF/250427COME.pdf"
+    ],
+    "dotaz": "NIH64B30AB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "NIH85M30AB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "TH85IM30FB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/04290275-5baf-43de-8812-e690393d5390/E4RM3Q/250427XENM/PDF/250427XENM.pdf"
+    ],
+    "dotaz": "NIH85M30AB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "TK95II08FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b78231b9-f943-4c3a-9413-f594ae8ac697/E4RM3Q/2408087TUM/PDF/2408087TUM.pdf"
+    ],
+    "dotaz": "TK95II08FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -7520,13 +7804,6 @@
  {
   "kategoria": "trouby",
   "znacka": "AEG",
-  "model": "BEB351111B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
   "model": "BEB351111M",
   "ine": [],
   "hladane": []
@@ -7536,21 +7813,44 @@
   "znacka": "AEG",
   "model": "BSE792380M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d2021c29-6ddb-417e-ae39-2e8aafa33580/E4RM3Q/e17f72f3-aa20-4cc4-9f19-1c7ed33bad92/ORIGINAL/e17f72f3-aa20-4cc4-9f19-1c7ed33bad92.pdf"
+    ],
+    "dotaz": "BSE792380M",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "AEG",
   "model": "CM9600B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "CM9600B",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "AEG",
   "model": "CS9900B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "CS9900B",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -7782,28 +8082,62 @@
   "znacka": "AEG",
   "model": "BSK988330M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/bf858556-02d3-484c-bfb8-d98b5cb07cce/E4RM3Q/e9c1b0a2-57a0-4627-b72a-ddd2383c755d/ORIGINAL/e9c1b0a2-57a0-4627-b72a-ddd2383c755d.pdf"
+    ],
+    "dotaz": "BSK988330M",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "AEG",
   "model": "BSK999330M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/22c7cb02-1047-4743-9869-49add45fb2ce/E4RM3Q/043530bd-7e32-4683-b734-d8955ff9db95/ORIGINAL/043530bd-7e32-4683-b734-d8955ff9db95.pdf"
+    ],
+    "dotaz": "BSK999330M",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "AEG",
   "model": "BSK999330T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b738155d-6783-4494-816d-2764d3b4dbfc/E4RM3Q/27c40668-a008-4a59-b792-f70c0d0805b8/ORIGINAL/27c40668-a008-4a59-b792-f70c0d0805b8.pdf"
+    ],
+    "dotaz": "BSK999330T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "AEG",
   "model": "PK9000WT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "PK9000WT",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -8866,13 +9200,6 @@
  },
  {
   "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBH6X53KSE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "LOX8P87WZ",
   "ine": [],
@@ -8951,23 +9278,16 @@
  {
   "kategoria": "trouby",
   "znacka": "AEG",
-  "model": "NBA5C53KAB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "TA5CB53APB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
   "model": "NBR7P631SB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "NBR7P631SB",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -8992,29 +9312,8 @@
  },
  {
   "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBU5A43PB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBU5P43PB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KVLAE2DGT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "OA5CB31SM",
   "ine": [],
   "hladane": []
  },
@@ -9041,13 +9340,6 @@
  },
  {
   "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBA5C43AK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOFGH70TK",
   "ine": [],
@@ -9056,16 +9348,18 @@
  {
   "kategoria": "trouby",
   "znacka": "AEG",
-  "model": "NBA5P43AK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
   "model": "NKP9S821T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/fed2c2c0-608f-4dd4-9b16-9e45ff7cfccb/E4RM3Q/240924F22D/PDF/240924F22D.pdf"
+    ],
+    "dotaz": "NKP9S821T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -9177,7 +9471,14 @@
   "znacka": "AEG",
   "model": "NKK9N82KB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "NKK9N82KB",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -9251,20 +9552,6 @@
  },
  {
   "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBR7P731ST",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBR7P731SB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "LVL8E09Z",
   "ine": [],
@@ -9274,41 +9561,6 @@
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOBBS39WX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBB8S731AB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBE7P731AB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBP8S731AB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NKK9N821DT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBP9S881DT",
   "ine": [],
   "hladane": []
  },
@@ -9449,20 +9701,6 @@
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "LOB8S38V",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBB8S731AT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "AEG",
-  "model": "NBT9P831AB",
   "ine": [],
   "hladane": []
  },
@@ -10184,21 +10422,50 @@
   "znacka": "AEG",
   "model": "KME721000M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4a97a37b-5e2d-4cff-b15e-d73c16c3e0d1/E4RM3Q/c894d832-48b2-4055-be0d-77c0cb278834/ORIGINAL/c894d832-48b2-4055-be0d-77c0cb278834.pdf"
+    ],
+    "dotaz": "KME721000M",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "KMK721880B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d91c3c0f-f9df-4a5d-a2c5-e4623d0ba5de/E4RM3Q/71267358-c388-4365-8ab6-f4daa3be34a4/ORIGINAL/71267358-c388-4365-8ab6-f4daa3be34a4.pdf"
+    ],
+    "dotaz": "KMK721880B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "MBB1756SEM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/f32d1216-b138-4009-a61e-0281e2abe701/E4RM3Q/2ecdc3b6-a407-4cd8-b8bb-cc2a671e1d32/PDF/2ecdc3b6-a407-4cd8-b8bb-cc2a671e1d32.pdf",
+     "https://api.electrolux-medialibrary.com/asset/9dd10997-39d0-438d-8907-8f7aa094bea3/E4RM3Q/924612a1-89b8-422a-b57f-60ca87484922/ORIGINAL/924612a1-89b8-422a-b57f-60ca87484922.pdf",
+     "https://api.electrolux-medialibrary.com/asset/b4a6d570-70e5-4223-bbc5-0b3d37725924/E4RM3Q/240525DACO/PDF/240525DACO.pdf"
+    ],
+    "dotaz": "MBB1756SEM",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -10212,14 +10479,28 @@
   "znacka": "AEG",
   "model": "MBE2658SEM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "MBE2658SEM",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "MSB2547D-M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "MSB2547D-M",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -10326,21 +10607,35 @@
   "znacka": "AEG",
   "model": "KMK721000M",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4a97a37b-5e2d-4cff-b15e-d73c16c3e0d1/E4RM3Q/c894d832-48b2-4055-be0d-77c0cb278834/ORIGINAL/c894d832-48b2-4055-be0d-77c0cb278834.pdf"
+    ],
+    "dotaz": "KMK721000M",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "MBB1756SEB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "AEG",
-  "model": "MSB2057D-B",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/f32d1216-b138-4009-a61e-0281e2abe701/E4RM3Q/2ecdc3b6-a407-4cd8-b8bb-cc2a671e1d32/PDF/2ecdc3b6-a407-4cd8-b8bb-cc2a671e1d32.pdf",
+     "https://api.electrolux-medialibrary.com/asset/b4a6d570-70e5-4223-bbc5-0b3d37725924/E4RM3Q/240525DACO/PDF/240525DACO.pdf",
+     "https://api.electrolux-medialibrary.com/asset/9dd10997-39d0-438d-8907-8f7aa094bea3/E4RM3Q/924612a1-89b8-422a-b57f-60ca87484922/ORIGINAL/924612a1-89b8-422a-b57f-60ca87484922.pdf",
+     "https://api.electrolux-medialibrary.com/asset/d240c7c3-5b45-4b55-a4da-e0f43f5c2f10/E4RM3Q/181bcb41-d859-4e74-9b12-9d7778c8b2d5/ORIGINAL/181bcb41-d859-4e74-9b12-9d7778c8b2d5.pdf"
+    ],
+    "dotaz": "MBB1756SEB",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -10990,13 +11285,6 @@
  },
  {
   "kategoria": "mikrovlnky",
-  "znacka": "AEG",
-  "model": "TMS5G25IEM",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMS4253TBX",
   "ine": [],
@@ -11035,7 +11323,16 @@
   "znacka": "AEG",
   "model": "MFB295DB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/7aac24a3-1a58-41fe-83e9-b84acb812827/E4RM3Q/46b13ef1-0fb3-46f4-9f15-f602d0162a50/ORIGINAL/46b13ef1-0fb3-46f4-9f15-f602d0162a50.pdf"
+    ],
+    "dotaz": "MFB295DB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -11082,37 +11379,48 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
-  "model": "OMB6G261TT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "AEG",
-  "model": "OS5GM251EB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "AEG",
   "model": "OS5MG20EB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "OS5MG20EB",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "TB6SM171DB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/cb78aed8-e472-4d07-b891-3370bb98e214/E4RM3Q/250204XXIR/PDF/250204XXIR.pdf"
+    ],
+    "dotaz": "TB6SM171DB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "TB6SM261FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/0018fe0b-0009-4992-a95f-72a512771b96/E4RM3Q/241114J1QU/PDF/241114J1QU.pdf"
+    ],
+    "dotaz": "TB6SM261FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -12113,37 +12421,30 @@
  {
   "kategoria": "mycky",
   "znacka": "AEG",
-  "model": "FSE75517Z",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "FSK75507Z",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI6200A2SN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
   "model": "GI6200A2TN",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "GI6200A2TN",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "AEG",
   "model": "GI6200B2TN",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "GI6200B2TN",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12190,13 +12491,6 @@
  {
   "kategoria": "mycky",
   "znacka": "AEG",
-  "model": "GF6200B2SNM",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
   "model": "GF8200A2SNM",
   "ine": [],
   "hladane": []
@@ -12232,23 +12526,16 @@
  {
   "kategoria": "mycky",
   "znacka": "AEG",
-  "model": "GF6100C2SNW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
   "model": "GF6200D2SNW",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GF6101C2SNM",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "GF6200D2SNW",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12262,7 +12549,14 @@
   "znacka": "AEG",
   "model": "GF6100C2SNM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "GF6100C2SNM",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12283,7 +12577,16 @@
   "znacka": "AEG",
   "model": "GI6210D2SG",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/9637effc-7c2b-4963-949c-a5790883b4b2/E4RM3Q/260318EIOI/PDF/260318EIOI.pdf"
+    ],
+    "dotaz": "GI6210D2SG",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12296,20 +12599,6 @@
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E62LC200T",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "NG82IA20SK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI7210B2SN",
   "ine": [],
   "hladane": []
  },
@@ -12329,29 +12618,8 @@
  },
  {
   "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI8222A2SC",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E92LX220P",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI8200B5PN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "NG97IX50PK",
   "ine": [],
   "hladane": []
  },
@@ -12395,7 +12663,16 @@
   "znacka": "AEG",
   "model": "GT7200A2SNM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/6a5b4f11-21f7-4788-948b-097daab44a4b/2608201PLC-pdf.pdf"
+    ],
+    "dotaz": "GT7200A2SNM",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12407,65 +12684,34 @@
  {
   "kategoria": "mycky",
   "znacka": "AEG",
-  "model": "GI8200X5TN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
   "model": "NG87IX2TK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "NG92IX20PK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI9200B2SN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "NG82IA10SK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "NG62IC20SK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI6220D2SN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI6200C2SG",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/cf769e43-38e8-4b0c-b33b-430e6a9318ed/E4RM3Q/251217AEWA/PDF/251217AEWA.pdf"
+    ],
+    "dotaz": "NG87IX2TK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "AEG",
   "model": "GT9200A2SNT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/bdba3de5-022a-4a19-9c52-5b252956c649/E4RM3Q/260219JEST/PDF/260219JEST.pdf"
+    ],
+    "dotaz": "GT9200A2SNT",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12519,63 +12765,55 @@
  {
   "kategoria": "mycky",
   "znacka": "AEG",
-  "model": "NG82IA50TK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI7200A1SN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI6200B2SN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "GI6200B1EU",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
   "model": "GT6200B2SNM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/b1814426-efe3-4b30-85a1-1b426d90c172/E4RM3Q/2603141NK4/PDF/2603141NK4.pdf"
+    ],
+    "dotaz": "GT6200B2SNM",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "AEG",
   "model": "GT6210D2SNM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/e1bf7dd4-6150-4923-ae89-750ffc8c4f21/E4RM3Q/260227CYPQ/PDF/260227CYPQ.pdf"
+    ],
+    "dotaz": "GT6210D2SNM",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "AEG",
   "model": "GT5200D1SNM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d790e5c1-248a-4b6a-abd1-3728a7d11850/E4RM3Q/260227BAWM/PDF/260227BAWM.pdf"
+    ],
+    "dotaz": "GT5200D1SNM",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E72LA100S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
-  "model": "FSE74557P",
   "ine": [],
   "hladane": []
  },
@@ -12605,21 +12843,48 @@
   "znacka": "AEG",
   "model": "FEE73407ZM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4d3a750e-6b07-41e8-8317-8d3404f195cc/E4RM3Q/8accf782-e876-4b9b-8a16-c5601737e67a/ORIGINAL/8accf782-e876-4b9b-8a16-c5601737e67a.pdf"
+    ],
+    "dotaz": "FEE73407ZM",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "AEG",
   "model": "FSE72537P",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/01c7ceec-7044-4ef0-92d5-65de168aff88/E4RM3Q/076bfad9-6296-495f-9f6b-ea0b6b7dcef8/PDF/076bfad9-6296-495f-9f6b-ea0b6b7dcef8.pdf"
+    ],
+    "dotaz": "FSE72537P",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "AEG",
   "model": "FSE73407P",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2331bf5f-2b68-421a-88ec-e3322c4f9971/E4RM3Q/42bbc825-f9ad-450e-a0de-61de3445d8d0/ORIGINAL/42bbc825-f9ad-450e-a0de-61de3445d8d0.pdf"
+    ],
+    "dotaz": "FSE73407P",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -13131,21 +13396,32 @@
   "znacka": "AEG",
   "model": "L7FNE48SI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/15ef67a2-5de4-4b99-ad53-1198ecb779d3/E4RM3Q/f72b1540-a76d-4049-9497-d7e61c301a19/ORIGINAL/f72b1540-a76d-4049-9497-d7e61c301a19.pdf"
+    ],
+    "dotaz": "L7FNE48SI",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "AEG",
   "model": "L8FBE48SCI",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "pracky",
-  "znacka": "AEG",
-  "model": "L8WBE68SIC",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/00bec8d9-39d3-41ec-9002-4156eccbb2f6/E4RM3Q/0e014254-4eaf-4879-91e5-6d09b23bcb24/ORIGINAL/0e014254-4eaf-4879-91e5-6d09b23bcb24.pdf"
+    ],
+    "dotaz": "L8FBE48SCI",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -13478,28 +13754,64 @@
   "znacka": "AEG",
   "model": "NKC9N8T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/6236ce5d-df4d-4f98-b4c8-e91a5e321a45/251028AQ6S-pdf.pdf"
+    ],
+    "dotaz": "NKC9N8T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "AEG",
   "model": "NKC9N8B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/6236ce5d-df4d-4f98-b4c8-e91a5e321a45/251028AQ6S-pdf.pdf"
+    ],
+    "dotaz": "NKC9N8B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "AEG",
   "model": "NKC8N7T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/853af51d-a93f-41d0-8fc8-1ee012321135/E4RM3Q/250204NZS0/PDF/250204NZS0.pdf"
+    ],
+    "dotaz": "NKC8N7T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "AEG",
   "model": "NKC8N7B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/853af51d-a93f-41d0-8fc8-1ee012321135/E4RM3Q/250204NZS0/PDF/250204NZS0.pdf"
+    ],
+    "dotaz": "NKC8N7B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -13527,28 +13839,64 @@
   "znacka": "AEG",
   "model": "NKD914T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/95f62fe2-eb63-43b9-9b2a-a2d8cc234333/E4RM3Q/240926SNZY/PDF/240926SNZY.pdf"
+    ],
+    "dotaz": "NKD914T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "AEG",
   "model": "NKD914B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/95f62fe2-eb63-43b9-9b2a-a2d8cc234333/E4RM3Q/240926SNZY/PDF/240926SNZY.pdf"
+    ],
+    "dotaz": "NKD914B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "AEG",
   "model": "NKV914T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/3d9aeaf0-6fb6-4d59-aaa6-274165b3d6bb/E4RM3Q/241210K3N5/PDF/241210K3N5.pdf"
+    ],
+    "dotaz": "NKV914T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "AEG",
   "model": "NKV914B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/3d9aeaf0-6fb6-4d59-aaa6-274165b3d6bb/E4RM3Q/241210K3N5/PDF/241210K3N5.pdf"
+    ],
+    "dotaz": "NKV914B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -13828,14 +14176,16 @@
   "znacka": "AEG",
   "model": "AWS4020B5B",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "AEG",
-  "model": "AWS4052B5B",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/26f17ad4-1825-410c-94ea-4f49ea6208be/E4RM3Q/251119WKES/PDF/251119WKES.pdf"
+    ],
+    "dotaz": "AWS4020B5B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",

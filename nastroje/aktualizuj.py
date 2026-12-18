@@ -69,9 +69,12 @@ def precitaj_list(pdf, je_strana_vykresov, ako_strana=False):
         f.write_bytes(pdf)
         text = subprocess.run(["pdftotext", f, "-"], capture_output=True, check=True).stdout.decode()
         vykresy = []
-        for i, strana in enumerate(text.split("\f")[:-1], 1):
-            if not je_strana_vykresov(i, strana):
-                continue
+        strany = [(i, s) for i, s in enumerate(text.split("\f")[:-1], 1) if je_strana_vykresov(i, s)]
+        if ako_strana and strany:
+            # Viacjazyčný návod opakuje ten istý výkres v každom jazyku: stačí jedna strana, najradšej česká.
+            # Medzi jazykmi vyhrá česká/slovenská strana, potom tá s najviac kótami v mm.
+            strany = [max(strany, key=lambda x: (bool(re.search(r"ČESKY|SLOVENSKY", x[1])), x[1].count("mm"), len(re.findall(r"\d{2,4}", x[1]))))]
+        for i, strana in strany:
             if ako_strana:
                 # Výkres je kreslený priamo v PDF, nie ako obrázok.
                 subprocess.run(["pdftoppm", "-r", "150", "-gray", "-png", "-f", str(i), "-l", str(i), f, f"{tmp}/s"], check=True)

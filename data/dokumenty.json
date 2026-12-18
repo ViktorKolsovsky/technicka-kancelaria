@@ -12101,6 +12101,1486 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-awct89b9m-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/30f2a711-ce12-4fad-bf6b-0db769ecd5a4/2607148HTF-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "9ce2421ecb3f5c4de356abc7a857966566dcdcea534dea7a9f972f3b45fbdeb3",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "AWCT89B9M",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/30f2a711-ce12-4fad-bf6b-0db769ecd5a4/2607148HTF-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-aws4052b5b-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/470dc843-42fc-4f30-bdfa-67c4e1d7db9b/E4RM3Q/250417RN6E/PDF/250417RN6E.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "0aa3cea67de44a0bfea4996b4598e615000d7600f31de9d019ff9da66f869eb0",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "AWS4052B5B",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/470dc843-42fc-4f30-bdfa-67c4e1d7db9b/E4RM3Q/250417RN6E/PDF/250417RN6E.pdf"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "AEG",
+    "model": "AWS4052B5B",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/470dc843-42fc-4f30-bdfa-67c4e1d7db9b/E4RM3Q/250417RN6E/PDF/250417RN6E.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-beb351111b-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/55356ee8-cdf9-43af-b40d-8191a021bfc4/E4RM3Q/3cb2cc83-bfa4-47af-9e89-16c8701caf40/ORIGINAL/3cb2cc83-bfa4-47af-9e89-16c8701caf40.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "cb085f22d3c5a9252ac9cdde8112bd3990583986914086de5ec4aff8c038efb6",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "BEB351111B",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/55356ee8-cdf9-43af-b40d-8191a021bfc4/E4RM3Q/3cb2cc83-bfa4-47af-9e89-16c8701caf40/ORIGINAL/3cb2cc83-bfa4-47af-9e89-16c8701caf40.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-cce84751cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/07d21453-91d7-49cd-bc6c-88c0da0cbbe8/E4RM3Q/55a09b03-8d9a-4fbf-b67b-aed3c62e4208/ORIGINAL/55a09b03-8d9a-4fbf-b67b-aed3c62e4208.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "54e98c4434e611d7244c3d70d085ca05754a00617659659f0694e073e1bc0786",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "CCE84751CB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/07d21453-91d7-49cd-bc6c-88c0da0cbbe8/E4RM3Q/55a09b03-8d9a-4fbf-b67b-aed3c62e4208/ORIGINAL/55a09b03-8d9a-4fbf-b67b-aed3c62e4208.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-fse74557p-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/1aebebe2-b30d-41db-8f7c-f40a5153345a/E4RM3Q/251018TU5L/PDF/251018TU5L.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "aeb08892e00eb806e4cde3d621985d26445c76015a806d9ec08162682d545bfe",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "FSE74557P",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1aebebe2-b30d-41db-8f7c-f40a5153345a/E4RM3Q/251018TU5L/PDF/251018TU5L.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-fse75517z-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/8e795171-6178-408e-964b-fa1e3b5b18fb/260715PGZH-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f8811ec221d2cfac70f93709fa3f2522bd85ace2dcf0e1fc94518cc41b16d33d",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "FSE75517Z",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/8e795171-6178-408e-964b-fa1e3b5b18fb/260715PGZH-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-fsk75507z-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/8bf115a7-9da0-4cd6-adb6-1712e04ec662/2606092X7V-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "19675567c3ec3397d1227e9997daad67aa16198e8e382d40eafd88a4dec90486",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "FSK75507Z",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/8bf115a7-9da0-4cd6-adb6-1712e04ec662/2606092X7V-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gf6100c2snw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/3eea55f0-65b2-4584-91aa-7ceb1ea7812c/260422HDEE-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d086db5f39d9367989b8a620b5a41b2b64ffda39f0e980b201e774e5c809387f",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GF6100C2SNW",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/3eea55f0-65b2-4584-91aa-7ceb1ea7812c/260422HDEE-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gf6101c2snm-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/b217f538-0d85-4d0c-9ab4-37189f1e92ba/260411BMEH-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "ae61f688b6db52e34777c71d71662b509d11683818ca06499e6f0d8543421439",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GF6101C2SNM",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/b217f538-0d85-4d0c-9ab4-37189f1e92ba/260411BMEH-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gf6200b2snm-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/0a7e9f70-0b53-466a-b600-9bcac29ae233/260701GNPA-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b270827e361fd3e4dba6a86ab6af68d720df40b960e823aa634a0593cb69a9a9",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GF6200B2SNM",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/0a7e9f70-0b53-466a-b600-9bcac29ae233/260701GNPA-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi6200a2sn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/6b5c3d6a-09c3-484c-b61b-779ab4aa9be3/260803NMZ1-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "199010b8b67e4879e90a7240f084599aa0aa47cd70f6f09ebddd21b7b1d60399",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI6200A2SN",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/6b5c3d6a-09c3-484c-b61b-779ab4aa9be3/260803NMZ1-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi6200b1eu-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/7401e0e6-ccdb-44bb-93f8-6cc52b7a52f9/E4RM3Q/260217DWDZ/PDF/260217DWDZ.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "ccb2a4ba81542a0a42ae9d3335b34e9570c24864cef01e9a332dcdf19fb56f47",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI6200B1EU",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/7401e0e6-ccdb-44bb-93f8-6cc52b7a52f9/E4RM3Q/260217DWDZ/PDF/260217DWDZ.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi6200b2sn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/2b1938f9-f19b-4da4-9df8-f9071794dd02/E4RM3Q/260226PD4B/PDF/260226PD4B.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "35d88b8c4123ee0c3a2305dc93944527eaf0fb26c38c328c73d90faef4401f6e",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI6200B2SN",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/2b1938f9-f19b-4da4-9df8-f9071794dd02/E4RM3Q/260226PD4B/PDF/260226PD4B.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi6200c2sg-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/c25172f5-61a3-42c3-b712-beef1ed20ba6/E4RM3Q/260220M2QS/PDF/260220M2QS.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "04c75269d15116df5d15d27e8cd3bb18b144d40723f0f8f0bad2f86fb4d6cf16",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI6200C2SG",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/c25172f5-61a3-42c3-b712-beef1ed20ba6/E4RM3Q/260220M2QS/PDF/260220M2QS.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi6220d2sn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/7c144d22-bdbe-4504-9ffc-b33e2dcbd81a/E4RM3Q/260303EYPD/PDF/260303EYPD.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "ff758cd601d5c1bd3f24c0e91a711e093bcf00adb673f2dadd91599af445c005",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI6220D2SN",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/7c144d22-bdbe-4504-9ffc-b33e2dcbd81a/E4RM3Q/260303EYPD/PDF/260303EYPD.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi7200a1sn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/2d4e7e33-0706-490b-9b64-45b90c0a792e/E4RM3Q/251220YH5Q/PDF/251220YH5Q.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e9d185f3ed5bfe46812e8d14648226dd5c60f8579f3a1eed8bed5f3070c9b364",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI7200A1SN",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/2d4e7e33-0706-490b-9b64-45b90c0a792e/E4RM3Q/251220YH5Q/PDF/251220YH5Q.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi7210b2sn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/70a248c1-c9cb-4add-b5be-967d56293743/E4RM3Q/2601310JED/PDF/2601310JED.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "03fd56ace5fbfab5dd38766fd05cf51c01b7af0752a5aefe414d5df6f760d3fd",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI7210B2SN",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/70a248c1-c9cb-4add-b5be-967d56293743/E4RM3Q/2601310JED/PDF/2601310JED.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi8200b5pn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/e412f5f6-8776-44aa-ae25-7d000b404494/260306NJ6T-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f80b853be5a27b815a451dcc8e2154459819f2c132dbae6f4fc06676c802c5bc",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI8200B5PN",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/e412f5f6-8776-44aa-ae25-7d000b404494/260306NJ6T-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi8200x5tn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/4a43d45e-6db4-4d07-9fb7-b6880c6db51c/E4RM3Q/2512205AED/PDF/2512205AED.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "118f2a4561f462f37784c9e59ab6405bbefeb97f3cf982d412107ec0b38ad714",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI8200X5TN",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/4a43d45e-6db4-4d07-9fb7-b6880c6db51c/E4RM3Q/2512205AED/PDF/2512205AED.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi8222a2sc-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/6327389b-11cd-4f01-994a-3f9581e29ee3/E4RM3Q/2510216TDM/PDF/2510216TDM.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "1e4bb1deca90ad38bbbf440985a04ddb25c83be50fb527dc8a47b0c492225c84",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI8222A2SC",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6327389b-11cd-4f01-994a-3f9581e29ee3/E4RM3Q/2510216TDM/PDF/2510216TDM.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gi9200b2sn-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/0e2fb7d2-5a5d-494c-93f5-dba53611466a/E4RM3Q/260303AFP8/PDF/260303AFP8.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "18959fd9c81f60df0425eaf55a7f98d2011259e7a287e3fff6be7c0fa0097a9e",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI9200B2SN",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/0e2fb7d2-5a5d-494c-93f5-dba53611466a/E4RM3Q/260303AFP8/PDF/260303AFP8.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-hgb64420sm-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/b234a761-206a-4861-b264-9e4090ef50ef/E4RM3Q/c0e8f2ec-062b-4ea1-b25d-4a288ce9b5cb/ORIGINAL/c0e8f2ec-062b-4ea1-b25d-4a288ce9b5cb.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4225ad0b382f0a93a5f74919b3f4c70fc514c4ffcc0517d3526274e3da44e17f",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "HGB64420SM",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/b234a761-206a-4861-b264-9e4090ef50ef/E4RM3Q/c0e8f2ec-062b-4ea1-b25d-4a288ce9b5cb/ORIGINAL/c0e8f2ec-062b-4ea1-b25d-4a288ce9b5cb.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-hkb64420nb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/1cd40f51-0386-441b-b788-0a3e35271226/E4RM3Q/5968e2c9-8230-4e10-a5c5-3601d23a8398/ORIGINAL/5968e2c9-8230-4e10-a5c5-3601d23a8398.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "7aed9512154fbdb27bf87d08bee032d7097a35c15fef280f52d1d942cec4ee96",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "HKB64420NB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1cd40f51-0386-441b-b788-0a3e35271226/E4RM3Q/5968e2c9-8230-4e10-a5c5-3601d23a8398/ORIGINAL/5968e2c9-8230-4e10-a5c5-3601d23a8398.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ikb64413fb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/b1d87989-80e4-4856-a859-15ad0055fff3/E4RM3Q/7383a715-ce82-425e-a468-384e024720e8/ORIGINAL/7383a715-ce82-425e-a468-384e024720e8.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "338001712c4e6ff69ef3393339bab528293393189f8d17489a43c62540ff0677",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "IKB64413FB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/b1d87989-80e4-4856-a859-15ad0055fff3/E4RM3Q/7383a715-ce82-425e-a468-384e024720e8/ORIGINAL/7383a715-ce82-425e-a468-384e024720e8.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ike42640kb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/210edbe5-cc1d-492a-b984-e8682fab5ccf/E4RM3Q/a6f43eab-8b5b-48fd-bec1-eed9ee1fc0c1/ORIGINAL/a6f43eab-8b5b-48fd-bec1-eed9ee1fc0c1.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "2860594822e12cd1e9fb5d332899cec40ec910c924b23e3660ea9017ec07f393",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "IKE42640KB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/210edbe5-cc1d-492a-b984-e8682fab5ccf/E4RM3Q/a6f43eab-8b5b-48fd-bec1-eed9ee1fc0c1/ORIGINAL/a6f43eab-8b5b-48fd-bec1-eed9ee1fc0c1.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-kua7ne18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/261b1ea5-6930-4234-a93c-ad0a64da8c30/2606168E5G-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "91a24f6879378794ece0c9599a9d274d369b58f9248701f8b352e410e18edd99",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "KUA7NE18S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/261b1ea5-6930-4234-a93c-ad0a64da8c30/2606168E5G-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-l8wbe68sic-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/2104a5e1-4fe9-4e13-86d2-6ce96d0decbc/E4RM3Q/240726EQ3S/PDF/240726EQ3S.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f2432c7b85c4461170e57d8112a56f11bdec787ec904e250a7903534f9d8b363",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "AEG",
+    "model": "L8WBE68SIC",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/2104a5e1-4fe9-4e13-86d2-6ce96d0decbc/E4RM3Q/240726EQ3S/PDF/240726EQ3S.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-lul6le88s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/600d47e8-8f11-432d-9969-5d3980257d05/260610SVP9-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b7fbcbaadddfb8172641633916657fc399871708ed73e544cbc22c6821152e44",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "LUL6LE88S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/600d47e8-8f11-432d-9969-5d3980257d05/260610SVP9-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-msb2057d-b-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/dd982f01-b6f2-4a37-8e7d-c8c516716e94/E4RM3Q/31bc39b3-e9bf-4f5a-83ed-d07f3fd016d9/ORIGINAL/31bc39b3-e9bf-4f5a-83ed-d07f3fd016d9.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "9e79bf05354fd25ecf0200d7689015608404ea37dbbac06dc559f8a1e2582554",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "MSB2057D-B",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/dd982f01-b6f2-4a37-8e7d-c8c516716e94/E4RM3Q/31bc39b3-e9bf-4f5a-83ed-d07f3fd016d9/ORIGINAL/31bc39b3-e9bf-4f5a-83ed-d07f3fd016d9.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nba5c43ak-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/32146f56-04cd-4103-af20-ece20a6c9105/2404306DEQ-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b51ff8ddc291512896187156a06e69d0232e3e9c86c6544f054e4de0d574f484",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBA5C43AK",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/32146f56-04cd-4103-af20-ece20a6c9105/2404306DEQ-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nba5c53kab-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/57294e7f-5e5c-41cc-b443-2f5eb205fe13/260623XZ82-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e278c7e342d37159da19f0dafee0a28090f1150b924c14ddc6760fb326ded2d6",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBA5C53KAB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/57294e7f-5e5c-41cc-b443-2f5eb205fe13/260623XZ82-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "TA5CB53APB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/57294e7f-5e5c-41cc-b443-2f5eb205fe13/260623XZ82-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nba5p43ak-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/6a7b04d1-964b-41de-8e34-fd82a5e1fc5f/E4RM3Q/26022183U2/PDF/26022183U2.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "405738ff1be2d992ec5d7353ac0982a279547a541a2cf85982a04f3455e147fb",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBA5P43AK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6a7b04d1-964b-41de-8e34-fd82a5e1fc5f/E4RM3Q/26022183U2/PDF/26022183U2.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbb8s731ab-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/230633d7-7cf1-41ab-8b66-0ec04b359c79/E4RM3Q/241212BAF1/PDF/241212BAF1.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "267730be9104c1a8f6d65c9c7757020133f018cce6e3e9d82804a3e35d0fd771",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBB8S731AB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/230633d7-7cf1-41ab-8b66-0ec04b359c79/E4RM3Q/241212BAF1/PDF/241212BAF1.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbb8s731at-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/9a1e26fd-2c99-460e-9646-576a6e359aae/250124VPSH-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "2c66a81a5bcc64635c97bfddfe1b33c2f3de09afd1e1db31977f31cd6f6a8c28",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBB8S731AT",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/9a1e26fd-2c99-460e-9646-576a6e359aae/250124VPSH-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBT9P831AB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/efa1ba44-92ab-4d85-9526-dce976de9768/2501188R0N-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbe7p731ab-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/6dedd2d7-394b-4880-b7e2-85a67d24e445/E4RM3Q/2411162PJP/PDF/2411162PJP.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "2365e5e37af27cdfe158d3c39e5a43773b4cbad86074e64b9b39a9f906becfc0",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBE7P731AB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6dedd2d7-394b-4880-b7e2-85a67d24e445/E4RM3Q/2411162PJP/PDF/2411162PJP.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbh6x53kse-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/9a56be53-9d55-4a94-8204-3fdc80e0a660/260626LHEH-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "48dec58b9dfed84739d6b61038e8d636e27d741bf117ff9e985580c35d50a546",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBH6X53KSE",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/9a56be53-9d55-4a94-8204-3fdc80e0a660/260626LHEH-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbp8s731ab-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/728e82f0-4051-4071-b874-516a8a6b28f0/E4RM3Q/2511149ZLX/PDF/2511149ZLX.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "9aaea13d318a768e4e216d8f0bc5bcd6aee38897774cc67f4640ca5ea031ad31",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBP8S731AB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/728e82f0-4051-4071-b874-516a8a6b28f0/E4RM3Q/2511149ZLX/PDF/2511149ZLX.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbp9s881dt-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/6ca18060-aa57-4bab-b2c6-d921b1deedbc/260620JOF6-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "2586c29e3e3ad6f8ce90b02035ccfae76eb4c635c1c03ee7388644a4528031da",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBP9S881DT",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/6ca18060-aa57-4bab-b2c6-d921b1deedbc/260620JOF6-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbr7p731st-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/5416c4dc-50d6-44e6-94b4-420a971c6d0d/2502213G2G-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "60fecd9cfdb523e40a739fb3482a149420ad4c4ecf7814e7745364e2823ad055",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBR7P731ST",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/5416c4dc-50d6-44e6-94b4-420a971c6d0d/2502213G2G-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBR7P731SB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/5416c4dc-50d6-44e6-94b4-420a971c6d0d/2502213G2G-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbu5a43pb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/93852510-7088-4ec6-8ade-7b2b5c143c3c/260227BT1U-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "65de2ee30e447b029fb1297be03f0066f34695a724f4bb266d8ad2e3cdc57cf3",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBU5A43PB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/93852510-7088-4ec6-8ade-7b2b5c143c3c/260227BT1U-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nbu5p43pb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/5ef6598b-bf36-4045-a8e0-ed3cb8120bac/E4RM3Q/260106ISXM/PDF/260106ISXM.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "836e9d723c9061b600f6acac86fee00d1c5526a846454536185a07a15777f656",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NBU5P43PB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/5ef6598b-bf36-4045-a8e0-ed3cb8120bac/E4RM3Q/260106ISXM/PDF/260106ISXM.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nct84b00cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/db6e8628-740e-4a39-8834-a49da7dba72e/E4RM3Q/260121NIUI/PDF/260121NIUI.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "80444e084fc2ca3312c33095d0644cee34eef342bc5791b0aa646941d457a6ca",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCT84B00CB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/db6e8628-740e-4a39-8834-a49da7dba72e/E4RM3Q/260121NIUI/PDF/260121NIUI.pdf"
+   },
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TH84CB03CB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/3b11d07b-404f-43b8-af89-dc0c5ce7f43e/E4RM3Q/260225CWB5/PDF/260225CWB5.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nct84c13cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/43964d5c-78ca-4bbb-b270-6352b2e31184/260724573M-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "2c0a421e5e748d9e2bd2d5dd937e5953ba09320a823ff4266a154c2c69338763",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCT84C13CB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/43964d5c-78ca-4bbb-b270-6352b2e31184/260724573M-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nct84c33cz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/b2d63ba1-6bf7-4425-908c-c78738bea7c0/260724ZAVJ-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "fd84832fab162e673ac6e35bc31a2aa3e81b3e4fbb2d561e9ebba2ad88d03d44",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCT84C33CZ",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/b2d63ba1-6bf7-4425-908c-c78738bea7c0/260724ZAVJ-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nct84g33cz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/0f125734-5711-450a-81ed-c46f687aaf36/260821Q0Y4-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "1d3c23248390590053cd74154d21cec37cf65f4bf45de9751f44a528f3158b8e",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCT84G33CZ",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/0f125734-5711-450a-81ed-c46f687aaf36/260821Q0Y4-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ncu84f43cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/40fd28f4-1e0e-40e6-91e9-97a57eca3978/260723M10Y-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "75054aac6493c7865808220ffc15e2665992d8a05647b5a740eac4cff1475818",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCU84F43CB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/40fd28f4-1e0e-40e6-91e9-97a57eca3978/260723M10Y-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ng62ic20sk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/dac862bf-e62d-4803-9612-b9ee6bc1da33/E4RM3Q/260228FD8C/PDF/260228FD8C.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "45796c1a759b47351bb30111a0a1116f1c47c760b6c3b4cb095e4c373ea743a1",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "NG62IC20SK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/dac862bf-e62d-4803-9612-b9ee6bc1da33/E4RM3Q/260228FD8C/PDF/260228FD8C.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ng82ia10sk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/a4e98b14-060d-4edc-8758-de66d660accb/E4RM3Q/251204IOW9/PDF/251204IOW9.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "00a7086801cf3b755fcdbb7864164703d4120e7d9699a9139dc953a7b35bcbdc",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "NG82IA10SK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/a4e98b14-060d-4edc-8758-de66d660accb/E4RM3Q/251204IOW9/PDF/251204IOW9.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ng82ia20sk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/611bee21-7266-454c-9dba-b2d01afde25c/E4RM3Q/2511056DO6/PDF/2511056DO6.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d6d7f66951c27d146cf7eeb3d97bf724b50e8ca480fc6bf7abf76617f9f79cdf",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "NG82IA20SK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/611bee21-7266-454c-9dba-b2d01afde25c/E4RM3Q/2511056DO6/PDF/2511056DO6.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ng82ia50tk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/d9cb7e2e-82e1-4d03-aed4-5fd5b21a37b9/E4RM3Q/251101CP7O/PDF/251101CP7O.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b1cd15c2a788498224686d428d8c287e58575617bc7f20b70f6e35157fb94ce1",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "NG82IA50TK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/d9cb7e2e-82e1-4d03-aed4-5fd5b21a37b9/E4RM3Q/251101CP7O/PDF/251101CP7O.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ng92ix20pk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/4417276a-68ad-4fdc-b7db-55c99e45a09c/E4RM3Q/251101KJMO/PDF/251101KJMO.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "1f125268dcec426f364f6d34315c94fbda88613f02a1e6931540efb34c580b20",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "NG92IX20PK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/4417276a-68ad-4fdc-b7db-55c99e45a09c/E4RM3Q/251101KJMO/PDF/251101KJMO.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ng97ix50pk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/05485fda-4a62-442c-be12-5f469f594da4/E4RM3Q/260109JHNF/PDF/260109JHNF.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d69b2b7ffc5899d33026c865d80719abe76ec811d669ad8c70e253a0259bb179",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "NG97IX50PK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/05485fda-4a62-442c-be12-5f469f594da4/E4RM3Q/260109JHNF/PDF/260109JHNF.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nig85m30ab-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/9c64be66-44e0-4f62-96bd-28cd1ea4e39a/E4RM3Q/ee560a16-73e5-46cf-8b4d-c48617ba5783/ORIGINAL/ee560a16-73e5-46cf-8b4d-c48617ba5783.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b0b316c6e3ebb199ab28dee19e7facf9625b6254c8e938171ae73e9f56e65d6f",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "NIG85M30AB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/9c64be66-44e0-4f62-96bd-28cd1ea4e39a/E4RM3Q/ee560a16-73e5-46cf-8b4d-c48617ba5783/ORIGINAL/ee560a16-73e5-46cf-8b4d-c48617ba5783.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nii64b30az-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/08ec4c95-8fc0-4cc7-abdd-0fee7a33431a/E4RM3Q/4591e427-cf6f-4853-9a21-02bae772e0cc/ORIGINAL/4591e427-cf6f-4853-9a21-02bae772e0cc.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "a2d2f808880d7d3daba7fe60ccd9ef2f8cd312042e4b0b0fb92671022298c758",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "NII64B30AZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/08ec4c95-8fc0-4cc7-abdd-0fee7a33431a/E4RM3Q/4591e427-cf6f-4853-9a21-02bae772e0cc/ORIGINAL/4591e427-cf6f-4853-9a21-02bae772e0cc.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nii84b30az-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e85624ba-2794-403e-bff5-c5bcc09ee5cf/E4RM3Q/49175e02-0553-4d68-8da8-5c1e94505131/ORIGINAL/49175e02-0553-4d68-8da8-5c1e94505131.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "cf0c80a83ed0f512f9a473c934aecc835a9fdaeb20370557c26e7b447564891a",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "NII84B30AZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e85624ba-2794-403e-bff5-c5bcc09ee5cf/E4RM3Q/49175e02-0553-4d68-8da8-5c1e94505131/ORIGINAL/49175e02-0553-4d68-8da8-5c1e94505131.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nkk9n821dt-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/368e7e65-9df6-400b-a191-9aa6ec1ad6e6/260705P22F-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "0580c7ad73aeca5ff99506461f294d3b9ebadb2478013022d420519af980b24b",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "NKK9N821DT",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/368e7e65-9df6-400b-a191-9aa6ec1ad6e6/260705P22F-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nsc7c18ges-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/980c992f-f7d4-44a8-a6d2-fb5dfd9ded27/260626PKAK-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "3736edbf20dad3da02bb3932ed8c206465b9ea2df12d74275010bfc9bdeff8a1",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "NSC7C18GES",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/980c992f-f7d4-44a8-a6d2-fb5dfd9ded27/260626PKAK-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nsc7t751es-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/398dd7b7-31a4-48ee-819e-bc299e02b528/E4RM3Q/260203UTED/PDF/260203UTED.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "6a34a1f5e4d210988b03b62fe140eb7e98e5d222f3cb31baced47aecfac2e5ea",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "NSC7T751ES",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/398dd7b7-31a4-48ee-819e-bc299e02b528/E4RM3Q/260203UTED/PDF/260203UTED.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nsc8m192ds-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/51d7b6ac-f33a-4341-b47f-479a2a170201/E4RM3Q/260114OCM9/PDF/260114OCM9.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f6eb6c29088b952c8eb0a63a040df7d585d554a17afed24edcd6cf5b0ac00a6b",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "NSC8M192DS",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/51d7b6ac-f33a-4341-b47f-479a2a170201/E4RM3Q/260114OCM9/PDF/260114OCM9.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nsc8t751ds-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/51d829ce-b61b-4eb8-ba87-88aca2ddf73f/E4RM3Q/25120358EH/PDF/25120358EH.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "03cd1c779dcecea48564357b317dff7d9745a278baaa58ee22be7f36d41a95cc",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "NSC8T751DS",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/51d829ce-b61b-4eb8-ba87-88aca2ddf73f/E4RM3Q/25120358EH/PDF/25120358EH.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nsk7d181es-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/8ee54502-1de1-4b0d-9d91-fca60efce0be/260428BM3F-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4274744a215df1b26bc3d6b39aad5cfeea1b2ce933e56ae632fc157e0b50d8b6",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "NSK7D181ES",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/8ee54502-1de1-4b0d-9d91-fca60efce0be/260428BM3F-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-oa5cb31sm-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/9a8b28ca-bb0f-43e2-954d-7f4c7104c9a7/E4RM3Q/250212RPAA/PDF/250212RPAA.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "dfe7ea9787c4e1fbacf0c16c3a8dde940403101b5b605d1ca4b1f954b3280807",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "AEG",
+    "model": "OA5CB31SM",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/9a8b28ca-bb0f-43e2-954d-7f4c7104c9a7/E4RM3Q/250212RPAA/PDF/250212RPAA.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-omb6g261tt-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e45fb7de-0685-48ce-a538-a9d42eff361c/E4RM3Q/250627AXHC/PDF/250627AXHC.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "df159e4c496dc10405399d04a9497a24074e7a3c930a5c82ceaf179c0aecb16d",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "OMB6G261TT",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e45fb7de-0685-48ce-a538-a9d42eff361c/E4RM3Q/250627AXHC/PDF/250627AXHC.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-oro64a07fb-1.webp",
+  "druh": "chybny",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/5745ff54-7c0e-461d-83d1-f8db7a27a6ad/E4RM3Q/251011H54E/PDF/251011H54E.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "1a35c2a8c706462d63f55a94f87e8d84122d127db3a643e9b2f9a775b3ce4bc7",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "ORO64A07FB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/5745ff54-7c0e-461d-83d1-f8db7a27a6ad/E4RM3Q/251011H54E/PDF/251011H54E.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-os5gm251eb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/73a3e13c-ebfa-4b6f-9588-141faed8450d/E4RM3Q/24042590AC/PDF/24042590AC.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d056f334c5b15f5d7f2d88f92f028134b950618236ba80fba73d0f8e2587942c",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "OS5GM251EB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/73a3e13c-ebfa-4b6f-9588-141faed8450d/E4RM3Q/24042590AC/PDF/24042590AC.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-osc7c181dc-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/4d1d536f-0868-4e6a-9074-b4e1aa4f7f1b/E4RM3Q/250711XYUV/PDF/250711XYUV.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "1786eef0721a8e408555a09cc630aa120424060650034e062c029b9a704489be",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "OSC7C181DC",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/4d1d536f-0868-4e6a-9074-b4e1aa4f7f1b/E4RM3Q/250711XYUV/PDF/250711XYUV.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-osc7c191ds-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/e0c9011c-a6f2-4938-a2ef-b9ddeda7c0e1/260303CXKT-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "a6f71842bef9a234c087ad4347d6d4d67155ffbe613558df9af417e13e1f4b66",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "OSC7C191DS",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/e0c9011c-a6f2-4938-a2ef-b9ddeda7c0e1/260303CXKT-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-rmb954e9vx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/90cddcc4-ba61-4dbb-afe7-1a24c22c1c3c/E4RM3Q/240427VZDM/PDF/240427VZDM.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "c3cf33fef43322c0af2c0b30a03b6fe26a87aa04f3989bd4522ed701c4dd84f1",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "RMB954E9VX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/90cddcc4-ba61-4dbb-afe7-1a24c22c1c3c/E4RM3Q/240427VZDM/PDF/240427VZDM.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-rtb411e1aw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/93a45e19-5b05-4842-b68a-a13b84c477cb/E4RM3Q/cd21d82b-2aa8-44d8-bc56-932368ce0985/ORIGINAL/cd21d82b-2aa8-44d8-bc56-932368ce0985.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "af80ff5d9f0347875cf612e796a6bfdc8e801a678c354e0ebbf4534cb44ca9ac",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "RTB411E1AW",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/93a45e19-5b05-4842-b68a-a13b84c477cb/E4RM3Q/cd21d82b-2aa8-44d8-bc56-932368ce0985/ORIGINAL/cd21d82b-2aa8-44d8-bc56-932368ce0985.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tc7cs181ds-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/c1ed379f-697b-4aed-80df-d8e2a1cae9b8/E4RM3Q/250724Z6YG/PDF/250724Z6YG.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "35b2d4b03680b1e3a53a8440ec8d2f285c43eba1c728c9dbf30ccd0ea212b819",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TC7CS181DS",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/c1ed379f-697b-4aed-80df-d8e2a1cae9b8/E4RM3Q/250724Z6YG/PDF/250724Z6YG.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tc8ms181cc-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/2bcde8bc-d79f-407f-ae21-85b0fe0fb4cc/2512068Y34-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "a73d897e9154ca19e0ed5e2004dd019765e8b5f230472d715b4206812ee849cf",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TC8MS181CC",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/2bcde8bc-d79f-407f-ae21-85b0fe0fb4cc/2512068Y34-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tc8ms191cs-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/077563be-30db-4f14-a7f2-4859059ea184/251129MP85-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "706e8cb9cf46419dea154ed7b63ba87b55bfb0e2c216412b4c67c741c775c9d4",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TC8MS191CS",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/077563be-30db-4f14-a7f2-4859059ea184/251129MP85-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tc9ms181ac-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/737f76e9-9ac1-47aa-a79f-a8b4301b0a26/E4RM3Q/250515ETPO/PDF/250515ETPO.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "348ece3d6e2f18b940637a7c2ac9d54e9388ed557aee6771d6ba342f75249e2c",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TC9MS181AC",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/737f76e9-9ac1-47aa-a79f-a8b4301b0a26/E4RM3Q/250515ETPO/PDF/250515ETPO.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tctcs191es-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/90d5fafd-1b70-49fd-ada0-07ecdc6915a9/E4RM3Q/251114X0HI/PDF/251114X0HI.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "2c3e40291b807ba7bbed73066e9bc85bc0c701be1ad9a376f3c390cc875d265d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TCTCS191ES",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/90d5fafd-1b70-49fd-ada0-07ecdc6915a9/E4RM3Q/251114X0HI/PDF/251114X0HI.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-th84cc23cz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/9919326e-7191-43a0-b717-3649d034c385/E4RM3Q/260419H0DI/PDF/260419H0DI.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "c7f866f5f7c6fc9483493655582d49d3848f6d783e8365f38dd1d13b4d9242e6",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TH84CC23CZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/9919326e-7191-43a0-b717-3649d034c385/E4RM3Q/260419H0DI/PDF/260419H0DI.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-th85im30fb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e9b93c14-6169-40a8-a200-29ed3e3347bd/E4RM3Q/250427DBDE/PDF/250427DBDE.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e14cd2d16db60f31b081a364eaff3c67d46320f8177b07d7367e944b5c86fbb7",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "TH85IM30FB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e9b93c14-6169-40a8-a200-29ed3e3347bd/E4RM3Q/250427DBDE/PDF/250427DBDE.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ti64ig00fb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/629d76f7-3907-4728-998f-1a66d5e8c1dd/E4RM3Q/2849712d-695b-4afa-952a-cc17beaec916/ORIGINAL/2849712d-695b-4afa-952a-cc17beaec916.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "fe41c4f6a405f4431b1c96adcdf4a162d305de62db8718b6449cc0924bffb26f",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "TI64IG00FB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/629d76f7-3907-4728-998f-1a66d5e8c1dd/E4RM3Q/2849712d-695b-4afa-952a-cc17beaec916/ORIGINAL/2849712d-695b-4afa-952a-cc17beaec916.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ti84ib10fb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/1794b496-91d7-4708-86fc-8e4df794889d/E4RM3Q/f86e4f2c-fee0-4879-92fa-fd337a7dec82/ORIGINAL/f86e4f2c-fee0-4879-92fa-fd337a7dec82.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "cbbfe476451ff75028d0281688d1c4cf6d5086e43385b0cbf797e3d128710bb3",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "TI84IB10FB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1794b496-91d7-4708-86fc-8e4df794889d/E4RM3Q/f86e4f2c-fee0-4879-92fa-fd337a7dec82/ORIGINAL/f86e4f2c-fee0-4879-92fa-fd337a7dec82.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tk9cs181dc-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/ee71abce-d02d-4258-bfc2-5bd81c1545b8/260318C0MR-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "6ae0d6e4314e021416be18ce1231e92271a2081b94fb702c70e327b9090f6835",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TK9CS181DC",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/ee71abce-d02d-4258-bfc2-5bd81c1545b8/260318C0MR-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tms5g25iem-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/f999d909-13f6-4aa4-9cb8-4395bf651a81/E4RM3Q/1ab7d4a8-3f9a-493b-8e06-cc607f9c8653/ORIGINAL/1ab7d4a8-3f9a-493b-8e06-cc607f9c8653.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "499feff0fc1b29f3a00e7b3cd7b4397e59e07bdd7dccd036e295a0ce407471d1",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "TMS5G25IEM",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/f999d909-13f6-4aa4-9cb8-4395bf651a81/E4RM3Q/1ab7d4a8-3f9a-493b-8e06-cc607f9c8653/ORIGINAL/1ab7d4a8-3f9a-493b-8e06-cc607f9c8653.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tn64ia00xb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e4201dd6-0879-495f-876f-923cb1da9c42/E4RM3Q/2412216NPR/PDF/2412216NPR.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e35056ce32cddd71fbcbc73d151868d9ebfdc640a0d0bc0bd06e54b80e10325d",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "TN64IA00XB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e4201dd6-0879-495f-876f-923cb1da9c42/E4RM3Q/2412216NPR/PDF/2412216NPR.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-to64ic00fb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/c129d6fd-a13c-4e77-98c8-0e53490ecb2e/E4RM3Q/240603MKN6/PDF/240603MKN6.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e85fba5a1d2f7791f2a7420c896cf9239c61fcadc98f209953abde40809c9577",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "TO64IC00FB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/c129d6fd-a13c-4e77-98c8-0e53490ecb2e/E4RM3Q/240603MKN6/PDF/240603MKN6.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-to64ra07cb-1.webp",
+  "druh": "chybny",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/5f7f3a62-bc3a-470e-8660-9cd52c986143/E4RM3Q/2506251IJ8/PDF/2506251IJ8.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "a51a3e6f7c7b832404d5354c9a63b67b1ee1fbabcf0ce8e46c9f424fcf027a06",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "TO64RA07CB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/5f7f3a62-bc3a-470e-8660-9cd52c986143/E4RM3Q/2506251IJ8/PDF/2506251IJ8.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tt84cb00cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/43a5cd24-9983-45ed-a41c-9fde9437347c/E4RM3Q/260227O3C5/PDF/260227O3C5.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "822715d53f299ce8b966ef770582d82912a142953be42be3eb86d483191806c6",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TT84CB00CB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/43a5cd24-9983-45ed-a41c-9fde9437347c/E4RM3Q/260227O3C5/PDF/260227O3C5.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tt84cc13cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/2345a8d2-f9fc-48b2-9921-a67ea3baa8d8/260718UMXF-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "874e1a424d65fcd9231a5d6dc62d14c5235ecea41b63ea54cbc0aa7727e0774a",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TT84CC13CB",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/2345a8d2-f9fc-48b2-9921-a67ea3baa8d8/260718UMXF-pdf.pdf"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/bosch-bel554mb2-1.webp",
   "druh": "vykres",
   "stav": "overene",

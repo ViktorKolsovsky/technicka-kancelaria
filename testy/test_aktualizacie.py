@@ -57,6 +57,11 @@ ImageDraw.Draw(kresba).rectangle((200, 200, 900, 900), outline="black", width=4)
 assert a.je_vykres(kresba) and not a.je_vykres(Image.new("RGB", (1200, 1200), (90, 90, 90)))
 montazna = "INSTALACE / INŠTALÁCIA (*mm) 559 548 21 600 550 560 576 589 594 595 453 198 523 1500"
 assert electrolux.je_strana_vykresov(2, montazna)
-assert not electrolux.je_strana_vykresov(9, montazna), "montážna strana je len na začiatku návodu"
+assert electrolux.je_strana_vykresov(30, montazna), "montážna strana môže byť aj ďalej v návode"
+assert not electrolux.je_strana_vykresov(6, "Installazione " + "Altezza minima del mobile 600 mm " * 60), "tabuľka rozmerov nie je výkres"
 assert not electrolux.je_strana_vykresov(2, "2.1 Installation Only a qualified person must install this appliance.")
+obsah = "OBSAH\n" + "\n".join(f"{n}. INSTALACE A NASTAVENI ........ {n*7}" for n in range(1, 12))
+assert not electrolux.je_strana_vykresov(2, obsah), "obsah návodu nie je výkres"
+udaje = "9. TECHNICAL DATA installation " + "Cooking zone Left front power 1800 W " * 25
+assert not electrolux.je_strana_vykresov(16, udaje), "strana technických údajov bez kót v mm nie je výkres"
 print("testy v poriadku")

@@ -1,0 +1,25 @@
+{
+ "kedy": "2026-12-18T09:35",
+ "vyrobca": "AEG",
+ "kategoria": "vsetky",
+ "uloha": "vsetko",
+ "nove_modely": 0,
+ "modely_s_novym_vykresom": 90,
+ "ulozene_vykresy": 85,
+ "doplnene_parametre": 0,
+ "na_schvalenie": 0,
+ "nenajdene": 29,
+ "skontrolovane": 212,
+ "chyby": [
+  "AEG CDB8001CC: HTTP Error 403: Forbidden",
+  "AEG AWUD41B8B1: HTTP Error 403: Forbidden",
+  "AEG TK7DS181DS: HTTP Error 403: Forbidden",
+  "AEG HK634200XB: HTTP Error 403: Forbidden",
+  "AEG IKB64301XB: HTTP Error 403: Forbidden",
+  "AEG BEB351111M: HTTP Error 403: Forbidden",
+  "AEG MBE2658DEM: HTTP Error 403: Forbidden",
+  "AEG GF8200A2SNM: HTTP Error 403: Forbidden",
+  "AEG GF8200B2SNM: HTTP Error 403: Forbidden"
+ ],
+ "bez_vykresu_spolu": 1685
+}

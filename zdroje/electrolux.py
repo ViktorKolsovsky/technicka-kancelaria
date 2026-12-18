@@ -8,7 +8,7 @@ import re
 import urllib.request
 
 ZNACKY = {"AEG": {}, "Electrolux": {}}
-DOMENY = ["api.electrolux-medialibrary.com", "electrolux.bynder.com"]
+DOMENY = ["api.electrolux-medialibrary.com", "electrolux.bynder.com", "www.electrolux-ui.com"]
 CITA_UDAJE = False
 VYKRES_JE_STRANA = True
 NENAJDENE = "Exa nenašla oficiálny návod výrobcu s týmto modelom"
@@ -40,9 +40,12 @@ def adresy_listov(znacka, model):
 
 
 def je_strana_vykresov(cislo, text):
-    """Montážna strana je medzi prvými stranami, má nadpis inštalácie a veľa kót."""
+    """Montážna strana má nadpis inštalácie, veľa kót a málo textu (tabuľky a pokyny majú textu viac)."""
+    # Čísla strán v obsahu návodu ("6. INŠTALÁCIA ....... 26") nie sú kóty.
+    text = re.sub(r"^.*\.{3,}\s*\d{1,3}[ \t]*$", "", text, flags=re.M)
     cisla = len(re.findall(r"(?<![\w.])\d{2,4}(?![\w.])", text))
-    return cislo <= 4 and bool(re.search(r"INSTAL|INŠTAL|MONTAGE", text)) and cisla >= 10
+    pismena = len(re.findall(r"[^\W\d_]", text))
+    return bool(re.search(r"INSTAL|INŠTAL|MONTAGE|MONTÁŽ|EINBAU", text, re.I)) and cisla >= 10 and (pismena <= 550 or (pismena <= 1000 and text.count("mm") >= 5))
 
 
 def zaznam(*_):
