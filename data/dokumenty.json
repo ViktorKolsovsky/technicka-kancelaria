@@ -35164,6 +35164,210 @@
   ]
  },
  {
+  "subor": "drawings/najdene/elica-ad-le-90-prf0199701-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/adele",
+  "pridane": "2026-12-18",
+  "sha256": "67cf78db65300e3871145dc265ffb84c9b56ff07defdb22dab0a1911aa337b08",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "ADÉLE 90 PRF0199701",
+    "poradie": 1,
+    "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/adele"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-ad-le-90-prf0199701-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/adele",
+  "pridane": "2026-12-18",
+  "sha256": "d21d8edc5ecde1bcd35e3d1657fab2e7d0316f824381f19499791709d7954647",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "ADÉLE 90 PRF0199701",
+    "poradie": 2,
+    "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/adele"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-fit-3z-bl-a-60-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z",
+  "pridane": "2026-12-18",
+  "sha256": "71d4f598776e1441f3ebda1feb54a2a2276f5f02796b9517133a7cde01e8f73a",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA FIT 3Z BL/A/60",
+    "poradie": 1,
+    "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-fit-3z-bl-a-60-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z",
+  "pridane": "2026-12-18",
+  "sha256": "4eee338b468ff7247ed09cb22fcc2cfa97c2a5f3e873e11ed7f838ffcc717889",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA FIT 3Z BL/A/60",
+    "poradie": 2,
+    "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-fit-3z-bl-a-60-3.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z",
+  "pridane": "2026-12-18",
+  "sha256": "12c20ef4702e364c8de1c1b47eeea59f6116137840d73eb0be4c0aa57f31fca8",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA FIT 3Z BL/A/60",
+    "poradie": 3,
+    "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-prime-s-bl-a-83-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-prime-s-2",
+  "pridane": "2026-12-18",
+  "sha256": "e06390e12b1a919f65ad7a806f7acf371ce8e93b942df7394c2267f3fdf43dd1",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA PRIME S+ BL/A/83",
+    "poradie": 1,
+    "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-prime-s-2"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-prime-s-bl-a-83-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-prime-s-2",
+  "pridane": "2026-12-18",
+  "sha256": "101f8ba433524181fe7a868d8ee58092a2bb6ae06de746d0a3733bbc3b0cb67f",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA PRIME S+ BL/A/83",
+    "poradie": 2,
+    "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-prime-s-2"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-prime-s-bl-a-83-3.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-prime-s-2",
+  "pridane": "2026-12-18",
+  "sha256": "7f32707a82f792c56ac4bbb5b87451a4ca94ff5fb24fed8418f7c95d4e475ee0",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA PRIME S+ BL/A/83",
+    "poradie": 3,
+    "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-prime-s-2"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-thin-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/thin",
+  "pridane": "2026-12-18",
+  "sha256": "99db1ef64b022d03ad8c5b25d6e2f8989b099a90b34f2dd8d5a73b7803908029",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "THIN",
+    "poradie": 1,
+    "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/thin"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-thin-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/thin",
+  "pridane": "2026-12-18",
+  "sha256": "9cdc4d65a53ec4bed4beb1a581f1e69ebdd17bef839818b8f7a38ab6991c1794",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "THIN",
+    "poradie": 2,
+    "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/thin"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-tribe-island-prf0150293-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hoods/island/tribe-island",
+  "pridane": "2026-12-18",
+  "sha256": "ab7923d51c655b84e5d8f0e45a8df606e625d0648c3dd54d6e7fb4e476b53432",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "TRIBE ISLAND PRF0150293",
+    "poradie": 1,
+    "zdroj": "https://www.elica.com/GB-en/hoods/island/tribe-island"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-tribe-island-prf0150293-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.elica.com/GB-en/hoods/island/tribe-island",
+  "pridane": "2026-12-18",
+  "sha256": "7b539f3d215e9eb3afc719b5a0427048329df6780ba2db0d68f182c90f4b01a9",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "TRIBE ISLAND PRF0150293",
+    "poradie": 2,
+    "zdroj": "https://www.elica.com/GB-en/hoods/island/tribe-island"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-h38dmwid26nb-1.webp",
   "druh": "vykres",
   "stav": "overene",

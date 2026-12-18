@@ -1328,49 +1328,80 @@
   "znacka": "ELICA",
   "model": "BOXIN ADV PLUS BLMAT/A/60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINADVPLUSBLMAT/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "HIDDEN ADVANCE PLUS PRF0180299A",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "HIDDENADVANCEPLUSPRF0180299A",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "HAIKU DRY BLRO/A/60",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELICA",
-  "model": "ADÉLE 90 PRF0199701",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "HAIKUDRYBLRO/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "ELEMENT ISLAND BLMAT/A/120 PRF0194715",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "ELEMENTISLANDBLMAT/A/120PRF0194715",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "REEF ISLAND PRF0150290",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELICA",
-  "model": "TRIBE ISLAND PRF0150293",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "REEFISLANDPRF0150290",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1559,49 +1590,96 @@
   "znacka": "ELICA",
   "model": "ADELE",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "ADELE",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "APLOMB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "APLOMB",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "BOX IN IX/A/60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINIX/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "IKONA LIGHT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "IKONALIGHT",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "MAJESTIC NO DRIP BL/A/60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "MAJESTICNODRIPBL/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "SHEEN-S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELICA",
-  "model": "THIN",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "SHEEN-S",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2213,14 +2291,32 @@
   "znacka": "ELICA",
   "model": "BOX IN LX/IX/A/90",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINLX/IX/A/90",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "BOX IN LX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINLX",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2687,70 +2783,128 @@
   "znacka": "Elica",
   "model": "NIKOLATESLA ALPHA B",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Elica",
-  "model": "NIKOLATESLA FIT 3Z BL/A/60",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAALPHAB",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA FIT BL/A/72",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAFITBL/A/72",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA LIBRA WH/F/83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLALIBRAWH/F/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA ONE EVO",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Elica",
-  "model": "NIKOLATESLA PRIME S+ BL/A/83",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAONEEVO",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA SWITCH GLOW BL/F/83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLASWITCHGLOWBL/F/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA SWITCH WH/A/83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLASWITCHWH/A/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA UNPLUGGED BL/A/90",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAUNPLUGGEDBL/A/90",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA UNPLUGGED BLIX/F/90",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAUNPLUGGEDBLIX/F/90",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2871,49 +3025,112 @@
   "znacka": "Elica",
   "model": "NIKOLATESLA BL/A/83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLABL/A/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA BL/A/83 STREAM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLABL/A/83STREAM",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA HP BL/A/83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAHPBL/A/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA HP BL/F/83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAHPBL/F/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA ONE HT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAONEHT",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA ONE RAW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAONERAW",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA PRIME",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAPRIME",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
