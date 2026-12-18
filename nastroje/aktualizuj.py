@@ -124,7 +124,7 @@ def najdi_list(zdroj, znacka, model, cache):
         if not pdf or not pdf.startswith(b"%PDF"):
             continue
         text, vykresy = precitaj_list(pdf, zdroj.je_strana_vykresov, getattr(zdroj, "VYKRES_JE_STRANA", False))
-        if re.search(rf"(?<![A-Z0-9]){re.escape(model)}(?![A-Z0-9])", text):
+        if re.search(rf"(?<![A-Z0-9]){re.escape(model)}(?![A-Z0-9])", text, re.I):  # Neff píše označenie malými
             return url, text, vykresy
         dovod = "list neobsahuje presné označenie modelu"
     return None, dovod, adresy
@@ -234,7 +234,7 @@ def main():
             skontrolovane[f"{znacka} {model}"] = {"kedy": DNES, "zdroj": None}
             continue
         skontrolovane[f"{znacka} {model}"] = {"kedy": DNES, "zdroj": url}
-        precitane = zdroj.zaznam(znacka, model, k, text, url) if "/de-DE/" not in url else None
+        precitane = zdroj.zaznam(znacka, model, k, text, url) if "/cs-CZ/" in url or "/Documents/specsheet/" not in url else None  # rozmery čítame len z českých listov
         if d is None:
             if not precitane:
                 kandidat({"typ": "novy-model", "znacka": znacka, "model": model, "kategoria": k, "zdroj": url,

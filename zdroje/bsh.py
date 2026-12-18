@@ -4,6 +4,7 @@ import re
 ZNACKY = {
     "Bosch": {"mapa": "https://www.bosch-home.com/cz/cs/sherpa-sitemap-1.xml", "listy": "media3.bosch-home.com"},
     "Siemens": {"mapa": "https://www.siemens-home.bsh-group.com/cz/cs/sherpa-sitemap-1.xml", "listy": "media3.bsh-group.com"},
+    "Neff": {"mapa": None, "listy": "media3.neff-international.com"},  # Neff nemá český web, len listy
 }
 
 
@@ -32,6 +33,8 @@ CESTY = [
 
 def modely(znacka, stiahni):
     """(model, kategória, adresa) pre všetky produkty z mapy stránok výrobcu."""
+    if not ZNACKY[znacka]["mapa"]:
+        return
     for url in re.findall(r"<loc>([^<]*/mkt-product/[^<]*)", stiahni(ZNACKY[znacka]["mapa"]).decode()):
         cesta, model = url.split("/mkt-product/")[1].rsplit("/", 1)
         kategoria = next((k for vzor, k in CESTY if re.search(vzor, cesta)), None)
@@ -42,7 +45,7 @@ def modely(znacka, stiahni):
 def adresy_listov(znacka, model):
     vlastny = ZNACKY[znacka]["listy"]
     for server in [vlastny] + [z["listy"] for z in ZNACKY.values() if z["listy"] != vlastny]:
-        for jazyk in ("cs-CZ", "de-DE"):
+        for jazyk in ("cs-CZ", "de-DE", "en-GB"):
             yield f"https://{server}/Documents/specsheet/{jazyk}/{model}.pdf"
 
 

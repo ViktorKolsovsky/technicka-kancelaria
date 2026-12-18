@@ -1019,76 +1019,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D83IDK1S0",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D65IFN1S0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D64BHM1N0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D94BHM1S5B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D95IHM1S0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D95BMP5N0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D98IPT2Y5",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "D98XET2S0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "I95CAQ6N0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
-  "model": "I94CAQ6N0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "FRANKE",
   "model": "FSMO 605 / FSMO 805 / FSMO 905",
   "ine": [],
@@ -1446,16 +1376,18 @@
  {
   "kategoria": "digestore",
   "znacka": "NEFF",
-  "model": "D65IEE1S0B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "NEFF",
   "model": "D95DAP8N0B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/D95DAP8N0B.pdf"
+    ],
+    "dotaz": "D95DAP8N0B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -4962,6 +4894,14 @@
     ],
     "dotaz": "KGE36ALCA",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36ALCA.pdf"
+    ],
+    "dotaz": "KGE36ALCA",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4973,6 +4913,14 @@
   "hladane": [
    {
     "kedy": "2026-12-17",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36AWCA.pdf"
+    ],
+    "dotaz": "KGE36AWCA",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36AWCA.pdf"
     ],
@@ -4994,6 +4942,14 @@
     ],
     "dotaz": "KGE39ALCA",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39ALCA.pdf"
+    ],
+    "dotaz": "KGE39ALCA",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -5005,6 +4961,14 @@
   "hladane": [
    {
     "kedy": "2026-12-17",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39AWCA.pdf"
+    ],
+    "dotaz": "KGE39AWCA",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39AWCA.pdf"
     ],
@@ -5026,6 +4990,14 @@
     ],
     "dotaz": "KGE49AICA",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AICA.pdf"
+    ],
+    "dotaz": "KGE49AICA",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -5037,6 +5009,14 @@
   "hladane": [
    {
     "kedy": "2026-12-17",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf"
+    ],
+    "dotaz": "KGE49AWCA",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf"
     ],
@@ -5837,6 +5817,14 @@
     ],
     "dotaz": "PBH6B5K60",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PBH6B5K60.pdf"
+    ],
+    "dotaz": "PBH6B5K60",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -5848,6 +5836,14 @@
   "hladane": [
    {
     "kedy": "2026-12-17",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/POH6B6B10.pdf"
+    ],
+    "dotaz": "POH6B6B10",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/POH6B6B10.pdf"
     ],
@@ -8488,6 +8484,14 @@
     ],
     "dotaz": "PIE61RBB5E",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61RBB5E.pdf"
+    ],
+    "dotaz": "PIE61RBB5E",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -8499,6 +8503,14 @@
   "hladane": [
    {
     "kedy": "2026-12-17",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE61RBB5E.pdf"
+    ],
+    "dotaz": "PUE61RBB5E",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE61RBB5E.pdf"
     ],
@@ -9033,6 +9045,22 @@
      "https://media3.bosch-home.com/Documents/specsheet/de-DE/HBC24D553.pdf",
      "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
      "https://media3.bsh-group.com/Documents/specsheet/de-DE/HBC24D553.pdf"
+    ],
+    "dotaz": "HBC24D553",
+    "dovod": "výrobca list na oficiálnej adrese nemá"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/de-DE/HBC24D553.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/en-GB/HBC24D553.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/de-DE/HBC24D553.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/en-GB/HBC24D553.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/de-DE/HBC24D553.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/HBC24D553.pdf"
     ],
     "dotaz": "HBC24D553",
     "dovod": "výrobca list na oficiálnej adrese nemá"
@@ -11046,6 +11074,14 @@
     ],
     "dotaz": "HQG572EM3",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EM3.pdf"
+    ],
+    "dotaz": "HQG572EM3",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12406,6 +12442,14 @@
   "hladane": [
    {
     "kedy": "2026-12-17",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/FFL023MS2.pdf"
+    ],
+    "dotaz": "FFL023MS2",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/FFL023MS2.pdf"
     ],
@@ -14476,6 +14520,22 @@
      "https://media3.bosch-home.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
      "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
      "https://media3.bsh-group.com/Documents/specsheet/de-DE/WIW28542EU.pdf"
+    ],
+    "dotaz": "WIW28542EU",
+    "dovod": "výrobca list na oficiálnej adrese nemá"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/en-GB/WIW28542EU.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/en-GB/WIW28542EU.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/WIW28542EU.pdf"
     ],
     "dotaz": "WIW28542EU",
     "dovod": "výrobca list na oficiálnej adrese nemá"

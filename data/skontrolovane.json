@@ -228,7 +228,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KIV87NSE0.pdf"
  },
  "Bosch PBH6B5K60": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PBH6B5K60.pdf"
  },
  "Bosch PCQ7A5M90": {
@@ -280,7 +280,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PNP6B6B90.pdf"
  },
  "Bosch POH6B6B10": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/POH6B6B10.pdf"
  },
  "Bosch PRP6A6D70": {
@@ -364,7 +364,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HRG635BS1.pdf"
  },
  "Bosch HBC24D553": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": null
  },
  "Bosch HBG578ES7": {
@@ -564,7 +564,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/de-DE/WIW28443.pdf"
  },
  "Bosch WIW28542EU": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": null
  },
  "Bosch CTL7181B0": {
@@ -652,27 +652,27 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KFN96VPEA.pdf"
  },
  "Bosch KGE36ALCA": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36ALCA.pdf"
  },
  "Bosch KGE36AWCA": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36AWCA.pdf"
  },
  "Bosch KGE39ALCA": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39ALCA.pdf"
  },
  "Bosch KGE39AWCA": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39AWCA.pdf"
  },
  "Bosch KGE49AICA": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AICA.pdf"
  },
  "Bosch KGE49AWCA": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf"
  },
  "Bosch KGN362CAF": {
@@ -1388,7 +1388,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61ABB5E.pdf"
  },
  "Bosch PIE61RBB5E": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61RBB5E.pdf"
  },
  "Bosch PIE631HB1E": {
@@ -1440,7 +1440,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE611BB5E.pdf"
  },
  "Bosch PUE61RBB5E": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE61RBB5E.pdf"
  },
  "Bosch PUE64KBB5E": {
@@ -1524,7 +1524,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PXX875D67E.pdf"
  },
  "Bosch FFL023MS2": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/FFL023MS2.pdf"
  },
  "Bosch BEL554MB2": {
@@ -1840,7 +1840,7 @@
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EB4.pdf"
  },
  "Bosch HQG572EM3": {
-  "kedy": "2026-12-17",
+  "kedy": "2026-12-18",
   "zdroj": "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EM3.pdf"
  },
  "Bosch HRG532BB3": {
@@ -6934,5 +6934,53 @@
  "Teka RVI20046GBK": {
   "kedy": "2026-12-18",
   "zdroj": null
+ },
+ "Neff D83IDK1S0": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/de-DE/D83IDK1S0.pdf"
+ },
+ "Neff D65IFN1S0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D65IFN1S0B.pdf"
+ },
+ "Neff D64BHM1N0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D64BHM1N0B.pdf"
+ },
+ "Neff D94BHM1S5B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D94BHM1S5B.pdf"
+ },
+ "Neff D95IHM1S0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D95IHM1S0B.pdf"
+ },
+ "Neff D95BMP5N0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D95BMP5N0B.pdf"
+ },
+ "Neff D98IPT2Y5": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/de-DE/D98IPT2Y5.pdf"
+ },
+ "Neff D98XET2S0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D98XET2S0B.pdf"
+ },
+ "Neff I95CAQ6N0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/I95CAQ6N0B.pdf"
+ },
+ "Neff I94CAQ6N0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/I94CAQ6N0B.pdf"
+ },
+ "Neff D65IEE1S0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D65IEE1S0B.pdf"
+ },
+ "Neff D95DAP8N0B": {
+  "kedy": "2026-12-18",
+  "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/D95DAP8N0B.pdf"
  }
 }
