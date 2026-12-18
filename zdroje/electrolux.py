@@ -15,7 +15,7 @@ NENAJDENE = "Exa nenašla oficiálny návod výrobcu s týmto modelom"
 
 
 def chyba():
-    if not os.environ.get("EXA_API_KEY"):
+    if not os.environ.get("EXA_API_KEY") and not os.environ.get("EXA_ADRESY"):
         return "AEG a Electrolux potrebujú EXA_API_KEY v GitHub Secrets"
 
 
@@ -24,6 +24,10 @@ def modely(znacka, stiahni):
 
 
 def adresy_listov(znacka, model):
+    # Adresy vyhľadané vopred (napr. cez Exa v chate): {"MODEL": [url, ...]}
+    if os.environ.get("EXA_ADRESY"):
+        with open(os.environ["EXA_ADRESY"]) as f:
+            return [u for u in json.load(f).get(model, []) if u.split("/")[2] in DOMENY]
     ziadost = urllib.request.Request(
         "https://api.exa.ai/search",
         data=json.dumps({"query": f"{znacka} {model} user manual", "numResults": 10, "includeDomains": DOMENY}).encode(),

@@ -412,14 +412,15 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 40px;
+    padding: 12px;
     z-index: 50;
     cursor: zoom-out;
   }
   .lightbox[hidden]{ display: none; }
   .lightbox img{
-    max-width: min(90vw, 800px);
-    max-height: 86vh;
+    width: calc(100vw - 24px);
+    height: calc(100vh - 24px);
+    object-fit: contain;
     background: #fff;
     border-radius: 10px;
     box-shadow: 0 20px 60px -12px rgba(0,0,0,0.7);
@@ -1326,6 +1327,8 @@ body.edit .vd-add{display:block}
 
   window.TZK_DIG={data:DATA,card:cardHTML,hyd:hydrateDrawings,copy:(typeof copyCard==="function"?copyCard:null)};
   var lightbox = document.getElementById("lightbox");
+  // Lightbox patrí celej stránke, nielen view digestorov (inak sa v iných kategóriách neukáže).
+  document.body.appendChild(lightbox);
   var lightboxImg = document.getElementById("lightboxImg");
 
   function openDrawing(thumb){
