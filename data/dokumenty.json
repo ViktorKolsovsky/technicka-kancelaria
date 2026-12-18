@@ -33288,6 +33288,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-cbt625-2x-1-cbt625-2w-1-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/36901741-cbt625-2x-1",
+  "pridane": "2026-12-18",
+  "sha256": "9a94da051787d963cfb5f556b2a5b6c61d55cf609ebc9d057263744f016cd363",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CBT625/2X/1 / CBT625/2W/1",
+    "poradie": 1,
+    "zdroj": "https://www.candy-home.com/cs_CZ/products/36901741-cbt625-2x-1"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cdg6cbg-1.webp",
   "druh": "vykres",
   "stav": "overene",

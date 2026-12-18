@@ -32,7 +32,16 @@
   "znacka": "ELECTROLUX",
   "model": "LFG716X / LFG716R / LFG716W / YFG716R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/9fadfd31-a709-42e6-baea-cb6d77df8248/E4RM3Q/d8165161-951e-45e0-be04-7de2fb643d56/ORIGINAL/d8165161-951e-45e0-be04-7de2fb643d56.pdf"
+    ],
+    "dotaz": "LFG716X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -103,7 +112,16 @@
   "znacka": "ELECTROLUX",
   "model": "LFV626K / LFV436K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/412353d7-1f67-4a5f-b759-81ec60a78bd9/E4RM3Q/806e33a7-9b4d-435e-91e9-9e7c60942d35/ORIGINAL/806e33a7-9b4d-435e-91e9-9e7c60942d35.pdf"
+    ],
+    "dotaz": "LFV626K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1220,7 +1238,16 @@
   "znacka": "CANDY",
   "model": "CBT 625/2X / CBT 625/2W / CBT 625/2N",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CBT625/2X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1234,7 +1261,16 @@
   "znacka": "HOOVER",
   "model": "RHT 6300/2 LIN / RHT 6300/2 LRB / RHT 6300/2 LPN",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "RHT6300/2LIN",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1426,14 +1462,32 @@
   "znacka": "ELECTROLUX",
   "model": "EFB90460OX / EFB70460OX / EFF90462OX / EFF90462OW / EFF90462OK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/c006e1c5-d87f-4f13-b78b-4dc3331b47c3/E4RM3Q/80fd297d-4e57-4c95-be97-4085e24fa1f8/PDF/80fd297d-4e57-4c95-be97-4085e24fa1f8.pdf"
+    ],
+    "dotaz": "EFB90460OX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "EFB60463OX / EFB90463OX / EFF60563OX / EFF90563OX / EFL90563OX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/16f1459d-3cb2-4906-9c04-fe66a4d84739/E4RM3Q/b2ccb67e-4677-45fb-bb3d-e54efe66ad96/PDF/b2ccb67e-4677-45fb-bb3d-e54efe66ad96.pdf"
+    ],
+    "dotaz": "EFB60463OX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1447,7 +1501,14 @@
   "znacka": "ELECTROLUX",
   "model": "EFV60657OK / EFV90657OK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EFV60657OK",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1825,7 +1886,16 @@
   "znacka": "CANDY",
   "model": "CBT625/2W/1 / CBT625/2X/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901739-cbt625-2w-1"
+    ],
+    "dotaz": "CBT625/2W/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2149,13 +2219,6 @@
   "kategoria": "digestore",
   "znacka": "ELICA",
   "model": "BOX IN LX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "CANDY",
-  "model": "CBT625/2X/1 / CBT625/2W/1",
   "ine": [],
   "hladane": []
  },
@@ -5070,6 +5133,14 @@
     ],
     "dotaz": "CIO 225 EE/N",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901253-cio-225-ee-n"
+    ],
+    "dotaz": "CIO225EE/N",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -5085,6 +5156,14 @@
      "https://www.candy-home.com/cs_CZ/products/34901570-cfbd-2450-2eh"
     ],
     "dotaz": "CFBD 2450/2EH",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901570-cfbd-2450-2eh"
+    ],
+    "dotaz": "CFBD2450/2EH",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -11098,6 +11177,14 @@
     ],
     "dotaz": "CA6 NPL4K23EHBB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33704556-ca6-npl4k23ehbb"
+    ],
+    "dotaz": "CA6NPL4K23EHBB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -11113,6 +11200,14 @@
      "https://www.candy-home.com/cs_CZ/products/33900726-p-ci30bci642cbb"
     ],
     "dotaz": "P CI30BCI642CBB",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900726-p-ci30bci642cbb"
+    ],
+    "dotaz": "PCI30BCI642CBB",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -11130,6 +11225,14 @@
     ],
     "dotaz": "P CI30BCVW6BB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900725-p-ci30bcvw6bb"
+    ],
+    "dotaz": "PCI30BCVW6BB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -11145,6 +11248,14 @@
      "https://www.candy-home.com/cs_CZ/products/33900722-p-ci25xci642c-e"
     ],
     "dotaz": "P CI25XCI642C/E",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900722-p-ci25xci642c-e"
+    ],
+    "dotaz": "PCI25XCI642C/E",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -11162,6 +11273,14 @@
     ],
     "dotaz": "F CP605XL/ECH64C",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900720-f-cp605xl-ech64c"
+    ],
+    "dotaz": "FCP605XL/ECH64C",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -11178,6 +11297,14 @@
     ],
     "dotaz": "F CP602X/ECH64CC",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900713-f-cp602x-ech64cc"
+    ],
+    "dotaz": "FCP602X/ECH64CC",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -11193,6 +11320,14 @@
      "https://www.candy-home.com/cs_CZ/products/33900710-p-ci-27bch64ccb"
     ],
     "dotaz": "P CI 27BCH64CCB",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900710-p-ci-27bch64ccb"
+    ],
+    "dotaz": "PCI27BCH64CCB",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -12471,6 +12606,14 @@
     ],
     "dotaz": "CMW725GDB 011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400014-cmw725gdb-011"
+    ],
+    "dotaz": "CMW725GDB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12486,6 +12629,14 @@
      "https://www.candy-home.com/cs_CZ/products/37400015-cmw523sdb-011"
     ],
     "dotaz": "CMW523SDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400015-cmw523sdb-011"
+    ],
+    "dotaz": "CMW523SDB011",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -12503,6 +12654,14 @@
     ],
     "dotaz": "CMW723GDB 011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400016-cmw723gdb-011"
+    ],
+    "dotaz": "CMW723GDB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12518,6 +12677,14 @@
      "https://www.candy-home.com/cs_CZ/products/37400024-cmw323gds-011"
     ],
     "dotaz": "CMW323GDS 011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400024-cmw323gds-011"
+    ],
+    "dotaz": "CMW323GDS011",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -12535,6 +12702,14 @@
     ],
     "dotaz": "CMW320SMB 011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400010-cmw320smb-011"
+    ],
+    "dotaz": "CMW320SMB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12550,6 +12725,14 @@
      "https://www.candy-home.com/cs_CZ/products/37400013-cmw320smw-011"
     ],
     "dotaz": "CMW320SMW 011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400013-cmw320smw-011"
+    ],
+    "dotaz": "CMW320SMW011",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -12567,6 +12750,14 @@
     ],
     "dotaz": "CMW320SDB 011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400012-cmw320sdb-011"
+    ],
+    "dotaz": "CMW320SDB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12583,6 +12774,14 @@
     ],
     "dotaz": "CMW520SMB 011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400011-cmw520smb-011"
+    ],
+    "dotaz": "CMW520SMB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12598,6 +12797,14 @@
      "https://www.candy-home.com/cs_CZ/products/37400007-cmw520gdb-011"
     ],
     "dotaz": "CMW520GDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400007-cmw520gdb-011"
+    ],
+    "dotaz": "CMW520GDB011",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -14408,6 +14615,14 @@
     ],
     "dotaz": "CIP 3D9E0B",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/32901968-cip-3d9e0b"
+    ],
+    "dotaz": "CIP3D9E0B",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -14423,6 +14638,14 @@
      "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b"
     ],
     "dotaz": "CH 5B3F1B",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b"
+    ],
+    "dotaz": "CH5B3F1B",
     "dovod": "list nemá rozmerový výkres"
    }
   ]

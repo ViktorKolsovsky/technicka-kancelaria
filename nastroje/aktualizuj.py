@@ -204,8 +204,9 @@ def main():
                     continue
                 zname |= {norm(x) for x in [d["model"], *d["model"].split(" / ")]}
                 bez_vykresu = (k, d["brand"], d["model"]) in hladane
-                if v_kategorii(k) and " / " not in d["model"] and ((chce("udaje") and cita) or (chce("vykresy") and bez_vykresu)):
-                    praca.append((znacka, d["model"].replace(" ", ""), k, d))
+                zlozeny = " / " in d["model"]  # záznam pre viac modelov: hľadáme len výkres podľa prvého
+                if v_kategorii(k) and ((chce("udaje") and cita and not zlozeny) or (chce("vykresy") and bez_vykresu)):
+                    praca.append((znacka, d["model"].split(" / ")[0].replace(" ", ""), k, d))
         if chce("modely"):
             for model, k, _ in zdroj.modely(znacka, lambda u: stiahni(u, a.cache)):
                 if v_kategorii(k) and norm(model) not in zname:
@@ -246,7 +247,7 @@ def main():
             bez_vykresu = True
         else:
             bez_vykresu = kluc in hladane
-            if chce("udaje") and precitane and precitane[0] == k:
+            if chce("udaje") and precitane and precitane[0] == k and " / " not in d["model"]:
                 n, rozpory = dopln(d, precitane[1])
                 report["doplnene_parametre"] += n
                 if rozpory:
