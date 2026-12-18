@@ -1409,16 +1409,18 @@
  {
   "kategoria": "digestore",
   "znacka": "TEKA",
-  "model": "DBB 70 SS (40460420)",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "TEKA",
   "model": "DBB 90 HP (40460472)",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DBB90HP(40460472)",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1761,14 +1763,32 @@
   "znacka": "TEKA",
   "model": "DBB 60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/dbb-60_40460400/"
+    ],
+    "dotaz": "DBB60",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "TEKA",
   "model": "DBB 90",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/dbb-90_40460440/"
+    ],
+    "dotaz": "DBB90",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1982,21 +2002,32 @@
   "znacka": "TEKA",
   "model": "DOS 60.2 VNBS",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "TEKA",
-  "model": "DVN 67050 TTC BK",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DOS60.2VNBS",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "TEKA",
   "model": "GFL 57651 EOS BK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "GFL57651EOSBK",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2008,16 +2039,18 @@
  {
   "kategoria": "digestore",
   "znacka": "TEKA",
-  "model": "GFG2",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "TEKA",
   "model": "TL 6310",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/tl-6310_40474250/"
+    ],
+    "dotaz": "TL6310",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -4041,14 +4074,32 @@
   "znacka": "Teka",
   "model": "RBF 73351 FI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "RBF73351FI",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Teka",
   "model": "TKJ3 130",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "TKJ3130",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -6817,14 +6868,32 @@
   "znacka": "Teka",
   "model": "E/60.2 4G AI AL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "E/60.24GAIAL",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Teka",
   "model": "JZC 64322 ABC KB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "JZC64322ABCKB",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -9809,49 +9878,112 @@
   "znacka": "Teka",
   "model": "HBB 725",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HBB725",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HBE 615 ME",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HBE615ME",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HLB 840",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/hlb-840_41560070/"
+    ],
+    "dotaz": "HLB840",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HLB 85-G1 P BM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HLB85-G1PBM",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HLB 8510 P BK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HLB8510PBK",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HLB 880",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HLB880",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HRB 6300 VNBS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HRB6300VNBS",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -11951,7 +12083,16 @@
   "znacka": "Teka",
   "model": "MLS 820 BIS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "MLS820BIS",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -12934,51 +13075,82 @@
  {
   "kategoria": "mycky",
   "znacka": "Teka",
-  "model": "DFI 46950",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Teka",
-  "model": "DFI 74910",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Teka",
   "model": "DFI 74960",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DFI74960",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Teka",
   "model": "DW 455 S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW455S",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Teka",
   "model": "DW 605 S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW605S",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Teka",
   "model": "DW8 40 FI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW840FI",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Teka",
   "model": "DW8 55 FI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW855FI",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -13061,13 +13233,6 @@
   "kategoria": "mycky",
   "znacka": "Siguro",
   "model": "DW-B607S Profi Care",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Teka",
-  "model": "DFI 46700",
   "ine": [],
   "hladane": []
  },
@@ -14913,49 +15078,80 @@
   "znacka": "Teka",
   "model": "CLC 855 GM BX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMBX",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Teka",
   "model": "CLC 855 GM BK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMBK",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Teka",
   "model": "CLC 855 GM SM",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMSM",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Teka",
   "model": "CLC 855 GM ST",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMST",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Teka",
   "model": "CLC 85-G1 GM",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Teka",
-  "model": "CP 150 GS",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Teka",
-  "model": "VS 1520 GS",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC85-G1GM",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -15303,14 +15499,32 @@
   "znacka": "Teka",
   "model": "RVI 10024 GBK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/rvi-10024-gbk_113600009/"
+    ],
+    "dotaz": "RVI10024GBK",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Teka",
   "model": "RVI 20046 GBK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/rvi-20046-gbk_113600011/"
+    ],
+    "dotaz": "RVI20046GBK",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",

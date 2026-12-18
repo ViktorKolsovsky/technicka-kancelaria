@@ -40216,6 +40216,132 @@
   ]
  },
  {
+  "subor": "drawings/najdene/teka-cp-150-gs-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/cp-150-gs_111600003/",
+  "pridane": "2026-12-18",
+  "sha256": "9c16a57c836c6bb6cc31cbac6138920cd68348d282faaf384bd3cdc42daff4bf",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Teka",
+    "model": "CP 150 GS",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/cp-150-gs_111600003/"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Teka",
+    "model": "VS 1520 GS",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/vs-1520-gs_111600004/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-dbb-70-ss-40460420-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/dbb-70_40460420/",
+  "pridane": "2026-12-18",
+  "sha256": "555bad1519b19549863ac6af05ae04bbcf762ab14eb8f5c54801e176767bfa7f",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "TEKA",
+    "model": "DBB 70 SS (40460420)",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/dbb-70_40460420/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-dfi-46700-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/dfi-46700_114270009/",
+  "pridane": "2026-12-18",
+  "sha256": "e8d5dd71bc695813d2be822c3f5d5f32b99e71be0fed6082493bc96bd30d8497",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Teka",
+    "model": "DFI 46700",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/dfi-46700_114270009/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-dfi-46950-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/dfi-46950_114270001/",
+  "pridane": "2026-12-18",
+  "sha256": "8d728218a8b0cec5642e74f8b9098d055c166ca9ee0cd2568d0c01d6d1817da2",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Teka",
+    "model": "DFI 46950",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/dfi-46950_114270001/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-dfi-74910-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/dfi-74910_114300001/",
+  "pridane": "2026-12-18",
+  "sha256": "f71008eb471157c7f00ac5a36e454974d5b5dc712328724aee325cbfa7b89fe8",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Teka",
+    "model": "DFI 74910",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/dfi-74910_114300001/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-dvn-67050-ttc-bk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/dvn-67050-ttc-bk_112950010/",
+  "pridane": "2026-12-18",
+  "sha256": "05c85bd72f395b2413a5303afeac841db2e1bdc72bb99259b42dbbcbb2f46afc",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "TEKA",
+    "model": "DVN 67050 TTC BK",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/dvn-67050-ttc-bk_112950010/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-gfg2-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.teka.com/global/product/gfg-2_40446753/",
+  "pridane": "2026-12-18",
+  "sha256": "5c68de25d7deffba7c6f2da227eff7fec0bd2ec3d33ebcffc682390bb3c23d0f",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "TEKA",
+    "model": "GFG2",
+    "poradie": 1,
+    "zdroj": "https://www.teka.com/global/product/gfg-2_40446753/"
+   }
+  ]
+ },
+ {
   "subor": "drawings/nba5p531ab-2.webp",
   "druh": "vykres",
   "stav": "prevzate",
