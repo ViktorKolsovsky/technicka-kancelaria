@@ -39,28 +39,64 @@
   "znacka": "ELECTROLUX",
   "model": "LFG516X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/92740c3b-0241-4752-8cf9-6193b33bb8c2/E4RM3Q/bb13f61c-f733-4095-bb07-abadedcd9a73/ORIGINAL/bb13f61c-f733-4095-bb07-abadedcd9a73.pdf"
+    ],
+    "dotaz": "LFG516X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "CFG526R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/92740c3b-0241-4752-8cf9-6193b33bb8c2/E4RM3Q/bb13f61c-f733-4095-bb07-abadedcd9a73/ORIGINAL/bb13f61c-f733-4095-bb07-abadedcd9a73.pdf"
+    ],
+    "dotaz": "CFG526R",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP416X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/225077a7-9f5e-449a-9cb6-69369e86cd5e/E4RM3Q/cbd61abf-8fbf-4445-b413-592dd5157dd7/ORIGINAL/cbd61abf-8fbf-4445-b413-592dd5157dd7.pdf"
+    ],
+    "dotaz": "LFP416X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP536X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/91e4b556-4d53-4f3f-823f-595c9552dfe6/E4RM3Q/3f4d7e25-8d65-43a1-9b04-58b9851b4f11/PDF/3f4d7e25-8d65-43a1-9b04-58b9851b4f11.pdf"
+    ],
+    "dotaz": "LFP536X",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -74,273 +110,624 @@
   "znacka": "ELECTROLUX",
   "model": "LFV616K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
+    ],
+    "dotaz": "LFV616K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV619K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
+    ],
+    "dotaz": "LFV619K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV439K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/8fc9b079-965e-4b12-b74f-50364d415ea6/E4RM3Q/019bb39a-786c-45a7-b786-8d0af8fa92b3/ORIGINAL/019bb39a-786c-45a7-b786-8d0af8fa92b3.pdf"
+    ],
+    "dotaz": "LFV439K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT529X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d5fc9d73-a872-4cd2-be70-1e630b193231/E4RM3Q/61f7ebef-76e6-42b3-856f-7373782916b7/ORIGINAL/61f7ebef-76e6-42b3-856f-7373782916b7.pdf"
+    ],
+    "dotaz": "LFT529X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "KFIB19X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/7bdd750b-6682-4776-b78e-44e4d6076cfc/E4RM3Q/c61c589d-f89c-4201-a239-a90eed8bbc68/ORIGINAL/c61c589d-f89c-4201-a239-a90eed8bbc68.pdf"
+    ],
+    "dotaz": "KFIB19X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFG825K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/5694d1a5-1d1d-4ce3-865a-6d558074bc3e/E4RM3Q/250930YYOR/PDF/250930YYOR.pdf"
+    ],
+    "dotaz": "LFG825K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFG828K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/5694d1a5-1d1d-4ce3-865a-6d558074bc3e/E4RM3Q/250930YYOR/PDF/250930YYOR.pdf"
+    ],
+    "dotaz": "LFG828K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFG719X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/9fadfd31-a709-42e6-baea-cb6d77df8248/E4RM3Q/d8165161-951e-45e0-be04-7de2fb643d56/ORIGINAL/d8165161-951e-45e0-be04-7de2fb643d56.pdf"
+    ],
+    "dotaz": "LFG719X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP326FB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a3ca162f-6fb2-46a7-a473-3ac570872672/E4RM3Q/3a02e2ec-af4d-4164-92c3-aeaed3c86e94/ORIGINAL/3a02e2ec-af4d-4164-92c3-aeaed3c86e94.pdf"
+    ],
+    "dotaz": "LFP326FB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP326FW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a3ca162f-6fb2-46a7-a473-3ac570872672/E4RM3Q/3a02e2ec-af4d-4164-92c3-aeaed3c86e94/ORIGINAL/3a02e2ec-af4d-4164-92c3-aeaed3c86e94.pdf"
+    ],
+    "dotaz": "LFP326FW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP226S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/428daf48-ea83-420a-9d20-f53a4c3d1a4f/E4RM3Q/237dc651-4760-488b-bddf-61ffdab18efa/ORIGINAL/237dc651-4760-488b-bddf-61ffdab18efa.pdf"
+    ],
+    "dotaz": "LFP226S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP616X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/225077a7-9f5e-449a-9cb6-69369e86cd5e/E4RM3Q/cbd61abf-8fbf-4445-b413-592dd5157dd7/ORIGINAL/cbd61abf-8fbf-4445-b413-592dd5157dd7.pdf"
+    ],
+    "dotaz": "LFP616X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFP516K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d80668e9-8f26-43c3-806f-bbdf4269f9c1/E4RM3Q/250124KGX4/PDF/250124KGX4.pdf"
+    ],
+    "dotaz": "LFP516K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFU215X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/91e4b556-4d53-4f3f-823f-595c9552dfe6/E4RM3Q/3f4d7e25-8d65-43a1-9b04-58b9851b4f11/PDF/3f4d7e25-8d65-43a1-9b04-58b9851b4f11.pdf"
+    ],
+    "dotaz": "LFU215X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT426X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/5c95a2da-47ec-47d5-b73b-b2b22c519203/E4RM3Q/9cf77b0c-1b15-431f-b4b2-ec282744e8e7/ORIGINAL/9cf77b0c-1b15-431f-b4b2-ec282744e8e7.pdf"
+    ],
+    "dotaz": "LFT426X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT526X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d5fc9d73-a872-4cd2-be70-1e630b193231/E4RM3Q/61f7ebef-76e6-42b3-856f-7373782916b7/ORIGINAL/61f7ebef-76e6-42b3-856f-7373782916b7.pdf"
+    ],
+    "dotaz": "LFT526X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT829X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ba25d252-f449-4c6a-a56f-eddf2f3ad28f/E4RM3Q/2411207HIW/PDF/2411207HIW.pdf"
+    ],
+    "dotaz": "LFT829X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "EFC226R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/23d71bc1-045d-47f5-bc5f-63afc1b1b016/E4RM3Q/c15cfe13-c3e0-47a5-89f0-8d099d684750/ORIGINAL/c15cfe13-c3e0-47a5-89f0-8d099d684750.pdf"
+    ],
+    "dotaz": "EFC226R",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "EFC226V",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/23d71bc1-045d-47f5-bc5f-63afc1b1b016/E4RM3Q/c15cfe13-c3e0-47a5-89f0-8d099d684750/ORIGINAL/c15cfe13-c3e0-47a5-89f0-8d099d684750.pdf"
+    ],
+    "dotaz": "EFC226V",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV216K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/711a3392-d200-42f9-ba14-74304d0b71cf/E4RM3Q/251029TSBX/PDF/251029TSBX.pdf"
+    ],
+    "dotaz": "LFV216K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV416K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
+    ],
+    "dotaz": "LFV416K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV419K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
+    ],
+    "dotaz": "LFV419K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV629K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/412353d7-1f67-4a5f-b759-81ec60a78bd9/E4RM3Q/806e33a7-9b4d-435e-91e9-9e7c60942d35/ORIGINAL/806e33a7-9b4d-435e-91e9-9e7c60942d35.pdf"
+    ],
+    "dotaz": "LFV629K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFK819K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2d16efa9-cc90-4368-8253-329b98cad858/E4RM3Q/241120RCII/PDF/241120RCII.pdf"
+    ],
+    "dotaz": "LFK819K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT816K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ba25d252-f449-4c6a-a56f-eddf2f3ad28f/E4RM3Q/2411207HIW/PDF/2411207HIW.pdf"
+    ],
+    "dotaz": "LFT816K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT826X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ba25d252-f449-4c6a-a56f-eddf2f3ad28f/E4RM3Q/2411207HIW/PDF/2411207HIW.pdf"
+    ],
+    "dotaz": "LFT826X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFC516X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/0f391325-5cb5-4037-9295-b69970a33c1c/E4RM3Q/251219C6LO/PDF/251219C6LO.pdf"
+    ],
+    "dotaz": "LFC516X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFC519X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/0f391325-5cb5-4037-9295-b69970a33c1c/E4RM3Q/251219C6LO/PDF/251219C6LO.pdf"
+    ],
+    "dotaz": "LFC519X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV316K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/73de23d8-cbe8-4c0b-9da5-a11c0432da7e/E4RM3Q/aec665c5-b841-415b-812e-62f64031c9ae/ORIGINAL/aec665c5-b841-415b-812e-62f64031c9ae.pdf"
+    ],
+    "dotaz": "LFV316K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV326K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/38be0181-3f2d-494f-905f-539570269469/E4RM3Q/250124GIBQ/PDF/250124GIBQ.pdf"
+    ],
+    "dotaz": "LFV326K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV326W",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/38be0181-3f2d-494f-905f-539570269469/E4RM3Q/250124GIBQ/PDF/250124GIBQ.pdf"
+    ],
+    "dotaz": "LFV326W",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV619R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
+    ],
+    "dotaz": "LFV619R",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV619Z",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
+    ],
+    "dotaz": "LFV619Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV446K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dae17ac1-ed7f-4570-a078-b42d8f7aa3c0/E4RM3Q/260108DOMF/PDF/260108DOMF.pdf"
+    ],
+    "dotaz": "LFV446K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV449K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dae17ac1-ed7f-4570-a078-b42d8f7aa3c0/E4RM3Q/260108DOMF/PDF/260108DOMF.pdf"
+    ],
+    "dotaz": "LFV449K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV636K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dae17ac1-ed7f-4570-a078-b42d8f7aa3c0/E4RM3Q/260108DOMF/PDF/260108DOMF.pdf"
+    ],
+    "dotaz": "LFV636K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFV639K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dae17ac1-ed7f-4570-a078-b42d8f7aa3c0/E4RM3Q/260108DOMF/PDF/260108DOMF.pdf"
+    ],
+    "dotaz": "LFV639K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "KFV829K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/48667b75-fa77-4318-bf4d-833a48c59907/E4RM3Q/260109WW4W/PDF/260109WW4W.pdf"
+    ],
+    "dotaz": "KFV829K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "KFV829Z",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/48667b75-fa77-4318-bf4d-833a48c59907/E4RM3Q/260109WW4W/PDF/260109WW4W.pdf"
+    ],
+    "dotaz": "KFV829Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -557,14 +944,32 @@
   "znacka": "ELECTROLUX",
   "model": "LFT766X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/faf53c5a-a51c-4a97-95be-4b5b645f0a26/E4RM3Q/f6c0d285-ca98-4b59-be91-e18fcb7ccc2a/ORIGINAL/f6c0d285-ca98-4b59-be91-e18fcb7ccc2a.pdf"
+    ],
+    "dotaz": "LFT766X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "EFF60560OX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/16f1459d-3cb2-4906-9c04-fe66a4d84739/E4RM3Q/b2ccb67e-4677-45fb-bb3d-e54efe66ad96/PDF/b2ccb67e-4677-45fb-bb3d-e54efe66ad96.pdf"
+    ],
+    "dotaz": "EFF60560OX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1134,7 +1539,16 @@
   "znacka": "ELECTROLUX",
   "model": "EFB60460OX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/c006e1c5-d87f-4f13-b78b-4dc3331b47c3/E4RM3Q/80fd297d-4e57-4c95-be97-4085e24fa1f8/PDF/80fd297d-4e57-4c95-be97-4085e24fa1f8.pdf"
+    ],
+    "dotaz": "EFB60460OX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1169,7 +1583,16 @@
   "znacka": "ELECTROLUX",
   "model": "LFT819K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ba25d252-f449-4c6a-a56f-eddf2f3ad28f/E4RM3Q/2411207HIW/PDF/2411207HIW.pdf"
+    ],
+    "dotaz": "LFT819K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2269,14 +2692,30 @@
   "znacka": "Electrolux",
   "model": "KCC83443",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/1279e96e-4047-4bc5-b6f4-247b5417827c/E4RM3Q/00ab360d-07d6-4704-9b9b-e0e60c9174d3/ORIGINAL/00ab360d-07d6-4704-9b9b-e0e60c9174d3.pdf"
+    ],
+    "dotaz": "KCC83443",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
   "model": "NCT64B00CB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "NCT64B00CB",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2453,7 +2892,14 @@
   "znacka": "Electrolux",
   "model": "NCP84C01AZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "NCP84C01AZ",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2689,53 +3135,62 @@
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
-  "model": "KCC85493CK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Electrolux",
-  "model": "KCC86413CZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Electrolux",
   "model": "ECC63410CB",
   "ine": [
    "navod"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/e249a9f1-9cd7-4892-97eb-9b68e71e9776/E4RM3Q/260205TTLQ/PDF/260205TTLQ.pdf"
+    ],
+    "dotaz": "ECC63410CB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
   "model": "ECC63410CT",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Electrolux",
-  "model": "ECC83410CK",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ECC63410CT",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
   "model": "KCC83410CT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KCC83410CT",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Electrolux",
   "model": "ECC8344",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ECC8344",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -3087,23 +3542,32 @@
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
-  "model": "ENA7TE75S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
   "model": "LNS5LE18S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LNS5LE18S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LNT5ME32U1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4cd3f5d3-5486-431f-9dc2-7830ba365fa3/E4RM3Q/fb206874-cb00-4715-8f74-5859965ee261/ORIGINAL/fb206874-cb00-4715-8f74-5859965ee261.pdf"
+    ],
+    "dotaz": "LNT5ME32U1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3470,21 +3934,7 @@
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
-  "model": "ENA7CE18S1",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
   "model": "ENN2800AJW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ENT7MD36X",
   "ine": [],
   "hladane": []
  },
@@ -3694,16 +4144,20 @@
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
-  "model": "ENA6LE18S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
   "model": "ENG8MC19S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/87ea8410-d12a-431a-b821-b67aacc7351e/2602123TAG-pdf.pdf",
+     "https://api.electrolux-medialibrary.com/asset/26c8bfe6-48e1-4a33-b578-5f2a824b7188/E4RM3Q/17cb36b1-2c52-4ce7-843c-5eb172dcba5c/ORIGINAL/17cb36b1-2c52-4ce7-843c-5eb172dcba5c.pdf",
+     "https://api.electrolux-medialibrary.com/asset/552d0c5d-ce08-4ceb-9536-ecdd94c99343/E4RM3Q/485e4918-1357-4515-9216-97fb90960b65/ORIGINAL/485e4918-1357-4515-9216-97fb90960b65.pdf"
+    ],
+    "dotaz": "ENG8MC19S",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3731,21 +4185,46 @@
   "znacka": "Electrolux",
   "model": "LRT6ME36U0",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/b5232522-8830-4f5e-b575-ce0f08853d1c/261021MFNP-pdf.pdf"
+    ],
+    "dotaz": "LRT6ME36U0",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LRT6PE36W0",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LRT6PE36W0",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "KBW6H",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2cac2594-45cd-4528-95b0-1a4826107db1/E4RM3Q/241116E9ZM/PDF/241116E9ZM.pdf"
+    ],
+    "dotaz": "KBW6H",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3785,14 +4264,30 @@
   "znacka": "Electrolux",
   "model": "LXB1SE11W0",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/96d87001-b930-4980-9080-d59ae75bc4bf/E4RM3Q/fc48df6f-1449-4388-8028-b0f3ba61ca65/ORIGINAL/fc48df6f-1449-4388-8028-b0f3ba61ca65.pdf"
+    ],
+    "dotaz": "LXB1SE11W0",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LXB1AE13W0",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LXB1AE13W0",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3813,128 +4308,180 @@
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
-  "model": "ENA7NE18S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
   "model": "ENA7CD19S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ENA7CD19S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LNT7ME36K2",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "EWS4052B5B",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/8395334d-beb7-4150-8eee-f87dc4b5ec50/E4RM3Q/5047f1c1-098d-47b8-b2d7-bf5e38106dce/ORIGINAL/5047f1c1-098d-47b8-b2d7-bf5e38106dce.pdf"
+    ],
+    "dotaz": "LNT7ME36K2",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "KBW6X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2cac2594-45cd-4528-95b0-1a4826107db1/E4RM3Q/241116E9ZM/PDF/241116E9ZM.pdf"
+    ],
+    "dotaz": "KBW6X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "ENS3SE18S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ERA7DE18S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/60db847f-5dea-4549-b852-4ae2af43be9a/E4RM3Q/250829HHCV/PDF/250829HHCV.pdf"
+    ],
+    "dotaz": "ENS3SE18S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "KRA7DE18S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KRA7DE18S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LFA7SE12S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LFA7SE12S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LFS3SE82R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LFS3SE82R",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LFS5SE88S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "LNA6LD18S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LFS5SE88S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LNA6LE14S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "LNA6LE18S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LNA6LE14S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LRA7SE12S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "LRS5SE88S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/4fdabcff-47f1-43fe-92da-b87a8f297603/260609PBML-pdf.pdf"
+    ],
+    "dotaz": "LRA7SE12S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LXS3SE82R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LXS3SE82R",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LYL3LE82R",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ea3f0fd1-7e60-498b-b228-b82cd2df20a6/E4RM3Q/260116YFZG/PDF/260116YFZG.pdf"
+    ],
+    "dotaz": "LYL3LE82R",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4006,13 +4553,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ENZ9MC18S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "AEG",
   "model": "TC7CS181ES",
   "ine": [],
@@ -4032,28 +4572,42 @@
   "znacka": "Electrolux",
   "model": "LNA7CE18S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ENA7CD18S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LNA7CE18S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "ENA7CE19S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ENA7CE19S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "ELT9VE52U0",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ELT9VE52U0",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4067,7 +4621,14 @@
   "znacka": "Electrolux",
   "model": "EWS4020B5B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EWS4020B5B",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4104,35 +4665,46 @@
   "znacka": "Electrolux",
   "model": "LNC7ME32X3",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ENG8CD18S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2d24df0a-9709-4190-ae3a-e530a29c959f/E4RM3Q/90f0599c-a988-443a-b431-e5a9dfd50e2d/ORIGINAL/90f0599c-a988-443a-b431-e5a9dfd50e2d.pdf"
+    ],
+    "dotaz": "LNC7ME32X3",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "ENG8MD18S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ENG8TD75S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ENG8MD18S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LNT6ME46X3",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/7c804ed0-4e63-44ff-b722-ef4b1fa04ff4/b6b96889-a218-4bc3-bbb1-44620eb8b92b-pdf.pdf"
+    ],
+    "dotaz": "LNT6ME46X3",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -5738,7 +6310,16 @@
   "znacka": "Electrolux",
   "model": "EGH6343ROR",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/24d63576-4a4a-4153-ab90-02beb315aa30/E4RM3Q/e3447b4d-4834-48c4-8399-06434c65b07e/ORIGINAL/e3447b4d-4834-48c4-8399-06434c65b07e.pdf"
+    ],
+    "dotaz": "EGH6343ROR",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -5752,77 +6333,138 @@
   "znacka": "Electrolux",
   "model": "EHF16240XK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EHF6343FOK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EHF6547FXK",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/572d3df8-3faa-4210-abc8-ee5edc35a4f5/662322f0-60e5-457a-b1f2-c8efe23c7a08-pdf.pdf"
+    ],
+    "dotaz": "EHF16240XK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIT60443X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/482d88a9-17d4-44f5-ba2f-b2325aa331f4/E4RM3Q/74823641-fa20-4eea-92e0-dff8eedc45b7/ORIGINAL/74823641-fa20-4eea-92e0-dff8eedc45b7.pdf"
+    ],
+    "dotaz": "EIT60443X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV634",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4a38edb1-8f2f-46c8-ba88-a1eb8d26a1d6/E4RM3Q/495fbb8e-9c3e-4ad0-a6fb-2f8d215b3a22/PDF/495fbb8e-9c3e-4ad0-a6fb-2f8d215b3a22.pdf"
+    ],
+    "dotaz": "EIV634",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGG6426K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/575f662d-88b7-4162-9b68-843ab248de2b/E4RM3Q/e75bd44d-6fec-4baf-a575-011694d2a489/ORIGINAL/e75bd44d-6fec-4baf-a575-011694d2a489.pdf"
+    ],
+    "dotaz": "KGG6426K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGG753753K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KGG753753K",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGS6404SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/7f196a64-51c4-453f-993e-379ff48ce30a/E4RM3Q/a1e33120-b1af-4942-bf88-b9a714fd53d7/ORIGINAL/a1e33120-b1af-4942-bf88-b9a714fd53d7.pdf"
+    ],
+    "dotaz": "KGS6404SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGS6426SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KGS6426SX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KIV634I",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KIV634I",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "LIB60420CK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/492c0f9a-ca2a-48e4-8593-a08d526d0a7a/E4RM3Q/197316a6-c2d7-4bd5-ab48-484ca72e5e71/ORIGINAL/197316a6-c2d7-4bd5-ab48-484ca72e5e71.pdf"
+    ],
+    "dotaz": "LIB60420CK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6524,13 +7166,6 @@
  },
  {
   "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "LIR60430",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
   "znacka": "Fagor",
   "model": "3CFI-4BGLSTA",
   "ine": [],
@@ -6724,35 +7359,79 @@
   "znacka": "Electrolux",
   "model": "EIS82453IZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/6d603ab9-1be3-486c-989a-00fac4a81591/E4RM3Q/3bf2d6c8-6663-4470-9f61-f396ac0fda88/ORIGINAL/3bf2d6c8-6663-4470-9f61-f396ac0fda88.pdf"
+    ],
+    "dotaz": "EIS82453IZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV83553I",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a66740c5-2100-4d58-9a65-6a42d6eb185c/E4RM3Q/59bf3771-f454-4aa2-b71f-85867a578006/PDF/59bf3771-f454-4aa2-b71f-85867a578006.pdf",
+     "https://api.electrolux-medialibrary.com/asset/e1c8277a-44ca-4bf9-8bc6-fb59277bc93a/E4RM3Q/89ead52d-5464-4535-b5be-9f28b2917b56/PDF/89ead52d-5464-4535-b5be-9f28b2917b56.pdf"
+    ],
+    "dotaz": "EIV83553I",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "LIL61434C",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/436fe25a-d937-4f91-b146-acde3b456495/E4RM3Q/ff3e7407-2af5-4ea8-bab0-75f5d1b9cdf2/PDF/ff3e7407-2af5-4ea8-bab0-75f5d1b9cdf2.pdf"
+    ],
+    "dotaz": "LIL61434C",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIT60433CL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2e3b72fa-175b-484c-8620-eb37efe5f94d/E4RM3Q/250226GALK/PDF/250226GALK.pdf"
+    ],
+    "dotaz": "EIT60433CL",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "LIT30230CL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LIT30230CL",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6782,28 +7461,62 @@
   "znacka": "Electrolux",
   "model": "LIB60420CL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LIB60420CL",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGS6436K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/83fad686-e4b9-426f-b157-b8488d15ca52/E4RM3Q/2504173YPY/PDF/2504173YPY.pdf"
+    ],
+    "dotaz": "KGS6436K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KIS67453IZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/12674a23-3856-455a-8729-33c32f7bae5f/E4RM3Q/251030VL35/PDF/251030VL35.pdf"
+    ],
+    "dotaz": "KIS67453IZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KIV63449IT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2af07abe-41aa-47f5-b00b-3f48c451dcfb/E4RM3Q/2601168BPQ/PDF/2601168BPQ.pdf"
+    ],
+    "dotaz": "KIV63449IT",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6855,17 +7568,42 @@
  },
  {
   "kategoria": "varne-desky",
+  "znacka": "AEG",
+  "model": "ORO64A07FB",
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
+ },
+ {
+  "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGG643723L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/469f31e4-0961-4371-802c-dcbfb1cc6685/E4RM3Q/251014DXDB/PDF/251014DXDB.pdf"
+    ],
+    "dotaz": "KGG643723L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGG753723L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KGG753723L",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6902,7 +7640,16 @@
   "znacka": "Electrolux",
   "model": "LIV63431BK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a83ce7e7-5051-4282-a189-ff88246ac5c7/E4RM3Q/060d89a1-fedb-4c39-85e1-0c609ab81017/ORIGINAL/060d89a1-fedb-4c39-85e1-0c609ab81017.pdf"
+    ],
+    "dotaz": "LIV63431BK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6923,79 +7670,82 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
-  "model": "EHF6342XOK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
   "model": "EHF6346XOK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "CIR60430CB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/0c4f7a1b-ddee-4897-a19c-b0e834c22a72/E4RM3Q/a20495b4-0550-4718-9333-2f48aee3a304/ORIGINAL/a20495b4-0550-4718-9333-2f48aee3a304.pdf"
+    ],
+    "dotaz": "EHF6346XOK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIT61443B",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KIR60433",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/3409cfde-e51e-4742-bd9f-e70e1d40f8df/E4RM3Q/240606ZE1J/PDF/240606ZE1J.pdf"
+    ],
+    "dotaz": "EIT61443B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV835",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a66740c5-2100-4d58-9a65-6a42d6eb185c/E4RM3Q/59bf3771-f454-4aa2-b71f-85867a578006/PDF/59bf3771-f454-4aa2-b71f-85867a578006.pdf"
+    ],
+    "dotaz": "EIV835",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV84550",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIS77453",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/e54b41f2-ead9-4bb3-a056-314f693e6614/E4RM3Q/0c9bd8fd-4954-4b0e-83d2-ff78a786cae3/ORIGINAL/0c9bd8fd-4954-4b0e-83d2-ff78a786cae3.pdf"
+    ],
+    "dotaz": "EIV84550",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "CIS62450",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIS62453IZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KIV83443CT",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a59a882e-160b-48db-b14d-5d3bca1ccf51/E4RM3Q/02c26c63-6480-4d94-a187-91c10e3f103b/ORIGINAL/02c26c63-6480-4d94-a187-91c10e3f103b.pdf"
+    ],
+    "dotaz": "CIS62450",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -7018,7 +7768,14 @@
   "znacka": "Electrolux",
   "model": "EIV63440BW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EIV63440BW",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -7089,76 +7846,102 @@
   "znacka": "Electrolux",
   "model": "KGG75362K",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ed380e4d-9b6a-4ace-a86c-c41b4de87acc/E4RM3Q/151a5d3b-8c02-4886-bc6d-846e095e8aff/ORIGINAL/151a5d3b-8c02-4886-bc6d-846e095e8aff.pdf"
+    ],
+    "dotaz": "KGG75362K",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EGH6343RON",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/24d63576-4a4a-4153-ab90-02beb315aa30/E4RM3Q/e3447b4d-4834-48c4-8399-06434c65b07e/ORIGINAL/e3447b4d-4834-48c4-8399-06434c65b07e.pdf"
+    ],
+    "dotaz": "EGH6343RON",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGG643753K",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KGG64362W",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KGS64362XX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "LHR3233CK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EHF46547XK",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KGG643753K",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EGT6242NVK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/1bb3af26-0a47-4888-a019-0f41899a7236/E4RM3Q/093b9d91-ef03-4f90-947b-f43735dbbc21/ORIGINAL/093b9d91-ef03-4f90-947b-f43735dbbc21.pdf"
+    ],
+    "dotaz": "EGT6242NVK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV63440BS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/96bb8b7b-1388-4107-833c-9a10974d6471/E4RM3Q/de659172-ee1f-4bec-8b34-d2d04f94ccff/ORIGINAL/de659172-ee1f-4bec-8b34-d2d04f94ccff.pdf"
+    ],
+    "dotaz": "EIV63440BS",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGS6424SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a8aca564-497b-48ee-8c8d-e28d783427c2/E4RM3Q/dfbdbf74-b81e-46c2-90b1-7741e86aea4f/ORIGINAL/dfbdbf74-b81e-46c2-90b1-7741e86aea4f.pdf"
+    ],
+    "dotaz": "KGS6424SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIS67453",
-  "ine": [],
+  "znacka": "AEG",
+  "model": "TO64RA07CB",
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -7166,84 +7949,111 @@
   "znacka": "Electrolux",
   "model": "EIS82453",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/5af00478-1b5e-494b-86d8-6eb638a98f67/E4RM3Q/250722OD8V/PDF/250722OD8V.pdf",
+     "https://api.electrolux-medialibrary.com/asset/6d603ab9-1be3-486c-989a-00fac4a81591/E4RM3Q/3bf2d6c8-6663-4470-9f61-f396ac0fda88/ORIGINAL/3bf2d6c8-6663-4470-9f61-f396ac0fda88.pdf"
+    ],
+    "dotaz": "EIS82453",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EGE6172NOK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIV73440IZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIV64453",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a1baa540-4ef8-4b77-a9d6-77b0a3b47698/E4RM3Q/6292990d-3c35-4fd3-b6a4-9e28a49012ba/ORIGINAL/6292990d-3c35-4fd3-b6a4-9e28a49012ba.pdf"
+    ],
+    "dotaz": "EGE6172NOK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV9467",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4fe92b25-6c69-4108-b20c-c9708c81557d/E4RM3Q/a622c5c7-a502-44c8-af5e-338fdd5a17b2/ORIGINAL/a622c5c7-a502-44c8-af5e-338fdd5a17b2.pdf"
+    ],
+    "dotaz": "EIV9467",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIV8457",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/94ac4312-c229-4465-b028-5d371d417fef/E4RM3Q/58e3da41-ae95-41d2-8d12-c9b29d8e2953/ORIGINAL/58e3da41-ae95-41d2-8d12-c9b29d8e2953.pdf"
+    ],
+    "dotaz": "EIV8457",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KIV84550I",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIS67483",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIS87583",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KIV84550I",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIS87553IZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/e8eb9dc1-6d8a-44f3-9088-ec09c29ec6d2/E4RM3Q/633c8436-7366-48d3-8834-3ccd56101641/ORIGINAL/633c8436-7366-48d3-8834-3ccd56101641.pdf"
+    ],
+    "dotaz": "EIS87553IZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "EIS6149",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EIS8959",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/90c73be1-a5d1-4441-a26a-becf6c54aed4/E4RM3Q/250430YESB/PDF/250430YESB.pdf"
+    ],
+    "dotaz": "EIS6149",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -7292,13 +8102,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "LIT30230C",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -8052,16 +8855,16 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "COE7P31X2",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "EOF3H40TH2",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EOF3H40TH2",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -8384,13 +9187,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "EOB3400BOR",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "EOB43410OX",
   "ine": [],
   "hladane": []
@@ -8400,28 +9196,32 @@
   "znacka": "Electrolux",
   "model": "EOB7S31V",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOD6C77WZ",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/83f27a7f-3b37-4648-9a5a-eba1977914f8/E4RM3Q/2638442c-0158-42e8-91d0-fb801ca40069/ORIGINAL/2638442c-0158-42e8-91d0-fb801ca40069.pdf"
+    ],
+    "dotaz": "EOB7S31V",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOAAS31CX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "LOE8F38S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/880fab38-acc8-4393-9c17-1e4ce5291369/E4RM3Q/c468c513-032a-4f8e-845e-f7e574513151/ORIGINAL/c468c513-032a-4f8e-845e-f7e574513151.pdf"
+    ],
+    "dotaz": "KOAAS31CX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -9201,35 +10001,7 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "LOX8P87WZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KODEF75X2",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KODEH70X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "EOD7C36H",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOE7P86E",
   "ine": [],
   "hladane": []
  },
@@ -9250,13 +10022,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "KOECP87E",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "KVLCE06GE",
   "ine": [],
   "hladane": []
@@ -9265,13 +10030,6 @@
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "LOD7C36Z",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "LVK7E06GZ",
   "ine": [],
   "hladane": []
  },
@@ -9292,58 +10050,48 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "EOF3H00BX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOFCH36H",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOFCP86H",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "KVLAE2DGT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KVLAE2DGT",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "EOF6P76BZ",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOF6P76BX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/6cdffc8b-5df8-4f0b-9c5a-e67a0f7fc446/260708KVDZ-pdf.pdf"
+    ],
+    "dotaz": "EOF6P76BZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "EOF3H50BK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOFGH70TK",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/5a0ebb76-f88c-4069-90ae-ec93bf341c7c/E4RM3Q/ebaad966-1451-4f76-b27c-e38477780e5b/ORIGINAL/ebaad966-1451-4f76-b27c-e38477780e5b.pdf"
+    ],
+    "dotaz": "EOF3H50BK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -9364,107 +10112,80 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "EOA5220FOR",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOA5220FOV",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOC6H76X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "EOF3F50TX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EOF3F50TX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOD5F70BX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dbbb3a32-96c9-4cc3-841a-9056bdd5023e/E4RM3Q/240514OHDJ/PDF/240514OHDJ.pdf"
+    ],
+    "dotaz": "KOD5F70BX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KODEF70BZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dbbb3a32-96c9-4cc3-841a-9056bdd5023e/E4RM3Q/240514OHDJ/PDF/240514OHDJ.pdf"
+    ],
+    "dotaz": "KODEF70BZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOFDP46BK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOFGH70TX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOF3H40X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOF3H70V",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOF3H70X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOF4P56X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KODDP77WX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOD6P77WX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/55abdb8d-d1e8-4ea7-a0ac-ad24c40d0fbf/E4RM3Q/68de64f0-da83-4ae8-80a7-4532956517bd/ORIGINAL/68de64f0-da83-4ae8-80a7-4532956517bd.pdf"
+    ],
+    "dotaz": "KOFDP46BK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KVLBE09X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/72b8aa2c-da34-460d-99a9-490549f07080/E4RM3Q/260425ENJH/PDF/260425ENJH.pdf"
+    ],
+    "dotaz": "KVLBE09X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -9485,168 +10206,180 @@
   "znacka": "Electrolux",
   "model": "LVM6E46Z",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KODEH10H",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/49f5297b-797b-4484-9a76-810f41fb1379/E4RM3Q/250313ALWH/PDF/250313ALWH.pdf"
+    ],
+    "dotaz": "LVM6E46Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOEBP39H",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOFBH39H",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KOEBP39H",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KVM9E2XT",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "LOC8H39X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "LOE8F38X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "LOE8P39X",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/68c9dd9f-58ca-4453-a1fc-c4e80f4d4181/E4RM3Q/25040418YR/PDF/25040418YR.pdf"
+    ],
+    "dotaz": "KVM9E2XT",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "LVM9E2XZ",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/68c9dd9f-58ca-4453-a1fc-c4e80f4d4181/E4RM3Q/25040418YR/PDF/25040418YR.pdf"
+    ],
+    "dotaz": "LVM9E2XZ",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KVLBE09H",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/72b8aa2c-da34-460d-99a9-490549f07080/E4RM3Q/260425ENJH/PDF/260425ENJH.pdf"
+    ],
+    "dotaz": "KVLBE09H",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "LVL8E09Z",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/72b8aa2c-da34-460d-99a9-490549f07080/E4RM3Q/260425ENJH/PDF/260425ENJH.pdf"
+    ],
+    "dotaz": "LVL8E09Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOBBS39WX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOAAS3DCT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOC6P77H",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOEBP39Z",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KOBBS39WX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "EOB8S39H",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/fa782f85-0b39-4bd6-867a-dd1d77451c1e/E4RM3Q/6189000b-9feb-4397-9a89-657e2e3eddb3/ORIGINAL/6189000b-9feb-4397-9a89-657e2e3eddb3.pdf"
+    ],
+    "dotaz": "EOB8S39H",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOCBP39WX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOCBP39H",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOEBP39WZ",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOEBP39WX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KOCBP39WX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOBAS3ST",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KOBAS3ST",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KVLAE2ST",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOE9P3XT",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KVLAE2ST",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "KOAAS3ST",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KOAAS3ST",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -9658,58 +10391,30 @@
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
-  "model": "KOBAS3XH",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOBAS3XT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOBBS38Z",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOCAP3XT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
   "model": "KOEAP3ST",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOEAP3XT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "LOB8S38V",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KOEAP3ST",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "EOB8S39WX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EOB8S39WX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -10219,13 +10924,6 @@
   "kategoria": "trouby",
   "znacka": "Mican",
   "model": "BOAHSD65",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "KOCAP3XH",
   "ine": [],
   "hladane": []
  },
@@ -10917,56 +11615,124 @@
   "znacka": "Electrolux",
   "model": "EMS21400W",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EMS21400W",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMS26004OW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ea349086-2d36-4a16-b205-1c9cf0ee541e/E4RM3Q/9dea74af-cd37-4e3d-b2ea-412bd9a93dbe/ORIGINAL/9dea74af-cd37-4e3d-b2ea-412bd9a93dbe.pdf"
+    ],
+    "dotaz": "EMS26004OW",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMS4253TEX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EMS4253TEX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMZ421MMK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/00968881-d9de-4a90-8667-c12722fb560f/E4RM3Q/59268fb7-36de-4463-b84f-9f7cd89e61bd/ORIGINAL/59268fb7-36de-4463-b84f-9f7cd89e61bd.pdf"
+    ],
+    "dotaz": "EMZ421MMK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMZ421MMTI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/00968881-d9de-4a90-8667-c12722fb560f/E4RM3Q/59268fb7-36de-4463-b84f-9f7cd89e61bd/ORIGINAL/59268fb7-36de-4463-b84f-9f7cd89e61bd.pdf"
+    ],
+    "dotaz": "EMZ421MMTI",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMZ725MMK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/4d0f53c1-dde1-4ed3-a502-ca2a00d86c62/E4RM3Q/61c2ec26-d1f9-41ee-af3e-db68d80d6893/ORIGINAL/61c2ec26-d1f9-41ee-af3e-db68d80d6893.pdf"
+    ],
+    "dotaz": "EMZ725MMK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EVK6E40Z",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/9ec7cba2-b91c-4082-9307-72398a34f007/E4RM3Q/82c1ff2a-f532-44ec-8e90-93c74963bb64/ORIGINAL/82c1ff2a-f532-44ec-8e90-93c74963bb64.pdf"
+    ],
+    "dotaz": "EVK6E40Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "KVKDE40X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/9ec7cba2-b91c-4082-9307-72398a34f007/E4RM3Q/82c1ff2a-f532-44ec-8e90-93c74963bb64/ORIGINAL/82c1ff2a-f532-44ec-8e90-93c74963bb64.pdf"
+    ],
+    "dotaz": "KVKDE40X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -11279,44 +12045,18 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
-  "model": "KMSD253TBH",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Electrolux",
   "model": "EMS4253TBX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Electrolux",
-  "model": "LMS4253TBX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Electrolux",
-  "model": "LMS4253TBH",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Electrolux",
-  "model": "LMS4253TBW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Electrolux",
-  "model": "LMS4253TBK",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf"
+    ],
+    "dotaz": "EMS4253TBX",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -11339,42 +12079,79 @@
   "znacka": "Electrolux",
   "model": "KMFE172TEX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/845ee9bd-b306-4f5f-a98b-5fd8468268c0/E4RM3Q/251025DBZT/PDF/251025DBZT.pdf"
+    ],
+    "dotaz": "KMFE172TEX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "KMFD264TEX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/1bfc28e9-6767-4b15-bdd5-c11852c96170/E4RM3Q/ed4fe368-b994-48d7-ac4e-41b9a9e66542/ORIGINAL/ed4fe368-b994-48d7-ac4e-41b9a9e66542.pdf",
+     "https://api.electrolux-medialibrary.com/asset/c506dd6f-0c54-40f5-ac6b-4af302a2e72a/E4RM3Q/02467282-b765-4244-8edc-9d5f29cb5899/ORIGINAL/02467282-b765-4244-8edc-9d5f29cb5899.pdf"
+    ],
+    "dotaz": "KMFD264TEX",
+    "dovod": "list neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "LMS2203EMX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "LMS2203EMX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "LMS2203EMK",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/de2ea0d6-6dd5-46a4-9085-6ed29d3153ce/E4RM3Q/250405OV3T/PDF/250405OV3T.pdf"
+    ],
+    "dotaz": "LMS2203EMK",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Electrolux",
   "model": "EMZ421MMW",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Electrolux",
-  "model": "LMF4263TET",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/00968881-d9de-4a90-8667-c12722fb560f/E4RM3Q/59268fb7-36de-4463-b84f-9f7cd89e61bd/ORIGINAL/59268fb7-36de-4463-b84f-9f7cd89e61bd.pdf"
+    ],
+    "dotaz": "EMZ421MMW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -12365,13 +13142,6 @@
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
-  "model": "E62LD200S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
   "model": "E52LC101S",
   "ine": [],
   "hladane": []
@@ -12381,7 +13151,14 @@
   "znacka": "Electrolux",
   "model": "KL82B221P",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KL82B221P",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12395,7 +13172,16 @@
   "znacka": "Electrolux",
   "model": "KL92B221P",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/22aad8f9-0d5c-45ae-ae5e-cc3e8e9aaddd/260626CI8I-pdf.pdf"
+    ],
+    "dotaz": "KL92B221P",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12409,14 +13195,16 @@
   "znacka": "Electrolux",
   "model": "E62LB205S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "EEG63500L",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/2a243573-9550-482b-b488-110fb2c61b11/260803EXLH-pdf.pdf"
+    ],
+    "dotaz": "E62LB205S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12451,7 +13239,14 @@
   "znacka": "Electrolux",
   "model": "KI82X221SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KI82X221SX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12465,21 +13260,42 @@
   "znacka": "Electrolux",
   "model": "E62SB100SW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "E62SB100SW",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E62SB100SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "E62SB100SX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E82SA200SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "E82SA200SX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12507,21 +13323,16 @@
   "znacka": "Electrolux",
   "model": "E52SD110SW",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E62SD200SW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E62SD100SX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/ebadaedb-52ca-4e82-92d8-3c822b33100c/E4RM3Q/260318SOHS/PDF/260318SOHS.pdf"
+    ],
+    "dotaz": "E52SD110SW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12536,13 +13347,6 @@
     "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
    }
   ]
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E62SD201SX",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "mycky",
@@ -12563,14 +13367,16 @@
   "znacka": "Electrolux",
   "model": "E62SC100SX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E62LD100S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/53e18f28-e086-46b8-ae35-77bbcf5a3d12/E4RM3Q/260317JDGE/PDF/260317JDGE.pdf"
+    ],
+    "dotaz": "E62SC100SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12593,63 +13399,97 @@
   "znacka": "Electrolux",
   "model": "E62LD201S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E62LC200T",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "KL72A201S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E82LB120S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/5fcd654c-d64b-4bfb-b751-66f397627387/260312KFEI-pdf.pdf",
+     "https://electrolux.bynder.com/asset/4c908cdc-addd-49c6-8b97-a8aaf9dd7a1a/260326SXED-pdf.pdf"
+    ],
+    "dotaz": "E62LD201S",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E92LX220P",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/941db9a1-b317-45d2-8811-21514fffef86/E4RM3Q/260212DBGM/PDF/260212DBGM.pdf"
+    ],
+    "dotaz": "E92LX220P",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E62ID110SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/70076faa-ac31-4ebf-9982-5ed67d2c6f90/260403WK7U-pdf.pdf"
+    ],
+    "dotaz": "E62ID110SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E52ID100SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/bfbe027a-34cb-4779-8c3c-2c55dd852733/E4RM3Q/260326BSVW/PDF/260326BSVW.pdf"
+    ],
+    "dotaz": "E52ID100SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E62ID220SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/7b1c08ce-d26f-4223-a939-a46eb9c8ad90/260313BTTX-pdf.pdf"
+    ],
+    "dotaz": "E62ID220SX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E62IC200SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/186ef291-8c26-4e78-b357-d3818e219fc6/260402ZSK0-pdf.pdf"
+    ],
+    "dotaz": "E62IC200SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12673,13 +13513,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "KL97X500P",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "mycky",
@@ -12716,42 +13549,7 @@
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
-  "model": "E82LX520T",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E92LB200P",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "KL87X200T",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "KL82A505S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
   "model": "E62LB200T",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "E72LB110S",
   "ine": [],
   "hladane": []
  },
@@ -12760,7 +13558,16 @@
   "znacka": "Electrolux",
   "model": "E62IB200SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/1b64dba5-d583-4345-96f0-a5d61558c729/E4RM3Q/260228FJJ6/PDF/260228FJJ6.pdf"
+    ],
+    "dotaz": "E62IB200SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12813,30 +13620,18 @@
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
-  "model": "E72LA100S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "EEG63430L",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "EES63400L",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
   "model": "EEA23200L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/5b21ab89-f785-495f-b76a-bc8232397e9f/E4RM3Q/6e834a57-b875-40db-bf97-93f94fac4a37/ORIGINAL/6e834a57-b875-40db-bf97-93f94fac4a37.pdf"
+    ],
+    "dotaz": "EEA23200L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -12891,105 +13686,216 @@
   "znacka": "Electrolux",
   "model": "EES42210IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EES42210IX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "EES42210L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/51982fff-ab17-4442-b96b-444eb333fe94/E4RM3Q/b4dd4e34-0b31-4a4f-bc7d-4b53d3ed4bc1/ORIGINAL/b4dd4e34-0b31-4a4f-bc7d-4b53d3ed4bc1.pdf"
+    ],
+    "dotaz": "EES42210L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "KESC2210L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/3a18097a-9ce1-4837-948e-c51a62da4bdf/E4RM3Q/8e3435b2-28a1-4193-bd14-752e53c2b775/PDF/8e3435b2-28a1-4193-bd14-752e53c2b775.pdf"
+    ],
+    "dotaz": "KESC2210L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "KEMC3211L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/a47b8e17-bf1d-47e4-ab4d-9cdbd1991af2/E4RM3Q/89cdd9c3-9a74-4647-883b-07dbac468c34/PDF/89cdd9c3-9a74-4647-883b-07dbac468c34.pdf"
+    ],
+    "dotaz": "KEMC3211L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "EEM63310L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/e2ec5f7a-6454-418c-99ce-b06d4e2e9184/E4RM3Q/630bb9e2-51cc-4336-bc63-bc325864998f/ORIGINAL/630bb9e2-51cc-4336-bc63-bc325864998f.pdf"
+    ],
+    "dotaz": "EEM63310L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "EEG62300L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/d1c4d569-a5fd-4682-a4e8-85ccb63ca403/E4RM3Q/fffe5768-552d-4a81-9ebb-16ec7732d1b8/PDF/fffe5768-552d-4a81-9ebb-16ec7732d1b8.pdf"
+    ],
+    "dotaz": "EEG62300L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "EEG62310L",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EEG62310L",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "KEMB3301L",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "EEA12100L",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/f9dee18e-1155-4086-ae85-1a7d0238e332/E4RM3Q/95e2e93e-09e4-4c60-b6ab-bf6e65bc53bd/PDF/95e2e93e-09e4-4c60-b6ab-bf6e65bc53bd.pdf"
+    ],
+    "dotaz": "KEMB3301L",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "ESF2400OW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dddc51e6-3dcd-4adb-a9af-09431c2936c9/E4RM3Q/88c21de1-c12f-43fb-8e29-559c59327528/ORIGINAL/88c21de1-c12f-43fb-8e29-559c59327528.pdf"
+    ],
+    "dotaz": "ESF2400OW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "ESG43310SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ESG43310SX",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "ESS43210SW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "ESS43210SW",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "ESS64321SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/38187cb4-e4bd-41f6-9382-587f381d0bd9/E4RM3Q/292e6608-f712-4b53-93d7-43c52fcc34c8/ORIGINAL/292e6608-f712-4b53-93d7-43c52fcc34c8.pdf"
+    ],
+    "dotaz": "ESS64321SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "ESG42310SW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/8da15cc3-5113-4916-bfc0-c2fa12878f60/E4RM3Q/241015ARJJ/PDF/241015ARJJ.pdf"
+    ],
+    "dotaz": "ESG42310SW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "ESS42220SX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/dc92d9a6-f992-4c0f-be58-942e07605f0a/E4RM3Q/c1b648bd-b96f-4ace-b9a9-5815049d47ae/ORIGINAL/c1b648bd-b96f-4ace-b9a9-5815049d47ae.pdf"
+    ],
+    "dotaz": "ESS42220SX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -13287,13 +14193,6 @@
  },
  {
   "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "KL82B220P",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
   "znacka": "Dieter Knoll",
   "model": "DKDV1601XK",
   "ine": [],
@@ -13380,7 +14279,14 @@
   "ine": [
    "foto"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EWN7F447WI",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -13389,7 +14295,14 @@
   "ine": [
    "foto"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EW7W467WCI",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -13426,16 +14339,18 @@
  {
   "kategoria": "pracky",
   "znacka": "Electrolux",
-  "model": "EW7F348SCI",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Electrolux",
   "model": "EW7W368SI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/1aa26a04-7c9b-495e-bd55-6d8bde7b5894/E4RM3Q/06f5ede3-99a0-4c11-a8e2-e49a90780798/PDF/06f5ede3-99a0-4c11-a8e2-e49a90780798.pdf"
+    ],
+    "dotaz": "EW7W368SI",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -13702,7 +14617,16 @@
   "ine": [
    "foto"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/bc8bc109-76c4-4211-8e03-c83ab58fa9c9/250712KH6Q-pdf.pdf"
+    ],
+    "dotaz": "KBC95T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -13711,7 +14635,16 @@
   "ine": [
    "foto"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/24a227e8-7470-40a9-aa64-6f3483d15e54/E4RM3Q/26eac39d-a79c-4bf4-a347-08e6e57ce0e2/ORIGINAL/26eac39d-a79c-4bf4-a347-08e6e57ce0e2.pdf"
+    ],
+    "dotaz": "KBC85X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -13818,21 +14751,48 @@
   "znacka": "Electrolux",
   "model": "KBC85Z",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/24a227e8-7470-40a9-aa64-6f3483d15e54/E4RM3Q/26eac39d-a79c-4bf4-a347-08e6e57ce0e2/ORIGINAL/26eac39d-a79c-4bf4-a347-08e6e57ce0e2.pdf"
+    ],
+    "dotaz": "KBC85Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Electrolux",
   "model": "EBC95T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://electrolux.bynder.com/asset/bc8bc109-76c4-4211-8e03-c83ab58fa9c9/250712KH6Q-pdf.pdf"
+    ],
+    "dotaz": "EBC95T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Electrolux",
   "model": "KBC85T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/24a227e8-7470-40a9-aa64-6f3483d15e54/E4RM3Q/26eac39d-a79c-4bf4-a347-08e6e57ce0e2/ORIGINAL/26eac39d-a79c-4bf4-a347-08e6e57ce0e2.pdf"
+    ],
+    "dotaz": "KBC85T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -13903,28 +14863,62 @@
   "znacka": "Electrolux",
   "model": "KBD4Z",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/762c4f76-5082-4b9a-ba66-3f515346f630/E4RM3Q/250412MDLC/PDF/250412MDLC.pdf"
+    ],
+    "dotaz": "KBD4Z",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Electrolux",
   "model": "LBD4T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/762c4f76-5082-4b9a-ba66-3f515346f630/E4RM3Q/250412MDLC/PDF/250412MDLC.pdf"
+    ],
+    "dotaz": "LBD4T",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Electrolux",
   "model": "EBD4X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/762c4f76-5082-4b9a-ba66-3f515346f630/E4RM3Q/250412MDLC/PDF/250412MDLC.pdf"
+    ],
+    "dotaz": "EBD4X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
   "znacka": "Electrolux",
   "model": "KBV14T",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "KBV14T",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "kavovary",
@@ -14261,28 +15255,44 @@
   "znacka": "Electrolux",
   "model": "EWS4020B5B",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Electrolux",
-  "model": "EWS4052B5B",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EWS4020B5B",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Electrolux",
   "model": "EWUS020B5B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [],
+    "dotaz": "EWUS020B5B",
+    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Electrolux",
   "model": "KBW6X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://api.electrolux-medialibrary.com/asset/2cac2594-45cd-4528-95b0-1a4826107db1/E4RM3Q/241116E9ZM/PDF/241116E9ZM.pdf"
+    ],
+    "dotaz": "KBW6X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",

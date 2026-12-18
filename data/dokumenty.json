@@ -12138,6 +12138,20 @@
     "model": "AWS4052B5B",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/470dc843-42fc-4f30-bdfa-67c4e1d7db9b/E4RM3Q/250417RN6E/PDF/250417RN6E.pdf"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "EWS4052B5B",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/b4f8168e-efd7-43d0-ba0d-0010631959c2/E4RM3Q/250417VQCA/PDF/250417VQCA.pdf"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Electrolux",
+    "model": "EWS4052B5B",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/b4f8168e-efd7-43d0-ba0d-0010631959c2/E4RM3Q/250417VQCA/PDF/250417VQCA.pdf"
    }
   ]
  },
@@ -12696,6 +12710,27 @@
     "model": "NBT9P831AB",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/efa1ba44-92ab-4d85-9526-dce976de9768/2501188R0N-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOEBP39Z",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/21cc8425-bea2-450b-bd64-c5abaf596eee/fff3d431-96cb-4fa4-9095-1f1ddeb25a72-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOE9P3XT",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/389fdb0b-f8be-4303-a961-685b9bdfbf91/241116QPTS-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOEAP3XT",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/389fdb0b-f8be-4303-a961-685b9bdfbf91/241116QPTS-pdf.pdf"
    }
   ]
  },
@@ -12822,6 +12857,27 @@
     "model": "NBU5P43PB",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/5ef6598b-bf36-4045-a8e0-ed3cb8120bac/E4RM3Q/260106ISXM/PDF/260106ISXM.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LOE8F38S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/08b7e083-3c17-4ef9-90fd-a5d6e0e4adc3/260506WUEW-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOFCP86H",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/f6331a26-a3ce-43fd-a589-cc9f76f230cb/E4RM3Q/2512207FQW/PDF/2512207FQW.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LOE8F38X",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/08b7e083-3c17-4ef9-90fd-a5d6e0e4adc3/260506WUEW-pdf.pdf"
    }
   ]
  },
@@ -12914,6 +12970,13 @@
     "model": "NCU84F43CB",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/40fd28f4-1e0e-40e6-91e9-97a57eca3978/260723M10Y-pdf.pdf"
+   },
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "KCC85493CK",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/c980a905-8299-4265-a60e-e1a1be382bd2/260626AWXF-pdf.pdf"
    }
   ]
  },
@@ -33580,6 +33643,1506 @@
     "model": "F ACDI Z600 L",
     "poradie": 1,
     "zdroj": "https://www.candy-home.com/cs_CZ/products/33704396-f-acdi-z600-l"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-cir60430cb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/0b65e26b-8571-4548-96db-c91626eded10/E4RM3Q/fdffccfe-594a-4f76-bcd6-e9f15f2af936/ORIGINAL/fdffccfe-594a-4f76-bcd6-e9f15f2af936.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4e46a2b455b32b6e03cff48cdde43eb3cdc3a9f2a0a6fe69d6a0854b45cd6741",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "CIR60430CB",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/0b65e26b-8571-4548-96db-c91626eded10/E4RM3Q/fdffccfe-594a-4f76-bcd6-e9f15f2af936/ORIGINAL/fdffccfe-594a-4f76-bcd6-e9f15f2af936.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-coe7p31x2-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/74ae6970-e39c-418a-9a3e-d6df2153034b/E4RM3Q/b2b7bba8-d4f3-4ab6-8356-5e8fffda868c/PDF/b2b7bba8-d4f3-4ab6-8356-5e8fffda868c.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "041aa73171279c143bdc162043a8a7f6e1e2d766c3f21abe01e90baefa9b6dac",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "COE7P31X2",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/74ae6970-e39c-418a-9a3e-d6df2153034b/E4RM3Q/b2b7bba8-d4f3-4ab6-8356-5e8fffda868c/PDF/b2b7bba8-d4f3-4ab6-8356-5e8fffda868c.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e62lc200t-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/cdab880b-815b-4702-a748-0a933c8d068f/E4RM3Q/260318RT21/PDF/260318RT21.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "7d25ace7bf0acbc571800731b9c15aa48b300ab05733885ef818035fd843d95d",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62LC200T",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/cdab880b-815b-4702-a748-0a933c8d068f/E4RM3Q/260318RT21/PDF/260318RT21.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e62ld100s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/37a50daf-d243-45e1-9aa6-f35e0b0971a9/E4RM3Q/260318BBO2/PDF/260318BBO2.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "7660eff222c64a8a952abf595cf6aef9f43da228300330b44e9ca25731eac72f",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62LD100S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/37a50daf-d243-45e1-9aa6-f35e0b0971a9/E4RM3Q/260318BBO2/PDF/260318BBO2.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e62ld200s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/81d11c32-3e75-49ad-afb9-96f1f8865cfa/E4RM3Q/26030412ZD/PDF/26030412ZD.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "0bd0ee7b8c3974f20096a2863c61234f00d2e23604aa816b0dc66fedaf6588a4",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62LD200S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/81d11c32-3e75-49ad-afb9-96f1f8865cfa/E4RM3Q/26030412ZD/PDF/26030412ZD.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e62sd100sx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/b08315ba-0cbf-436c-ba2e-bc2a6e4b705b/260411QJHX-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e0679aebfa7916f79d4293b06cc2179113cca7031be054140a5b88629389206b",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62SD100SX",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/b08315ba-0cbf-436c-ba2e-bc2a6e4b705b/260411QJHX-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e62sd200sw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/a3ad4bb1-506d-4986-bd82-779d89b8eaab/260619JGLA-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f1edb5ae2bd1ce401e89a86d465490c09dff16e9014f090edcf86fecb47c8b52",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62SD200SW",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/a3ad4bb1-506d-4986-bd82-779d89b8eaab/260619JGLA-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e62sd201sx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/d71563c7-04c5-4872-81ec-7138bd641ad8/260411XGVT-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e3aa0a79a58159459f5f746386d0da7bcf5d6069324394cf0f858a77221c1aeb",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62SD201SX",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/d71563c7-04c5-4872-81ec-7138bd641ad8/260411XGVT-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e72la100s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/1f86a46b-cf8b-4a9d-824b-f1e22e919d9f/E4RM3Q/260129NSCP/PDF/260129NSCP.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b6aefe683598b409178b44942fd16ed4077d9e9915890af7542fb5e8b94cbcbc",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E72LA100S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1f86a46b-cf8b-4a9d-824b-f1e22e919d9f/E4RM3Q/260129NSCP/PDF/260129NSCP.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e72lb110s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/1d8450b0-609b-46c1-886f-b9a36877c5e6/E4RM3Q/260129HYHE/PDF/260129HYHE.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "db729d11b3505a9ed8a9e4a1ef112a2ca3ee8f78f74576e69a117c824f4e7f54",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E72LB110S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1d8450b0-609b-46c1-886f-b9a36877c5e6/E4RM3Q/260129HYHE/PDF/260129HYHE.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e82lb120s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/3fa6a6af-9678-4c6c-9c5d-9f9e1f600665/260616SPLQ-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "26469ec3f873ec9985b2a97b13414445f577ec46abb488eb9aba863174c79643",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E82LB120S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/3fa6a6af-9678-4c6c-9c5d-9f9e1f600665/260616SPLQ-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e82lx520t-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/7d489b5d-34c8-443a-b93c-b8f58282f37b/260415TT9W-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "047045862238f92d05b931bc940f59e6b5e7e01d23735ef6039650a35581705b",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E82LX520T",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/7d489b5d-34c8-443a-b93c-b8f58282f37b/260415TT9W-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e92lb200p-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/477e4c90-01fd-4ac0-9cdc-8f84704a52ea/261018JJQ3-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d1ad94da31e7d8be564d2a427a09d3a0e92a4d9e40cd97fe9e34b9fefbf579af",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E92LB200P",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/477e4c90-01fd-4ac0-9cdc-8f84704a52ea/261018JJQ3-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc83410ck-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/2b550011-05c5-4c85-997f-3a3a5bf375eb/E4RM3Q/260219QZQK/PDF/260219QZQK.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "8db52d3afcd2ee4581c81088214dc80cd7334e11b58c0e8eba5d89eef52dc882",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC83410CK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/2b550011-05c5-4c85-997f-3a3a5bf375eb/E4RM3Q/260219QZQK/PDF/260219QZQK.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eea12100l-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/65e13bd9-5391-450b-bc88-e74c5b6805ed/E4RM3Q/240911FEYC/PDF/240911FEYC.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "feb38a4ced7a7dde14d2d1063da2f9b502625bb8c993258d074fe5fda7a2f89d",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "EEA12100L",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/65e13bd9-5391-450b-bc88-e74c5b6805ed/E4RM3Q/240911FEYC/PDF/240911FEYC.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eeg63430l-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/79d19e8f-d7dc-46af-bb36-c727db4c0c85/E4RM3Q/251018SQXD/PDF/251018SQXD.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "548998f555f5d7de21dba690db8c210c9349a54ee6ffe20d36a561fdb0d5a197",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "EEG63430L",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/79d19e8f-d7dc-46af-bb36-c727db4c0c85/E4RM3Q/251018SQXD/PDF/251018SQXD.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eeg63500l-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/632edf6c-4255-4c3f-90a4-2e542c003239/260901YG0C-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "8e8b7aaf491ee5fd06f80a7f55155a666e429d9729f04fd70a7887e86d1a1afe",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "EEG63500L",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/632edf6c-4255-4c3f-90a4-2e542c003239/260901YG0C-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ees63400l-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/15fa7d78-ea9f-4e8a-a590-f8e87ea4ef9c/E4RM3Q/250719RYD1/PDF/250719RYD1.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4bcb27f7d5d368d7c22a5ca579bfbd8ded0641086aa8c48b0a0aae3d24da6d10",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "EES63400L",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/15fa7d78-ea9f-4e8a-a590-f8e87ea4ef9c/E4RM3Q/250719RYD1/PDF/250719RYD1.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ehf46547xk-1.webp",
+  "druh": "chybny",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/db4a9278-e74d-4182-bbdd-e3d728d67bd2/E4RM3Q/98abacb5-fcc7-4c30-a607-fe18c881a3bd/ORIGINAL/98abacb5-fcc7-4c30-a607-fe18c881a3bd.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "358d26d965201935aae616007d6a0ded94c736b8808011ddc9abaaa981621931",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EHF46547XK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/db4a9278-e74d-4182-bbdd-e3d728d67bd2/E4RM3Q/98abacb5-fcc7-4c30-a607-fe18c881a3bd/ORIGINAL/98abacb5-fcc7-4c30-a607-fe18c881a3bd.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ehf6342xok-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/0a12e8ec-689a-41b9-bdaf-0257d40d408f/E4RM3Q/fadbd4fc-7ba4-4c8b-ac1a-fc43b2442057/ORIGINAL/fadbd4fc-7ba4-4c8b-ac1a-fc43b2442057.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "5301a2471356e0d8e887842627b8db92f48e1e46e73c73281da11a0d36092731",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EHF6342XOK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/0a12e8ec-689a-41b9-bdaf-0257d40d408f/E4RM3Q/fadbd4fc-7ba4-4c8b-ac1a-fc43b2442057/ORIGINAL/fadbd4fc-7ba4-4c8b-ac1a-fc43b2442057.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ehf6343fok-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/2e6a77f1-2f84-4335-aa61-702422048a03/E4RM3Q/fcfd652f-1842-44c8-94ff-c8a6a517d61e/ORIGINAL/fcfd652f-1842-44c8-94ff-c8a6a517d61e.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4658c816f4c890ee4a6056df0dd5dfba1ba4c776579b317c04a2fe9d4994b821",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EHF6343FOK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/2e6a77f1-2f84-4335-aa61-702422048a03/E4RM3Q/fcfd652f-1842-44c8-94ff-c8a6a517d61e/ORIGINAL/fcfd652f-1842-44c8-94ff-c8a6a517d61e.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ehf6547fxk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/5458e3b5-cb66-43bf-a0b1-1ba6af6084ce/E4RM3Q/4edc09f3-4a0c-4940-aed2-9c9c0a025bc1/ORIGINAL/4edc09f3-4a0c-4940-aed2-9c9c0a025bc1.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "8fe0c4d7dd70f5ea61bf3cf6d92240f4b03550f2364b0c4cd47430a735e0452e",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EHF6547FXK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/5458e3b5-cb66-43bf-a0b1-1ba6af6084ce/E4RM3Q/4edc09f3-4a0c-4940-aed2-9c9c0a025bc1/ORIGINAL/4edc09f3-4a0c-4940-aed2-9c9c0a025bc1.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eis62453iz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/cc3af697-0e4c-4e7b-ae5f-41bddc35cd32/E4RM3Q/1df6ce76-ea18-41c7-81e8-1adbc7f17af5/ORIGINAL/1df6ce76-ea18-41c7-81e8-1adbc7f17af5.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "9fb43c4c2b5cffb27cbc83d335e71bab09d6a21825249b5a98050276e63f0609",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS62453IZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/cc3af697-0e4c-4e7b-ae5f-41bddc35cd32/E4RM3Q/1df6ce76-ea18-41c7-81e8-1adbc7f17af5/ORIGINAL/1df6ce76-ea18-41c7-81e8-1adbc7f17af5.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eis67453-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/cd0b79f7-0f3f-4d4b-ab8c-9948b9c93444/E4RM3Q/b0e898ec-73c7-4d7f-8ecb-7486bbb18284/ORIGINAL/b0e898ec-73c7-4d7f-8ecb-7486bbb18284.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "0fe2ba4d58c0e98efca7f95405d124e0a7949e878748bcebef9531b33476acfe",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS67453",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/cd0b79f7-0f3f-4d4b-ab8c-9948b9c93444/E4RM3Q/b0e898ec-73c7-4d7f-8ecb-7486bbb18284/ORIGINAL/b0e898ec-73c7-4d7f-8ecb-7486bbb18284.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eis67483-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e6dba9c1-f78d-409a-8cbe-a7e9ee508834/E4RM3Q/a4e8b92f-0f1a-4607-a5e4-a6edfa5af3dd/ORIGINAL/a4e8b92f-0f1a-4607-a5e4-a6edfa5af3dd.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f74d785b936a1ce49cba62629803c53b6403859916641a371f5114da0d2e32f8",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS67483",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e6dba9c1-f78d-409a-8cbe-a7e9ee508834/E4RM3Q/a4e8b92f-0f1a-4607-a5e4-a6edfa5af3dd/ORIGINAL/a4e8b92f-0f1a-4607-a5e4-a6edfa5af3dd.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eis77453-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e3d6cd39-98df-4f18-958b-65f2708ddcb7/E4RM3Q/b7b876b9-ee2e-45c5-ad69-ac8d9c0c64ba/ORIGINAL/b7b876b9-ee2e-45c5-ad69-ac8d9c0c64ba.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "72cb9f1da5b66198c154d599bd72f58e996b86b4e747dcd261cb912d72a38192",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS77453",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e3d6cd39-98df-4f18-958b-65f2708ddcb7/E4RM3Q/b7b876b9-ee2e-45c5-ad69-ac8d9c0c64ba/ORIGINAL/b7b876b9-ee2e-45c5-ad69-ac8d9c0c64ba.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eis87583-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/f7603dce-60da-4489-b07e-2600101bb3a5/E4RM3Q/2511c642-c4da-4227-af76-09bf32f4fd54/ORIGINAL/2511c642-c4da-4227-af76-09bf32f4fd54.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "17566ef30ee22168af9ac54eb9d20ed8f0e8a21720d8f6865dd118b4c58b575c",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS87583",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/f7603dce-60da-4489-b07e-2600101bb3a5/E4RM3Q/2511c642-c4da-4227-af76-09bf32f4fd54/ORIGINAL/2511c642-c4da-4227-af76-09bf32f4fd54.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eis8959-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/07b2a429-3972-4d18-9c61-f6a93f7574c7/E4RM3Q/250429PBD4/PDF/250429PBD4.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "306685cc0237bb44f2d1c1da266b2f02b1a9998319965dd44f78f2fd5ce4f356",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS8959",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/07b2a429-3972-4d18-9c61-f6a93f7574c7/E4RM3Q/250429PBD4/PDF/250429PBD4.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eiv64453-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/5abad06a-1b28-4aa0-aa1f-9112ea67a785/E4RM3Q/50361110-776d-4cfd-9253-71c495e82f96/ORIGINAL/50361110-776d-4cfd-9253-71c495e82f96.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e518cf83726f16f9204084d1da7023a6075688d3c34e5cf8f6fab50de05fd42b",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIV64453",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/5abad06a-1b28-4aa0-aa1f-9112ea67a785/E4RM3Q/50361110-776d-4cfd-9253-71c495e82f96/ORIGINAL/50361110-776d-4cfd-9253-71c495e82f96.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eiv73440iz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/fbf4e995-1bcb-4beb-885d-58def54b9d84/260203YQJA-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f9c46783f7f4fbfb00303c57eb60b4ad48d8470e11de425d21a968c097205451",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIV73440IZ",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/fbf4e995-1bcb-4beb-885d-58def54b9d84/260203YQJA-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ena6le18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/abd67317-53f1-4db7-989b-6cc7afdb2840/E4RM3Q/251204ZIMT/PDF/251204ZIMT.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "9870c9d6bbab7576e03e621b6f2ac88943bfee573b3d7f9975c7e0ad878d63a4",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENA6LE18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/abd67317-53f1-4db7-989b-6cc7afdb2840/E4RM3Q/251204ZIMT/PDF/251204ZIMT.pdf"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LNA6LD18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/abd67317-53f1-4db7-989b-6cc7afdb2840/E4RM3Q/251204ZIMT/PDF/251204ZIMT.pdf"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LNA6LE18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/abd67317-53f1-4db7-989b-6cc7afdb2840/E4RM3Q/251204ZIMT/PDF/251204ZIMT.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ena7cd18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/ccb305a3-4121-48b0-adff-2a98928a9243/E4RM3Q/260307FGVG/PDF/260307FGVG.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "8c9aa7612cbc66fcd5c324090890b86fe14b7bb7fe32d0d4295eafb4bf922031",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENA7CD18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/ccb305a3-4121-48b0-adff-2a98928a9243/E4RM3Q/260307FGVG/PDF/260307FGVG.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ena7ce18s1-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/a1c6f6ce-c581-4f88-8894-ace4813c1555/E4RM3Q/251127ETGC/PDF/251127ETGC.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "6c345ce472aa8acfef0d25800d171f541f8cd1093655d335855c025c716935e5",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENA7CE18S1",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/a1c6f6ce-c581-4f88-8894-ace4813c1555/E4RM3Q/251127ETGC/PDF/251127ETGC.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ena7ne18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/4d280ff1-06b1-450f-bdcc-e3e60f09f87a/E4RM3Q/260124ZSAS/PDF/260124ZSAS.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "3c439ae5c3c1b26d7ab61f0341aabdfd2cc2276c45902032165e0e95101ec67d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENA7NE18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/4d280ff1-06b1-450f-bdcc-e3e60f09f87a/E4RM3Q/260124ZSAS/PDF/260124ZSAS.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ena7te75s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e1cefc32-b296-4ede-b049-f52eae005286/E4RM3Q/260212KIIK/PDF/260212KIIK.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "00ff4b41656bf8bdee4a53c88f549f3ceceb09c2c819ad7822b0e86d1ec7ddf3",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENA7TE75S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e1cefc32-b296-4ede-b049-f52eae005286/E4RM3Q/260212KIIK/PDF/260212KIIK.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eng8cd18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/c4db6e7f-e3e9-4966-8a79-ed639636c8b9/E4RM3Q/2507162LVI/PDF/2507162LVI.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "02c1c1c731bc4c572d8ee48c4f28e1d4b2fd0dc130ba456bcc141c852d42b45a",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENG8CD18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/c4db6e7f-e3e9-4966-8a79-ed639636c8b9/E4RM3Q/2507162LVI/PDF/2507162LVI.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eng8td75s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/0a53aacb-de16-4b1e-8f85-4aa3178556eb/E4RM3Q/250930GGLG/PDF/250930GGLG.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4bc42c2242c295797f51a1289a9e1e2602e4125c16195b96e7450d8711ad9e45",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENG8TD75S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/0a53aacb-de16-4b1e-8f85-4aa3178556eb/E4RM3Q/250930GGLG/PDF/250930GGLG.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ent7md36x-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/40af19d5-e566-4768-8187-42e93aac7e70/E4RM3Q/579724ed-5fa6-4feb-9c84-365c6346be71/ORIGINAL/579724ed-5fa6-4feb-9c84-365c6346be71.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "358ebf9e63e554ba1d039bb3486454f2ec8fdcb5235cb14bc6165cec70a33ff3",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENT7MD36X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/40af19d5-e566-4768-8187-42e93aac7e70/E4RM3Q/579724ed-5fa6-4feb-9c84-365c6346be71/ORIGINAL/579724ed-5fa6-4feb-9c84-365c6346be71.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-enz9mc18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/7258695f-651a-4cd4-81c5-c7cd64f3e983/E4RM3Q/251106HKRR/PDF/251106HKRR.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "17b5185bbd62d2ef8cfb98f1b5b5bfae83bf24fa65620559f5079e3fa5b098be",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENZ9MC18S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/7258695f-651a-4cd4-81c5-c7cd64f3e983/E4RM3Q/251106HKRR/PDF/251106HKRR.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eob3400bor-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/9f946384-c578-409c-afeb-59b2657f212c/E4RM3Q/240525HUKW/PDF/240525HUKW.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "653c225bfccb722dae1897243297521930a2e4977ec8890053dfceabb42f1d17",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOB3400BOR",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/9f946384-c578-409c-afeb-59b2657f212c/E4RM3Q/240525HUKW/PDF/240525HUKW.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOA5220FOR",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/fc53751b-726e-4ffb-b1bd-9cb9c2f836a7/E4RM3Q/240819LWYV/PDF/240819LWYV.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOA5220FOV",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/fc53751b-726e-4ffb-b1bd-9cb9c2f836a7/E4RM3Q/240819LWYV/PDF/240819LWYV.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eoc6h76x-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/a01301cb-93f7-4bd7-8c63-cbb99431c9e5/E4RM3Q/240731AO9O/PDF/240731AO9O.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "102e4d8ba08824193d7fef7ad4ea313fbd6e0bbe316409d389a73df551a79f34",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOC6H76X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/a01301cb-93f7-4bd7-8c63-cbb99431c9e5/E4RM3Q/240731AO9O/PDF/240731AO9O.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eoc6p77h-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/bc08cd3b-a827-4219-8d84-c41bc8a82152/E4RM3Q/240622CEJH/PDF/240622CEJH.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "43c7720f5807085f60062933241795257e02021599edc5f813ebe78c5b093bc1",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOC6P77H",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/bc08cd3b-a827-4219-8d84-c41bc8a82152/E4RM3Q/240622CEJH/PDF/240622CEJH.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eod6c77wz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/1e1663a2-1fba-4bf7-8b46-31656c7b868f/E4RM3Q/a4875681-7532-4caf-8dd5-530ab0ffd1e9/ORIGINAL/a4875681-7532-4caf-8dd5-530ab0ffd1e9.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "3d7eded0a0e2c1181e44c382ad1b5e90b512434bc74e8e1ea01732d3a8ff4c89",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOD6C77WZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1e1663a2-1fba-4bf7-8b46-31656c7b868f/E4RM3Q/a4875681-7532-4caf-8dd5-530ab0ffd1e9/ORIGINAL/a4875681-7532-4caf-8dd5-530ab0ffd1e9.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eoe7p86e-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/7581932a-e442-4c74-8738-d4bebd5745ea/260619FLE5-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "5b42f8ec5e2a5736f344cfeec4637b57650c0694d75d13defb267cd211efe90d",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOE7P86E",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/7581932a-e442-4c74-8738-d4bebd5745ea/260619FLE5-pdf.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOECP87E",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/7581932a-e442-4c74-8738-d4bebd5745ea/260619FLE5-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eof3h00bx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/fb0dc2f9-d34e-42ae-999c-f94cd94ca0b5/E4RM3Q/038dea42-9061-430a-ba8c-b1b99e80c6ad/ORIGINAL/038dea42-9061-430a-ba8c-b1b99e80c6ad.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "7d7863aac78e206a28c777a4fa95cff4462b9d3447a44bdea8f2cb803845d744",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF3H00BX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/fb0dc2f9-d34e-42ae-999c-f94cd94ca0b5/E4RM3Q/038dea42-9061-430a-ba8c-b1b99e80c6ad/ORIGINAL/038dea42-9061-430a-ba8c-b1b99e80c6ad.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eof3h70v-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/70e8afc3-e13d-45c4-bb13-3c160533a40a/E4RM3Q/507f1ca2-6311-49b1-b3a1-5bc125883963/ORIGINAL/507f1ca2-6311-49b1-b3a1-5bc125883963.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "3b2e9a5477238f18aafbd3635d5df1980adddf7bf73ff97b61b6b875cd0f5827",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF3H70V",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/70e8afc3-e13d-45c4-bb13-3c160533a40a/E4RM3Q/507f1ca2-6311-49b1-b3a1-5bc125883963/ORIGINAL/507f1ca2-6311-49b1-b3a1-5bc125883963.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOF3H70X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/70e8afc3-e13d-45c4-bb13-3c160533a40a/E4RM3Q/507f1ca2-6311-49b1-b3a1-5bc125883963/ORIGINAL/507f1ca2-6311-49b1-b3a1-5bc125883963.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eof6p76bx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/39d1ca83-7f21-4299-abe5-5168dcb68c03/E4RM3Q/8b5138e6-66c8-4d86-b0e8-e67d2a00061a/ORIGINAL/8b5138e6-66c8-4d86-b0e8-e67d2a00061a.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "5e52690c063f817ffa4d744efd4f8ab052937fc87c25eaaef670711e03e834fa",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF6P76BX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/39d1ca83-7f21-4299-abe5-5168dcb68c03/E4RM3Q/8b5138e6-66c8-4d86-b0e8-e67d2a00061a/ORIGINAL/8b5138e6-66c8-4d86-b0e8-e67d2a00061a.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-era7de18s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/3a602fb3-aab6-4e9e-8aed-a99db53510c1/260908W2UN-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "1a2c5a537900c63cd435a4bcbb7635431d4aef3277be1413051329ceec714e34",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ERA7DE18S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/3a602fb3-aab6-4e9e-8aed-a99db53510c1/260908W2UN-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ew7f348sci-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/a7924ccf-a345-47ba-9978-a614f2eb315b/2606071VJ1-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "6ef9030bef90751656e79d2a606a98e8c59b028a47b37549f44768686e8f6e75",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Electrolux",
+    "model": "EW7F348SCI",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/a7924ccf-a345-47ba-9978-a614f2eb315b/2606071VJ1-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kcc86413cz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/ce2f066e-52ab-46cb-80ec-6ee79dedb02e/260813XR5Q-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "a5fe5d402e68fd3e41c5f98885aa7fd6947d20a8f11262714841546e54561fb7",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "KCC86413CZ",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/ce2f066e-52ab-46cb-80ec-6ee79dedb02e/260813XR5Q-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgg64362w-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/71241413-4d95-487b-b3b3-eee391141c10/E4RM3Q/c785bdd9-4121-448f-b6e1-8af0c371fd6b/ORIGINAL/c785bdd9-4121-448f-b6e1-8af0c371fd6b.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "5a6e0940a60c345bdd42e9934257077010fc72abf798b491956803cc73968dce",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGG64362W",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/71241413-4d95-487b-b3b3-eee391141c10/E4RM3Q/c785bdd9-4121-448f-b6e1-8af0c371fd6b/ORIGINAL/c785bdd9-4121-448f-b6e1-8af0c371fd6b.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgs64362xx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/96ec4226-4460-4534-ab10-d576c8340e14/E4RM3Q/8c50a937-a582-4e91-b1ce-8a4a80f2369c/ORIGINAL/8c50a937-a582-4e91-b1ce-8a4a80f2369c.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d7abf16368b13029a393e134b2f865c9e5401ed47952b2d91dc58cc20f289ee1",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGS64362XX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/96ec4226-4460-4534-ab10-d576c8340e14/E4RM3Q/8c50a937-a582-4e91-b1ce-8a4a80f2369c/ORIGINAL/8c50a937-a582-4e91-b1ce-8a4a80f2369c.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kir60433-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/b35bf683-29b8-4306-bcc5-99b5146ff045/E4RM3Q/accc6ad1-e317-426b-a118-1565161403c3/ORIGINAL/accc6ad1-e317-426b-a118-1565161403c3.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "8bc311d7aaa289befd71dc0cea3f2dc81ae004c0b218d614b4d377444d58e5da",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KIR60433",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/b35bf683-29b8-4306-bcc5-99b5146ff045/E4RM3Q/accc6ad1-e317-426b-a118-1565161403c3/ORIGINAL/accc6ad1-e317-426b-a118-1565161403c3.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kiv83443ct-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/57b7163a-8281-40ae-a090-e2beb1aa9bd2/E4RM3Q/250222GSTX/PDF/250222GSTX.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "6e69bb19d53db0b321554276fdb09a122ffb34bfc40504f0bdb3b1de87fbfca2",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KIV83443CT",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/57b7163a-8281-40ae-a090-e2beb1aa9bd2/E4RM3Q/250222GSTX/PDF/250222GSTX.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kl72a201s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/1495a009-d249-4b19-81fe-ee2f1f974619/260109VG8E-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4a64e6fb0bf4404fed666d7ed4780585fc37f6c72f8c925ca69cf81f6f0b50bb",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "KL72A201S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/1495a009-d249-4b19-81fe-ee2f1f974619/260109VG8E-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kl82a505s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/d1eb6cef-12f0-4b64-88ad-1230b22cbe36/E4RM3Q/260130XAMP/PDF/260130XAMP.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "31d7023834ecddb7a1c7159484c450d601a99d21f463166fb5316cd3c5f388dd",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "KL82A505S",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/d1eb6cef-12f0-4b64-88ad-1230b22cbe36/E4RM3Q/260130XAMP/PDF/260130XAMP.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kl82b220p-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/9a4cb606-852d-42dc-a5fa-dfcbfe3285d3/E4RM3Q/251118AFWK/PDF/251118AFWK.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "f886d2a3d76ebc53870541fe36621d827090442626a5a2ed901b45412288d1c7",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "KL82B220P",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/9a4cb606-852d-42dc-a5fa-dfcbfe3285d3/E4RM3Q/251118AFWK/PDF/251118AFWK.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kl87x200t-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/a600030c-b8ad-4788-a612-cb4f5fc5f91d/E4RM3Q/260114YSDR/PDF/260114YSDR.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "6003228e872e1ebd822788a80ae4a1cf2e4a9bdee9bb5ecb30c9b104dcde6b24",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "KL87X200T",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/a600030c-b8ad-4788-a612-cb4f5fc5f91d/E4RM3Q/260114YSDR/PDF/260114YSDR.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kl97x500p-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/220f2849-e570-45a2-b650-aad77022174a/E4RM3Q/2601245HTY/PDF/2601245HTY.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d1cc483a6e503e5e084a82ee55927dab40df51d883752ed4b674fb19ad7efc07",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "KL97X500P",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/220f2849-e570-45a2-b650-aad77022174a/E4RM3Q/2601245HTY/PDF/2601245HTY.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kmsd253tbh-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "805b0b2891cc5f48442d8fcd1fc96a8b9f97a0dfbe6dcc0efc395c9661d69af9",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "KMSD253TBH",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMS4253TBX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMS4253TBH",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMS4253TBW",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMS4253TBK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/88ec5754-74b1-4564-bd5d-5ea6888de70a/E4RM3Q/251210QDQ6/PDF/251210QDQ6.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-koaas3dct-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/c6cbea43-9bd8-4b8b-bb81-2c50d10c965b/2607050KD6-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "afe2fbb586761465e0d7b45e6497b078f4b683291f6371911089a3263b138943",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOAAS3DCT",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/c6cbea43-9bd8-4b8b-bb81-2c50d10c965b/2607050KD6-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kobas3xh-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/66f53ae8-be5f-424d-b992-5d45d2b6e839/E4RM3Q/241220DDCJ/PDF/241220DDCJ.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "185d4233427cdf5e0ae2fc05576b1c6cfe7bf7f2acd2ef4aaa00fa48d4c1defb",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOBAS3XH",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/66f53ae8-be5f-424d-b992-5d45d2b6e839/E4RM3Q/241220DDCJ/PDF/241220DDCJ.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOBAS3XT",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/66f53ae8-be5f-424d-b992-5d45d2b6e839/E4RM3Q/241220DDCJ/PDF/241220DDCJ.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kobbs38z-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/05af20e3-035f-465d-ac91-863660e8ce51/E4RM3Q/250228Y9YV/PDF/250228Y9YV.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "10123a928d0d0ba9b5c4b7b354315a9a8bf2f047205d75e652d3f462f8ddeaf7",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOBBS38Z",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/05af20e3-035f-465d-ac91-863660e8ce51/E4RM3Q/250228Y9YV/PDF/250228Y9YV.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LOB8S38V",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/05af20e3-035f-465d-ac91-863660e8ce51/E4RM3Q/250228Y9YV/PDF/250228Y9YV.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kocap3xt-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/52c12364-a6c1-4fe1-843a-d62b69e253ec/E4RM3Q/2504022RFS/PDF/2504022RFS.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "e924787d921a968222dfed375436803593a9df8077639835cab0fc79ade4166a",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOCAP3XT",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/52c12364-a6c1-4fe1-843a-d62b69e253ec/E4RM3Q/2504022RFS/PDF/2504022RFS.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOCAP3XH",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/52c12364-a6c1-4fe1-843a-d62b69e253ec/E4RM3Q/2504022RFS/PDF/2504022RFS.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-koddp77wx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/6305351e-8c44-4c47-b223-a383cd27cdc8/E4RM3Q/8bc8dff7-b55a-47e9-9108-ca7d81375989/ORIGINAL/8bc8dff7-b55a-47e9-9108-ca7d81375989.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "ed5f4a9888dcdf2fa1c15b4c13b1056a4b1a4688a873355465e8948faddef6e6",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KODDP77WX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6305351e-8c44-4c47-b223-a383cd27cdc8/E4RM3Q/8bc8dff7-b55a-47e9-9108-ca7d81375989/ORIGINAL/8bc8dff7-b55a-47e9-9108-ca7d81375989.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOD6P77WX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6305351e-8c44-4c47-b223-a383cd27cdc8/E4RM3Q/8bc8dff7-b55a-47e9-9108-ca7d81375989/ORIGINAL/8bc8dff7-b55a-47e9-9108-ca7d81375989.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kodef75x2-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/be49f34d-fda3-489f-9167-c6840dd2d505/E4RM3Q/240730WAGT/PDF/240730WAGT.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "a70149a5a9fdb7ba16bb774faacfd25a7f4fb614a526128fc3ba3c54e96501ea",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KODEF75X2",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/be49f34d-fda3-489f-9167-c6840dd2d505/E4RM3Q/240730WAGT/PDF/240730WAGT.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kodeh10h-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/26b23377-73fe-4c30-a144-4144dc858bf8/E4RM3Q/250619BPRF/PDF/250619BPRF.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "de5b937da780c92c288c5837686993e9a0eea6dd01523b2ae2dfce2e89718ef7",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KODEH10H",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/26b23377-73fe-4c30-a144-4144dc858bf8/E4RM3Q/250619BPRF/PDF/250619BPRF.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kodeh70x-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/0136ea63-a9f7-41c0-82ed-b10a796a38ad/E4RM3Q/240522H6V0/PDF/240522H6V0.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "ae98cae9ebbfa020504efa7e7a2cac2e7333afe804841acf42ee5a4319cc5457",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KODEH70X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/0136ea63-a9f7-41c0-82ed-b10a796a38ad/E4RM3Q/240522H6V0/PDF/240522H6V0.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-koebp39wz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/6df1c7f9-8801-48d5-8900-852926d8a67b/E4RM3Q/5147de1e-5763-4941-94bf-700eac14a671/ORIGINAL/5147de1e-5763-4941-94bf-700eac14a671.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "32e65a336bdd49ba8610a83c737b01d47b2040ee226d4be7d1ffd09a576efaf6",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOEBP39WZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6df1c7f9-8801-48d5-8900-852926d8a67b/E4RM3Q/5147de1e-5763-4941-94bf-700eac14a671/ORIGINAL/5147de1e-5763-4941-94bf-700eac14a671.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOEBP39WX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6df1c7f9-8801-48d5-8900-852926d8a67b/E4RM3Q/5147de1e-5763-4941-94bf-700eac14a671/ORIGINAL/5147de1e-5763-4941-94bf-700eac14a671.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kofbh39h-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/4e7a51f3-aab2-444a-b5a8-fd9be3e44b0a/E4RM3Q/250326LTEG/PDF/250326LTEG.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "21e6683ce8d06c00e9e45b6be635f9257a28bf9aa2ba17e98b846c5bfe5e9497",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOFBH39H",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/4e7a51f3-aab2-444a-b5a8-fd9be3e44b0a/E4RM3Q/250326LTEG/PDF/250326LTEG.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LOE8P39X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/cccc4add-9d89-40d5-a52c-9ea8d299de82/E4RM3Q/250308ALYQ/PDF/250308ALYQ.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOCBP39H",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/1692d556-4e3f-49e3-a675-6b5dfe8248eb/E4RM3Q/240820UPBS/PDF/240820UPBS.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kofch36h-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/5d4c6788-a50f-47e3-87d6-a6617f680275/E4RM3Q/260124TKHG/PDF/260124TKHG.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "da3c0965397b444a091613258e5bc420836b2820c763fde09ef539873d5b2e0f",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOFCH36H",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/5d4c6788-a50f-47e3-87d6-a6617f680275/E4RM3Q/260124TKHG/PDF/260124TKHG.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kofgh70tk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/76f5ed42-42f1-4172-9fbc-028d71597c0f/E4RM3Q/260108XX8G/PDF/260108XX8G.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "b6e199432c04400f949d05f91ed58f8fca35e3222ba9d2a9de577134f3461b76",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOFGH70TK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/76f5ed42-42f1-4172-9fbc-028d71597c0f/E4RM3Q/260108XX8G/PDF/260108XX8G.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "KOFGH70TX",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/76f5ed42-42f1-4172-9fbc-028d71597c0f/E4RM3Q/260108XX8G/PDF/260108XX8G.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF3H40X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/76f5ed42-42f1-4172-9fbc-028d71597c0f/E4RM3Q/260108XX8G/PDF/260108XX8G.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lhr3233ck-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/0fe8e5c1-2635-4077-8ec8-c84dc1150d1c/E4RM3Q/b4299457-896d-4ef5-8228-646b5b635061/ORIGINAL/b4299457-896d-4ef5-8228-646b5b635061.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "18f0b2e1ce5b98e95783ffa3dc13d0f13b08cfd1d9dbba49be1d89ce7a6bd1a6",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "LHR3233CK",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/0fe8e5c1-2635-4077-8ec8-c84dc1150d1c/E4RM3Q/b4299457-896d-4ef5-8228-646b5b635061/ORIGINAL/b4299457-896d-4ef5-8228-646b5b635061.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lir60430-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/6a11438f-2d36-4b32-9ced-8068e7f37041/E4RM3Q/57310a7a-c19d-49ac-9a4a-e49ecacd1791/ORIGINAL/57310a7a-c19d-49ac-9a4a-e49ecacd1791.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "4c2bcd5f71d32fa8f937f2efa9860d2c163ebedd0e50f5958a9215a26042d9e7",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "LIR60430",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/6a11438f-2d36-4b32-9ced-8068e7f37041/E4RM3Q/57310a7a-c19d-49ac-9a4a-e49ecacd1791/ORIGINAL/57310a7a-c19d-49ac-9a4a-e49ecacd1791.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lit30230c-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/2f407d6f-53a1-4eed-9d31-b5bb5cd04add/E4RM3Q/d56dfc3a-db44-4b1d-a477-69f423c2c266/ORIGINAL/d56dfc3a-db44-4b1d-a477-69f423c2c266.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d8830dd88f831f609bfb0ccaae9f53300329e348bcda68be13fffebf3769ae4e",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "LIT30230C",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/2f407d6f-53a1-4eed-9d31-b5bb5cd04add/E4RM3Q/d56dfc3a-db44-4b1d-a477-69f423c2c266/ORIGINAL/d56dfc3a-db44-4b1d-a477-69f423c2c266.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lmf4263tet-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/c66c7181-554b-4f5a-a79c-374193c271bf/E4RM3Q/250719PV4U/PDF/250719PV4U.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "d0696d52b880490fa70475d7e2bfe6039cbce05092474478d97d7a59fbe19b4e",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMF4263TET",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/c66c7181-554b-4f5a-a79c-374193c271bf/E4RM3Q/250719PV4U/PDF/250719PV4U.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-loc8h39x-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/e319f7f9-d8d6-4852-8483-6d34e7056cbd/E4RM3Q/250315CW3F/PDF/250315CW3F.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "5a7ff5c2e2e3d37276d996854a905c4681d853be439a642ec01521e3c61e0b9d",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LOC8H39X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/e319f7f9-d8d6-4852-8483-6d34e7056cbd/E4RM3Q/250315CW3F/PDF/250315CW3F.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lox8p87wz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://api.electrolux-medialibrary.com/asset/725be790-35ed-40de-8a93-055cb2d5c47d/E4RM3Q/260127ZADX/PDF/260127ZADX.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "bf4e756be2a5a08ad26c5971cb4dae83c22a850c631dff4c623ce28d93611a7f",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LOX8P87WZ",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/725be790-35ed-40de-8a93-055cb2d5c47d/E4RM3Q/260127ZADX/PDF/260127ZADX.pdf"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF4P56X",
+    "poradie": 1,
+    "zdroj": "https://api.electrolux-medialibrary.com/asset/101f5e12-b74c-44b1-b357-06d0a1994ed5/E4RM3Q/01cc705f-70d2-4297-af46-f055a6e08a53/ORIGINAL/01cc705f-70d2-4297-af46-f055a6e08a53.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lrs5se88s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/683e50cb-005e-47ac-a662-05b94f1ef639/260428TFW2-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "88eab646aa6eec8352c88ca797385a2f49d2e3768f923f45374a0a1a0c8fb8c4",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LRS5SE88S",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/683e50cb-005e-47ac-a662-05b94f1ef639/260428TFW2-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lvk7e06gz-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://electrolux.bynder.com/asset/5abeed32-52d3-4546-993b-b28f8fee1f23/260708RNAN-pdf.pdf",
+  "pridane": "2026-12-18",
+  "sha256": "fbae4109bcf5a6b4cdd4422792caf7810fe0faf697923aad3612e89a22b3ba41",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "LVK7E06GZ",
+    "poradie": 1,
+    "zdroj": "https://electrolux.bynder.com/asset/5abeed32-52d3-4546-993b-b28f8fee1f23/260708RNAN-pdf.pdf"
    }
   ]
  },
