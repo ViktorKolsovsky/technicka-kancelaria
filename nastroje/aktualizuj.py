@@ -25,8 +25,9 @@ from zostav import KATEGORIE, nacitaj, obsah_js
 sys.path.insert(0, str(KOREN / "zdroje"))
 import bsh  # noqa: E402
 import electrolux  # noqa: E402
+import hgr  # noqa: E402
 
-VYROBCOVIA = {z: m for m in (bsh, electrolux) for z in m.ZNACKY}
+VYROBCOVIA = {z: m for m in (bsh, electrolux, hgr) for z in m.ZNACKY}
 DNES = datetime.date.today().isoformat()
 
 
@@ -98,7 +99,19 @@ def precitaj_list(pdf, je_strana_vykresov, ako_strana=False):
 
 
 def najdi_list(zdroj, znacka, model, cache):
-    """(adresa, text, výkresy) overeného listu, alebo (None, dôvod, skúšané adresy)."""
+    """(adresa, text, výkresy) overeného dokumentu, alebo (None, dôvod, skúšané adresy)."""
+    if hasattr(zdroj, "najdi"):
+        url, text, obrazky = zdroj.najdi(znacka, model, lambda u: stiahni(u, cache))
+        if not url:
+            return url, text, obrazky
+        vykresy = []
+        for o in obrazky:
+            im = Image.open(io.BytesIO(o))
+            if je_vykres(im):
+                b = io.BytesIO()
+                im.convert("L").save(b, "WEBP", quality=88)
+                vykresy.append(b.getvalue())
+        return url, text, vykresy
     adresy = list(zdroj.adresy_listov(znacka, model))
     dovod = getattr(zdroj, "NENAJDENE", "výrobca list na oficiálnej adrese nemá")
     for url in adresy:
@@ -216,7 +229,7 @@ def main():
             skontrolovane[f"{znacka} {model}"] = {"kedy": DNES, "zdroj": None}
             continue
         skontrolovane[f"{znacka} {model}"] = {"kedy": DNES, "zdroj": url}
-        precitane = zdroj.zaznam(znacka, model, k, text, url) if "/cs-CZ/" in url else None
+        precitane = zdroj.zaznam(znacka, model, k, text, url) if "/de-DE/" not in url else None
         if d is None:
             if not precitane:
                 kandidat({"typ": "novy-model", "znacka": znacka, "model": model, "kategoria": k, "zdroj": url,

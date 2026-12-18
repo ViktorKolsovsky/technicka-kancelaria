@@ -2406,7 +2406,7 @@
     "580–590 (pod deskou 600) × min. 560 × 560"
    ]
   ],
-  "source": null,
+  "source": "https://www.candy-home.com/cs_CZ/products/33703874-ca6-np5b3ehtb",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (candy-home.com)."
  },
@@ -2430,7 +2430,7 @@
     "580–590 (pod deskou 600) × min. 560 × 560"
    ]
   ],
-  "source": null,
+  "source": "https://www.candy-home.com/cs_CZ/products/33704005-ca6-np5b3lytb",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (candy-home.com)."
  },
@@ -3633,14 +3633,18 @@
  {
   "brand": "Haier",
   "model": "HWO60SM2B3BH",
-  "has": false,
-  "a": null,
-  "b": null,
-  "c": null,
-  "tags": [],
-  "f": {},
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
   "rows": [],
-  "source": null,
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703244-hwo60sm2b3bh",
   "verify": false,
   "note": null
  },
@@ -3692,7 +3696,7 @@
     "590 × 560 × 560"
    ]
   ],
-  "source": null,
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704234-hwo60sm2fk3bh",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (haier-europe.com). Hloubka 548,5 + 20 mm čelo."
  },
@@ -12550,6 +12554,1419 @@
    ]
   ],
   "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HB978GMB1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NPL4K23EHBB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "560mm x 560mm x 600mm"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704556-ca6-npl4k23ehbb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP9AB3FYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "580x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704499-ca6-np9ab3fytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP9AT3FHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "580x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704498-ca6-np9at3fhtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "P CI30BCI642CBB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33900726-p-ci30bci642cbb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "P CI30BCVW6BB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33900725-p-ci30bcvw6bb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "P CI25XCI642C/E",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33900722-p-ci25xci642c-e",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CP605XL/ECH64C",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "H600xW595xD555"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33900720-f-cp605xl-ech64c",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CP602X/ECH64CC",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "H600xW595xD555"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33900713-f-cp602x-ech64cc",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CM955NRL/CA",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704188-f-cm955nrl-ca",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "P CI 27BCH64CCB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "H590xW560xD560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33900710-p-ci-27bch64ccb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP5B3HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703851-ca6-np5b3htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP5B3YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703862-ca6-np5b3ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 N3T1CTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703859-ca6-n3t1ctb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP5B3YTX",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703856-ca6-np5b3ytx",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP3T3HTX",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703892-ca6-np3t3htx",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP5B3EHTX",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703873-ca6-np5b3ehtx",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP3T3HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703955-ca6-np3t3htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP5B3HTX",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703894-ca6-np5b3htx",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "C6 NP3T3HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704157-c6-np3t3htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F MCIDC N602/CA",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704193-f-mcidc-n602-ca",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F IDC X602/CA",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704186-f-idc-x602-ca",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CM955NRL",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704185-f-cm955nrl",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CT612X/1",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704278-f-ct612x-1",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F MCIDC X605/CA",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704197-f-mcidc-x605-ca",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CID X100",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704308-f-cid-x100",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F CM825NR",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704292-f-cm825nr",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F IDC N100",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704353-f-idc-n100",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F IDCP X625 L",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704339-f-idcp-x625-l",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F IDC B100",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704338-f-idc-b100",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP3T3EHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704394-ca6-np3t3ehtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F IDCP N615 L",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585 X 560 X 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704370-f-idcp-n615-l",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "F ACDI Z600 L",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "585 X 560 X 560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704396-f-acdi-z600-l",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP3AT3EHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.candy-home.com/cs_CZ/products/33704395-ca6-np3at3ehtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID2L4F43EABB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "560mm x 560mm x 600mm"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704557-h6-id2l4f43eabb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID29AG5FYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "595x595x568"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704493-h6-id29ag5fytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID48C5SYTBE",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704517-h6-id48c5sytbe",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID68AP5YTBE",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704516-h6-id68ap5ytbe",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID2P3B3VHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704387-h6-id2p3b3vhtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID2P3B4VYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704352-h6-id2p3b4vytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO60SM4FK3BH",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704235-hwo60sm4fk3bh",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID2P5B5EYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704155-h6-id2p5b5eytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID25G5HTB1",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704154-h6-id25g5htb1",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID2P3B3EHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33704153-h6-id2p3b3ehtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID2P5B3YTX",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703988-h6-id2p5b3ytx",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID23B4HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "H590xW560xD561"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703953-h6-id23b4htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID25B3LYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "H590xW560xD561"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703952-h6-id25b3lytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID68M5YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703946-h6-id68m5ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID68C5SYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703939-h6-id68c5sytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G5SHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703935-h6-id46g5shtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G3SHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703934-h6-id46g3shtb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID48C5HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703908-h6-id48c5htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G5SYTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703905-h6-id46g5sytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID68C5YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703887-h6-id68c5ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID48C5YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703886-h6-id48c5ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID66C3YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703885-h6-id66c3ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G5HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703883-h6-id46g5htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID66G5YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703844-h6-id66g5ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G5YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703813-h6-id46g5ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G3YTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703812-h6-id46g3ytb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID46G3HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590x560x560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703809-h6-id46g3htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H6 ID25G3HTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "590 x 560 x 560"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703808-h6-id25g3htb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO45NM6SXB2",
+  "has": true,
+  "a": 455,
+  "b": 596,
+  "c": 546,
+  "tags": [
+   "Kompaktní 450",
+   "Parní"
+  ],
+  "f": {
+   "t": "k",
+   "p": "a"
+  },
+  "rows": [
+   [
+    "Výklenek (údaj výrobce)",
+    "594 X 455 X 533"
+   ]
+  ],
+  "source": "https://www.haier-europe.com/cs_CZ/products/33703464-hwo45nm6sxb2",
   "verify": false,
   "note": null
  }

@@ -443,5 +443,555 @@
   "kategoria": "kavovary",
   "zdroj": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BI910C1M1.pdf",
   "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Candy",
+  "model": "CBT6130/3X",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/36901045-cbt6130-3x",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "vysuvny",
+    "vyrobca": "integrovany"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Candy",
+  "model": "CFT610/4W/1",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/36901731-cft610-4w-1",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "podvesny",
+    "vyrobca": "integrovany"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "digestore",
+  "znacka": "Candy",
+  "model": "CPY5MBG",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/36901641-cpy5mbg",
+  "hodnoty": [
+   {
+    "pole": "type",
+    "v_databaze": "kominovy",
+    "vyrobca": "integrovany"
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CA20FMW7NG",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/38900784-ca20fmw7ng",
+  "hodnoty": [
+   {
+    "pole": "c",
+    "v_databaze": 364,
+    "vyrobca": 344
+   }
+  ]
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CDIC6S647MCAR1",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803685-cdic6s647mcar1",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CIFC6S647MCAR",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803686-cifc6s647mcar",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CIFC6647CCBB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803669-cifc6647ccbb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CII647CCAR",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803666-cii647ccar",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CDH30",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33802962-cdh30",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CTP643C/YEP",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803136-ctp643c-yep",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CHG6BFB4WB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803172-chg6bfb4wb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CHW6LBX/4U2",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803208-chw6lbx-4u2",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CHW23X",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803292-chw23x",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CI642CBB/1",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803265-ci642cbb-1",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CI642SCBB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803350-ci642scbb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CVG6BR4WTB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803483-cvg6br4wtb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CHG6BF4WTX",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803487-chg6bf4wtx",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CVG74WTB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803484-cvg74wtb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CI642CA",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/33803619-ci642ca",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CTS6CBP8XWIFI",
+  "kategoria": "digestore",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/36901979-cts6cbp8xwifi",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Candy",
+  "model": "CDG6CBP8BWIFI",
+  "kategoria": "digestore",
+  "zdroj": "https://www.candy-home.com/cs_CZ/products/36901972-cdg6cbp8bwifi",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "mycky",
+  "znacka": "Hoover",
+  "model": "HI 6B4S1PTA",
+  "zdroj": "https://www.hoover-home.com/cs_CZ/products/32901641-hi-6b4s1pta",
+  "hodnoty": [
+   {
+    "pole": "b",
+    "v_databaze": 598,
+    "vyrobca": 597
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "mikrovlnky",
+  "znacka": "Haier",
+  "model": "H4MWID49G6NQB",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/38900761-h4mwid49g6nqb",
+  "hodnoty": [
+   {
+    "pole": "c",
+    "v_databaze": 585,
+    "vyrobca": 565
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "mikrovlnky",
+  "znacka": "Haier",
+  "model": "HWO38MG2HXB",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/38900733-hwo38mg2hxb",
+  "hodnoty": [
+   {
+    "pole": "c",
+    "v_databaze": 407,
+    "vyrobca": 396
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "mikrovlnky",
+  "znacka": "Haier",
+  "model": "HWO38MG2IHXBD",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/38900745-hwo38mg2ihxbd",
+  "hodnoty": [
+   {
+    "pole": "c",
+    "v_databaze": 476,
+    "vyrobca": 456
+   }
+  ]
+ },
+ {
+  "typ": "rozpor",
+  "kategoria": "mycky",
+  "znacka": "Haier",
+  "model": "XI 6B0M3BB",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/32901918-xi-6b0m3bb",
+  "hodnoty": [
+   {
+    "pole": "b",
+    "v_databaze": 598,
+    "vyrobca": 597
+   }
+  ]
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIFS64MCARW",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803724-haifs64mcarw",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTSJ86TFTCF/1",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803295-hamtsj86tftcf-1",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAPY6KS2BLC",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36902038-hapy6ks2blc",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCB66MCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803678-hamtcb66mcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIFS64DCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803680-haifs64dcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIFS64MCAR",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803689-haifs64mcar",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIDFS64MCAR",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803703-haidfs64mcar",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIS64MCAR",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803688-hais64mcar",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCB56IRCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803653-hamtcb56ircs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HA2MT68DCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803679-ha2mt68dcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCBP86TFTCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803387-hamtcbp86tftcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCBP56TFTCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803392-hamtcbp56tftcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCB86IWCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803654-hamtcb86iwcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HA2MTCBP58IRB1S",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803390-ha2mtcbp58irb1s",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCBP86IRCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803398-hamtcbp86ircs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTCB56IRB1S",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803410-hamtcb56irb1s",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIFB64TFTCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803413-haifb64tftcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIF64DCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803558-haif64dcs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMT66IRCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803556-hamt66ircs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIF64IRB1S",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803555-haif64irb1s",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAHG6BF4TX",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803499-hahg6bf4tx",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAHG7W5TEB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803498-hahg7w5teb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAVG5D4TB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803495-havg5d4tb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAVG7WL4BPB",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803491-havg7wl4bpb",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAIFB54IRCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803416-haifb54ircs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTB56IRB1S",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803412-hamtb56irb1s",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAMTB86IRCS",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803399-hamtb86ircs",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HA2MTB58IWB1S",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33803385-ha2mtb58iwb1s",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAISJ64MC",
+  "kategoria": "varne-desky",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/33802774-haisj64mc",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAPY52ES6BEE",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36902002-hapy52es6bee",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HATSI120BCS6BVOC",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901997-hatsi120bcs6bvoc",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HAPY72ES6XGG",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901992-hapy72es6xgg",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HADG9CBS4BWIFI",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901933-hadg9cbs4bwifi",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HABT6CBS6XBSLC",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901960-habt6cbs6xbslc",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HATS9CBS6BPLWI",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901925-hats9cbs6bplwi",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
+ },
+ {
+  "typ": "novy-model",
+  "znacka": "Haier",
+  "model": "HADD9SS6B",
+  "kategoria": "digestore",
+  "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901697-hadd9ss6b",
+  "dovod": "z listu sa nedali jednoznačne prečítať rozmery alebo typ"
  }
 ]

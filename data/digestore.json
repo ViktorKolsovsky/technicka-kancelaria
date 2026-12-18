@@ -3848,7 +3848,8 @@
   "electric": 65,
   "note": "Rozpor v zdroji: bezpečnostné pokyny uvádzajú 65 cm pre plyn, tabuľka 75 cm; uvedené 75. Priemer odťahu a rozmery v návode nie sú. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://dwn.alza.cz/manual/90933",
-  "sourceLabel": "návod u predajcu (zdroj)"
+  "sourceLabel": "návod u predajcu (zdroj)",
+  "ductDiameter": "Ø 150 mm"
  },
  {
   "brand": "CANDY",
@@ -3870,7 +3871,8 @@
   "electric": 65,
   "note": "Návod pre CCE116/1XGG. Jeden údaj 650–750 mm pre plyn aj elektriku, uvedená dolná hranica. Hostiteľ PDF nie je oficiálna doména výrobcu. Priemer odťahu nie je označený (číslo 150 v diagrame nejasné). Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://d15v10x8t3bz3x.cloudfront.net/Libretti/2025/4/17442036/MAN-000190994_000",
-  "sourceLabel": "predajca (zdroj)"
+  "sourceLabel": "predajca (zdroj)",
+  "ductDiameter": "Ø 150 mm"
  },
  {
   "brand": "CANDY",
@@ -4500,7 +4502,8 @@
   "electric": 65,
   "note": "Návod uvádza CFT610/4W (bez '/1'), pokrýva aj 5X, 4N a 5S. Plyn 75 cm vs. upozornenie 65 cm, rozpor v zdroji. Priemer nie je uvedený. Údaje nie sú z oficiálnej stránky výrobcu alebo obsahujú rozpor – pred montážou skontrolovať v návode.",
   "source": "https://www.notice-facile.com/en/manual/331776/candy+cft610-5x-cft610-4w-cft610-4n-cft610-5s",
-  "sourceLabel": "návod u predajcu (zdroj)"
+  "sourceLabel": "návod u predajcu (zdroj)",
+  "ductDiameter": "Ø 120 mm"
  },
  {
   "brand": "CANDY",
@@ -5277,5 +5280,113 @@
   "note": "VxŠxH: rozmery 203 × 598 × 290 mm. Výrez 162 × 526 × 290 mm.",
   "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LI63LB526.pdf",
   "sourceLabel": "technický list"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CPY6MIBP",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: 290 × 530 × 306 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36902036-cpy6mibp",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CBG640/2X",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: 280 × 520 × 283 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36900928-cbg640-2x",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CSD76MX",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 120 mm",
+  "note": "VxŠxH: 140 × 600 × 500 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901646-csd76mx",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CFT610/5X/1",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 120 mm",
+  "note": "VxŠxH: 80 × 600 × 465 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901729-cft610-5x-1",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CCE160XGG",
+  "status": "problem",
+  "type": "kominovy",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: 836 × 600 × 450 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901719-cce160xgg",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CBT625/2B/1",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: 176 × 600 × 430 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901737-cbt625-2b-1",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CFT610/4N/1",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 120 mm",
+  "note": "VxŠxH: 80 × 600 × 465 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901732-cft610-4n-1",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CBG625/1X/4U",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 150 mm",
+  "note": "VxŠxH: 130 × 520 × 280 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901875-cbg625-1x-4u",
+  "sourceLabel": "stránka výrobcu"
+ },
+ {
+  "brand": "CANDY",
+  "model": "CFT610/5S/1/4U",
+  "status": "problem",
+  "type": "integrovany",
+  "gas": null,
+  "electric": null,
+  "ductDiameter": "Ø 120 mm",
+  "note": "VxŠxH: 80 × 600 × 465 mm. Odstupy od varnej dosky výrobca na stránke neuvádza.",
+  "source": "https://www.candy-home.com/cs_CZ/products/36901877-cft610-5s-1-4u",
+  "sourceLabel": "stránka výrobcu"
  }
 ]

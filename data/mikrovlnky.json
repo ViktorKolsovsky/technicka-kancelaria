@@ -1365,21 +1365,25 @@
     "362 × 560 × min. 340"
    ]
   ],
-  "source": null,
+  "source": "https://www.candy-home.com/cs_CZ/products/38900784-ca20fmw7ng",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (candy-home.com). Hloubka 343,5 + 20 mm čelo."
  },
  {
   "brand": "Candy",
   "model": "CA38FMW8NB",
-  "has": false,
-  "a": null,
-  "b": null,
-  "c": null,
-  "tags": [],
-  "f": {},
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 320,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
   "rows": [],
-  "source": null,
+  "source": "https://www.candy-home.com/cs_CZ/products/38900787-ca38fmw8nb",
   "verify": false,
   "note": null
  },
@@ -1456,14 +1460,18 @@
  {
   "brand": "Candy",
   "model": "MICG25GDFB",
-  "has": false,
-  "a": null,
-  "b": null,
-  "c": null,
-  "tags": [],
-  "f": {},
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 401,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
   "rows": [],
-  "source": null,
+  "source": "https://www.candy-home.com/cs_CZ/products/38900736-micg25gdfb",
   "verify": false,
   "note": null
  },
@@ -1977,7 +1985,7 @@
     "440–450 × min. 560 × min. 560"
    ]
   ],
-  "source": null,
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900761-h4mwid49g6nqb",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (haier-europe.com)."
  },
@@ -2015,7 +2023,7 @@
     "380 × 560 × min. 550"
    ]
   ],
-  "source": null,
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900733-hwo38mg2hxb",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (haier-europe.com)."
  },
@@ -2039,7 +2047,7 @@
     "380 × 560 × min. 550"
    ]
   ],
-  "source": null,
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900745-hwo38mg2ihxbd",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (haier-europe.com)."
  },
@@ -4214,6 +4222,834 @@
    ]
   ],
   "source": "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/BF922L1B1.pdf",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW725GDB 011",
+  "has": true,
+  "a": 292,
+  "b": 480,
+  "c": 352,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400014-cmw725gdb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW523SDB 011",
+  "has": true,
+  "a": 292,
+  "b": 480,
+  "c": 337,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400015-cmw523sdb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW723GDB 011",
+  "has": true,
+  "a": 292,
+  "b": 480,
+  "c": 337,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400016-cmw723gdb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW323GDS 011",
+  "has": true,
+  "a": 292,
+  "b": 480,
+  "c": 337,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400024-cmw323gds-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW320SMB 011",
+  "has": true,
+  "a": 242,
+  "b": 445,
+  "c": 328,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400010-cmw320smb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW320SMW 011",
+  "has": true,
+  "a": 242,
+  "b": 445,
+  "c": 328,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400013-cmw320smw-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW320SDB 011",
+  "has": true,
+  "a": 242,
+  "b": 445,
+  "c": 328,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400012-cmw320sdb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW520SMB 011",
+  "has": true,
+  "a": 242,
+  "b": 445,
+  "c": 328,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400011-cmw520smb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW520GDB 011",
+  "has": true,
+  "a": 242,
+  "b": 445,
+  "c": 328,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/37400007-cmw520gdb-011",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMXG20DR",
+  "has": true,
+  "a": 259,
+  "b": 440,
+  "c": 358,
+  "tags": [
+   "Volně stojící",
+   "Gril"
+  ],
+  "f": {
+   "t": "f",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000257-cmxg20dr",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMXG22DW",
+  "has": true,
+  "a": 290,
+  "b": 461,
+  "c": 365,
+  "tags": [
+   "Volně stojící",
+   "Gril"
+  ],
+  "f": {
+   "t": "f",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000263-cmxg22dw",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMXW22DW",
+  "has": true,
+  "a": 290,
+  "b": 461,
+  "c": 365,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000260-cmxw22dw",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMGA25TNDB",
+  "has": true,
+  "a": 281,
+  "b": 483,
+  "c": 420,
+  "tags": [
+   "Volně stojící",
+   "Gril"
+  ],
+  "f": {
+   "t": "f",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000974-cmga25tndb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMWA23TNDB",
+  "has": true,
+  "a": 281,
+  "b": 483,
+  "c": 389,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000977-cmwa23tndb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMGA23TNDB",
+  "has": true,
+  "a": 281,
+  "b": 483,
+  "c": 406,
+  "tags": [
+   "Volně stojící",
+   "Gril"
+  ],
+  "f": {
+   "t": "f",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000975-cmga23tndb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW20TNMB",
+  "has": true,
+  "a": 262,
+  "b": 452,
+  "c": 346,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000980-cmw20tnmb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW20SMB",
+  "has": true,
+  "a": 258,
+  "b": 440,
+  "c": 358,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000999-cmw20smb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMWA20SDLW",
+  "has": true,
+  "a": 262,
+  "b": 452,
+  "c": 335,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000992-cmwa20sdlw",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMWA20SDLB",
+  "has": true,
+  "a": 262,
+  "b": 452,
+  "c": 335,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38000990-cmwa20sdlb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CMW20SMW",
+  "has": true,
+  "a": 258,
+  "b": 440,
+  "c": 358,
+  "tags": [
+   "Volně stojící"
+  ],
+  "f": {
+   "t": "f"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38001001-cmw20smw",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA4MWNSB6N",
+  "has": true,
+  "a": 454,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900781-ca4mwnsb6n",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA4MWNBB6N",
+  "has": true,
+  "a": 454,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900780-ca4mwnbb6n",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA20FMW7NB",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 344,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900786-ca20fmw7nb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FMW8NG",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 320,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900785-ca38fmw8ng",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FL7N20WXB",
+  "has": true,
+  "a": 385,
+  "b": 595,
+  "c": 337,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900825-ca38fl7n20wxb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FLMW7NB",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 401,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900788-ca38flmw7nb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38F2K7NXBB",
+  "has": true,
+  "a": 384,
+  "b": 595,
+  "c": 339,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900832-ca38f2k7nxbb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FL7NWBX",
+  "has": true,
+  "a": 390,
+  "b": 595,
+  "c": 314,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900827-ca38fl7nwbx",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FL7N25WXB",
+  "has": true,
+  "a": 385,
+  "b": 595,
+  "c": 368,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900826-ca38fl7n25wxb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38SMXF8XS",
+  "has": true,
+  "a": 393,
+  "b": 595,
+  "c": 316,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900839-ca38smxf8xs",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38SMBF7XS",
+  "has": true,
+  "a": 393,
+  "b": 595,
+  "c": 316,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "t": "v",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900838-ca38smbf7xs",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA38FL7NWXW",
+  "has": true,
+  "a": 385,
+  "b": 595,
+  "c": 368,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/38900833-ca38fl7nwxw",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38SIDBF7XS",
+  "has": true,
+  "a": 393,
+  "b": 595,
+  "c": 316,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "t": "v",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900842-h38sidbf7xs",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38DMWID26NB",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 456,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900803-h38dmwid26nb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38DMWID46NB",
+  "has": true,
+  "a": 382,
+  "b": 595,
+  "c": 492,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "t": "v",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900792-h38dmwid46nb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38FMWID2S7",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900791-h38fmwid2s7",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38MWID4ID27N",
+  "has": true,
+  "a": 388,
+  "b": 595,
+  "c": 401,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900779-h38mwid4id27n",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38FMWID627N",
+  "has": true,
+  "a": 382,
+  "b": 594,
+  "c": 388,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "t": "v",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900778-h38fmwid627n",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H38FMWID4ID27N",
+  "has": true,
+  "a": 386,
+  "b": 594,
+  "c": 317,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900777-h38fmwid4id27n",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H4MWID69P6NQB",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900766-h4mwid69p6nqb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H4MWID69C6NQB",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900764-h4mwid69c6nqb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H4MWID49C6NQB",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900763-h4mwid49c6nqb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "H4MWID29G6NQB",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 565,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900758-h4mwid29g6nqb",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO45NB2H0X1",
+  "has": true,
+  "a": 454,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Vestavná"
+  ],
+  "f": {
+   "t": "v"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900691-hwo45nb2h0x1",
+  "verify": false,
+  "note": null
+ },
+ {
+  "brand": "Haier",
+  "model": "HWO45NB4B0B1",
+  "has": true,
+  "a": 455,
+  "b": 595,
+  "c": 540,
+  "tags": [
+   "Vestavná",
+   "Gril"
+  ],
+  "f": {
+   "t": "v",
+   "g": "a"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/38900686-hwo45nb4b0b1",
   "verify": false,
   "note": null
  }

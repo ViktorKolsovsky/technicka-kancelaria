@@ -736,24 +736,19 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "CANDY",
-  "model": "CDG6CBG",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "HOOVER",
   "model": "HHT6300/2X",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "HAIER",
-  "model": "HATS6CBS4BWIFI",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HHT6300/2X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -914,7 +909,16 @@
   "znacka": "HOOVER",
   "model": "HGM900X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HGM900X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1292,7 +1296,16 @@
   "znacka": "CANDY",
   "model": "CBT60RBG",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CBT60RBG",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1331,13 +1344,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "HAIER",
-  "model": "HADG6CBS4BWIFI",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "TEKA",
   "model": "DBB 60",
   "ine": [],
@@ -1361,13 +1367,6 @@
   "kategoria": "digestore",
   "znacka": "FABER",
   "model": "STILO",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "HAIER",
-  "model": "HATS9CBS4BWIFI",
   "ine": [],
   "hladane": []
  },
@@ -1444,7 +1443,16 @@
   "znacka": "CANDY",
   "model": "CBT6130/3X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901045-cbt6130-3x"
+    ],
+    "dotaz": "CBT6130/3X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1458,14 +1466,32 @@
   "znacka": "CANDY",
   "model": "CCE116/1X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901015-cce116-1x"
+    ],
+    "dotaz": "CCE116/1X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "CANDY",
   "model": "CCE160X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CCE160X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1759,14 +1785,32 @@
   "znacka": "CANDY",
   "model": "CFT610/4W/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901731-cft610-4w-1"
+    ],
+    "dotaz": "CFT610/4W/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "CANDY",
   "model": "CPY5MBG",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901641-cpy5mbg"
+    ],
+    "dotaz": "CPY5MBG",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1914,6 +1958,134 @@
   "model": "GI87D91CB",
   "ine": [],
   "hladane": []
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CPY6MIBP",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36902036-cpy6mibp"
+    ],
+    "dotaz": "CPY6MIBP",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CBG640/2X",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36900928-cbg640-2x"
+    ],
+    "dotaz": "CBG640/2X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CSD76MX",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901646-csd76mx"
+    ],
+    "dotaz": "CSD76MX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CFT610/5X/1",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901729-cft610-5x-1"
+    ],
+    "dotaz": "CFT610/5X/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CCE160XGG",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901719-cce160xgg"
+    ],
+    "dotaz": "CCE160XGG",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CBT625/2B/1",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901737-cbt625-2b-1"
+    ],
+    "dotaz": "CBT625/2B/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CFT610/4N/1",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901732-cft610-4n-1"
+    ],
+    "dotaz": "CFT610/4N/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "digestore",
+  "znacka": "CANDY",
+  "model": "CFT610/5S/1/4U",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901877-cft610-5s-1-4u"
+    ],
+    "dotaz": "CFT610/5S/1/4U",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2650,35 +2822,80 @@
   "znacka": "Candy",
   "model": "BCBF 192 F",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBF192F",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "BCBS 172FTNPU",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBS172FTNPU",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "BCBS 174 TT/N",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBS174TT/N",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "CRU 160 NE",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CRU160NE",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "CRU 164 NE",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CRU164NE",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -2804,7 +3021,16 @@
   "znacka": "Haier",
   "model": "HATL 174",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HATL174",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -3028,14 +3254,32 @@
   "znacka": "Candy",
   "model": "BCBF 174 FT/N",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBF174FT/N",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "BCBS 184 NPU",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBS184NPU",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4092,6 +4336,326 @@
   ]
  },
  {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CUS68EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37900596-cus68ew"
+    ],
+    "dotaz": "CUS68EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CBL5519EVW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901391-cbl5519evw"
+    ],
+    "dotaz": "CBL5519EVW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CIO 225 EE/N",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901253-cio-225-ee-n"
+    ],
+    "dotaz": "CIO 225 EE/N",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CFBD 2450/2EH",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901570-cfbd-2450-2eh"
+    ],
+    "dotaz": "CFBD 2450/2EH",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CMLS68EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901602-cmls68ew"
+    ],
+    "dotaz": "CMLS68EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CM4SE68W",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901601-cm4se68w"
+    ],
+    "dotaz": "CM4SE68W",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CMS518EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901586-cms518ew"
+    ],
+    "dotaz": "CMS518EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CNBQL3518EV",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901731-cnbql3518ev"
+    ],
+    "dotaz": "CNBQL3518EV",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CM4S59EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901636-cm4s59ew"
+    ],
+    "dotaz": "CM4S59EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CNBQT3519EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901737-cnbqt3519ew"
+    ],
+    "dotaz": "CNBQT3519EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CNBQT3719EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901736-cnbqt3719ew"
+    ],
+    "dotaz": "CNBQT3719EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "CNBQT3518E",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901732-cnbqt3518e"
+    ],
+    "dotaz": "CNBQT3518E",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "ECNBQT3518E",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901763-ecnbqt3518e"
+    ],
+    "dotaz": "ECNBQT3518E",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "ECNBQL3518EV",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901762-ecnbql3518ev"
+    ],
+    "dotaz": "ECNBQL3518EV",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Candy",
+  "model": "ECNBQT3519EW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901764-ecnbqt3519ew"
+    ],
+    "dotaz": "ECNBQT3519EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Haier",
+  "model": "HATL 174 DE",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901565-hatl-174-de"
+    ],
+    "dotaz": "HATL 174 DE",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Haier",
+  "model": "HBQW7519D",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901784-hbqw7519d"
+    ],
+    "dotaz": "HBQW7519D",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Haier",
+  "model": "HBQW5719E",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901770-hbqw5719e"
+    ],
+    "dotaz": "HBQW5719E",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Haier",
+  "model": "EHBQW5519E",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901767-ehbqw5519e"
+    ],
+    "dotaz": "EHBQW5519E",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "lednice",
+  "znacka": "Haier",
+  "model": "EHBQW5518E",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901765-ehbqw5518e"
+    ],
+    "dotaz": "EHBQW5518E",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "HK634200XB",
@@ -4513,133 +5077,304 @@
   "znacka": "Candy",
   "model": "CC 64 CH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33801788-cc64ch"
+    ],
+    "dotaz": "CC64CH",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CDK6GF4WEKB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33802752-cdk6gf4wekb"
+    ],
+    "dotaz": "CDK6GF4WEKB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CEH6DXECTT/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803263-ceh6dxectt-1"
+    ],
+    "dotaz": "CEH6DXECTT/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CH 64 CCB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CH64CCB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CH 64 DVT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CH64DVT",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CH 64 XB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33801795-ch64xb"
+    ],
+    "dotaz": "CH64XB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CHG6LPX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHG6LPX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CHW6BR4WGTGH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHW6BR4WGTGH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CHW6BR4WGTWA",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHW6BR4WGTWA",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CHW6LBB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33801977-chw6lbb"
+    ],
+    "dotaz": "CHW6LBB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CIB633CTP",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIB633CTP",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CID 30/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CID30/1",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CID 30/G3",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CID30/G3",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CIS642SCTT/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIS642SCTT/1",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CIS642SCTT/4U",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIS642SCTT/4U",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CSG6B/4U2",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803206-csg6b-4u2"
+    ],
+    "dotaz": "CSG6B/4U2",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CTP32SC/E1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CTP32SC/E1",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CTPJ644MCWIFI",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CTPJ644MCWIFI",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CVG6BR4WPB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CVG6BR4WPB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -5017,35 +5752,80 @@
   "znacka": "Haier",
   "model": "HAH64EXCP",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33803015-hah64excp"
+    ],
+    "dotaz": "HAH64EXCP",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Haier",
   "model": "HAHG7W5HEB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HAHG7W5HEB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Hoover",
   "model": "HGV64SMTCG B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HGV64SMTCGB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Hoover",
   "model": "HH 64 DCT",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products/33801928-hh64dct"
+    ],
+    "dotaz": "HH64DCT",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Hoover",
   "model": "HH64DBB3P",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HH64DBB3P",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -5346,42 +6126,96 @@
   "znacka": "Candy",
   "model": "CHG6BF4WPX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHG6BF4WPX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CHW6BF4WPX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHW6BF4WPX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CI642MCBB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803192-ci642mcbb"
+    ],
+    "dotaz": "CI642MCBB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CIB633V4TP",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIB633V4TP",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CM6PBRX/4U2",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803207-cm6pbrx-4u2"
+    ],
+    "dotaz": "CM6PBRX/4U2",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CVFG6BF4PB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803422-cvfg6bf4pb"
+    ],
+    "dotaz": "CVFG6BF4PB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -5507,28 +6341,64 @@
   "znacka": "Haier",
   "model": "AIH6IESCE",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "AIH6IESCE",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Haier",
   "model": "HA2MTSJP58MB1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HA2MTSJP58MB1",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Hoover",
   "model": "HDI 30",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HDI30",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Hoover",
   "model": "HHG6DDVX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HHG6DDVX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -6536,6 +7406,118 @@
   ]
  },
  {
+  "kategoria": "varne-desky",
+  "znacka": "Candy",
+  "model": "CH64CCB/4U2",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803209-ch64ccb-4u2"
+    ],
+    "dotaz": "CH64CCB/4U2",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Candy",
+  "model": "CIH8I4CF",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803477-cih8i4cf"
+    ],
+    "dotaz": "CIH8I4CF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Candy",
+  "model": "CIH8I4CE",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803476-cih8i4ce"
+    ],
+    "dotaz": "CIH8I4CE",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Candy",
+  "model": "CIH6I4CF",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803479-cih6i4cf"
+    ],
+    "dotaz": "CIH6I4CF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Candy",
+  "model": "CIH6I4CE",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803478-cih6i4ce"
+    ],
+    "dotaz": "CIH6I4CE",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Haier",
+  "model": "HAB32SC",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33803655-hab32sc"
+    ],
+    "dotaz": "HAB32SC",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Haier",
+  "model": "HAIH6IEMCE",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33803470-haih6iemce"
+    ],
+    "dotaz": "HAIH6IEMCE",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
   "kategoria": "trouby",
   "znacka": "AEG",
   "model": "BEB351111B",
@@ -6680,28 +7662,64 @@
   "znacka": "Candy",
   "model": "FCP602X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCP602X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Candy",
   "model": "FCP815X E0/E",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCP815XE0/E",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Candy",
   "model": "FCT605XL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCT605XL",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Candy",
   "model": "FCT615X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCT615X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -6874,21 +7892,48 @@
   "znacka": "Candy",
   "model": "FCT825BL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCT825BL",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Candy",
   "model": "FCT858XRWF",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCT858XRWF",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Candy",
   "model": "FCTS825XL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCTS825XL",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -7161,91 +8206,208 @@
   "znacka": "Haier",
   "model": "HWO45NM6SXB1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO45NM6SXB1",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM2B3BH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33703244-hwo60sm2b3bh"
+    ],
+    "dotaz": "HWO60SM2B3BH",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM2F3BH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM2F3BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM2F9XH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM2F9XH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM5B9BH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM5B9BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM5F8BH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM5F8BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM5S5BH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM5S5BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM6S5BH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM6S5BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "HWO60SM6TS9BHD",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM6TS9BHD",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Hoover",
   "model": "HBC450 SV",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HBC450SV",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Hoover",
   "model": "HOA 1X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HOA1X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Hoover",
   "model": "HOC3T3188B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HOC3T3188B",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Hoover",
   "model": "HOC5S7478WFS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HOC5S7478WFS",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -8874,6 +10036,150 @@
   ]
  },
  {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "CA6 NPL4K23EHBB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33704556-ca6-npl4k23ehbb"
+    ],
+    "dotaz": "CA6 NPL4K23EHBB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "P CI30BCI642CBB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900726-p-ci30bci642cbb"
+    ],
+    "dotaz": "P CI30BCI642CBB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "P CI30BCVW6BB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900725-p-ci30bcvw6bb"
+    ],
+    "dotaz": "P CI30BCVW6BB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "P CI25XCI642C/E",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900722-p-ci25xci642c-e"
+    ],
+    "dotaz": "P CI25XCI642C/E",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "F CP605XL/ECH64C",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900720-f-cp605xl-ech64c"
+    ],
+    "dotaz": "F CP605XL/ECH64C",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "F CP602X/ECH64CC",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900713-f-cp602x-ech64cc"
+    ],
+    "dotaz": "F CP602X/ECH64CC",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Candy",
+  "model": "P CI 27BCH64CCB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900710-p-ci-27bch64ccb"
+    ],
+    "dotaz": "P CI 27BCH64CCB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Haier",
+  "model": "H6 ID2L4F43EABB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33704557-h6-id2l4f43eabb"
+    ],
+    "dotaz": "H6 ID2L4F43EABB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "trouby",
+  "znacka": "Haier",
+  "model": "HWO45NM6SXB2",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33703464-hwo45nm6sxb2"
+    ],
+    "dotaz": "HWO45NM6SXB2",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
   "model": "KME721000M",
@@ -9004,7 +10310,16 @@
   "znacka": "Candy",
   "model": "MIC G 25 GDFW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MICG25GDFW",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -9088,56 +10403,128 @@
   "znacka": "Candy",
   "model": "CA38FMW8NB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900787-ca38fmw8nb"
+    ],
+    "dotaz": "CA38FMW8NB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MIC 201",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIC201",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MIC 201 EX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIC201EX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MIC 256 EX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIC256EX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MIC20GDFBA",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIC20GDFBA",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MICG20GDFB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MICG20GDFB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MICG25GDFB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900736-micg25gdfb"
+    ],
+    "dotaz": "MICG25GDFB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MIS 1730 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIS1730X",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -9326,49 +10713,112 @@
   "znacka": "Haier",
   "model": "HWO38MG2BHXBD",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO38MG2BHXBD",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Haier",
   "model": "HWO38MG6HXBD",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO38MG6HXBD",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Haier",
   "model": "HWO45NB6B0B1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO45NB6B0B1",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Hoover",
   "model": "HMC440TVX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HMC440TVX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Hoover",
   "model": "HMG20C5SB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HMG20C5SB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Hoover",
   "model": "HMG450B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HMG450B",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Hoover",
   "model": "HMGV28GDFB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HMGV28GDFB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -9788,6 +11238,438 @@
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/FFL023MS2.pdf"
     ],
     "dotaz": "FFL023MS2",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW725GDB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400014-cmw725gdb-011"
+    ],
+    "dotaz": "CMW725GDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW523SDB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400015-cmw523sdb-011"
+    ],
+    "dotaz": "CMW523SDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW723GDB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400016-cmw723gdb-011"
+    ],
+    "dotaz": "CMW723GDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW323GDS 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400024-cmw323gds-011"
+    ],
+    "dotaz": "CMW323GDS 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW320SMB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400010-cmw320smb-011"
+    ],
+    "dotaz": "CMW320SMB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW320SMW 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400013-cmw320smw-011"
+    ],
+    "dotaz": "CMW320SMW 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW320SDB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400012-cmw320sdb-011"
+    ],
+    "dotaz": "CMW320SDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW520SMB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400011-cmw520smb-011"
+    ],
+    "dotaz": "CMW520SMB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW520GDB 011",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400007-cmw520gdb-011"
+    ],
+    "dotaz": "CMW520GDB 011",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMXG20DR",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000257-cmxg20dr"
+    ],
+    "dotaz": "CMXG20DR",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMXG22DW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000263-cmxg22dw"
+    ],
+    "dotaz": "CMXG22DW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMXW22DW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000260-cmxw22dw"
+    ],
+    "dotaz": "CMXW22DW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMGA25TNDB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000974-cmga25tndb"
+    ],
+    "dotaz": "CMGA25TNDB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMWA23TNDB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000977-cmwa23tndb"
+    ],
+    "dotaz": "CMWA23TNDB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMGA23TNDB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000975-cmga23tndb"
+    ],
+    "dotaz": "CMGA23TNDB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW20TNMB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000980-cmw20tnmb"
+    ],
+    "dotaz": "CMW20TNMB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW20SMB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000999-cmw20smb"
+    ],
+    "dotaz": "CMW20SMB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMWA20SDLW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000992-cmwa20sdlw"
+    ],
+    "dotaz": "CMWA20SDLW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMWA20SDLB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000990-cmwa20sdlb"
+    ],
+    "dotaz": "CMWA20SDLB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CMW20SMW",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38001001-cmw20smw"
+    ],
+    "dotaz": "CMW20SMW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CA20FMW7NB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900786-ca20fmw7nb"
+    ],
+    "dotaz": "CA20FMW7NB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CA38FMW8NG",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900785-ca38fmw8ng"
+    ],
+    "dotaz": "CA38FMW8NG",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CA38FLMW7NB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900788-ca38flmw7nb"
+    ],
+    "dotaz": "CA38FLMW7NB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Candy",
+  "model": "CA38F2K7NXBB",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900832-ca38f2k7nxbb"
+    ],
+    "dotaz": "CA38F2K7NXBB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Haier",
+  "model": "H38MWID4ID27N",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/38900779-h38mwid4id27n"
+    ],
+    "dotaz": "H38MWID4ID27N",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Haier",
+  "model": "HWO45NB2H0X1",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/38900691-hwo45nb2h0x1"
+    ],
+    "dotaz": "HWO45NB2H0X1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mikrovlnky",
+  "znacka": "Haier",
+  "model": "HWO45NB4B0B1",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/38900686-hwo45nb4b0b1"
+    ],
+    "dotaz": "HWO45NB4B0B1",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -11195,6 +13077,38 @@
   "hladane": []
  },
  {
+  "kategoria": "mycky",
+  "znacka": "Candy",
+  "model": "CIP 3D9E0B",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/32901968-cip-3d9e0b"
+    ],
+    "dotaz": "CIP 3D9E0B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
+  "kategoria": "mycky",
+  "znacka": "Candy",
+  "model": "CH 5B3F1B",
+  "ine": [],
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b"
+    ],
+    "dotaz": "CH 5B3F1B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
+ },
+ {
   "kategoria": "pracky",
   "znacka": "Electrolux",
   "model": "EWN7F447WI",
@@ -11299,84 +13213,176 @@
   "znacka": "Candy",
   "model": "BC4S68M6D8J-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31801217-bc4s68m6d8j-s"
+    ],
+    "dotaz": "BC4S68M6D8J-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "BC448M4D8J-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31801220-bc448m4d8j-s"
+    ],
+    "dotaz": "BC448M4D8J-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "BC449M4D8J-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31801215-bc449m4d8j-s"
+    ],
+    "dotaz": "BC449M4D8J-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "BC4S69M6D8J-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31801212-bc4s69m6d8j-s"
+    ],
+    "dotaz": "BC4S69M6D8J-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "BC4S485M4D8-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31801158-bc4s485m4d8-s"
+    ],
+    "dotaz": "BC4S485M4D8-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "BC4S695M6D8-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31801164-bc4s695m6d8-s"
+    ],
+    "dotaz": "BC4S695M6D8-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "CBW 48TWME-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CBW48TWME-S",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "CBW 27D1E-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CBW27D1E-S",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Candy",
   "model": "BCTD H7A2TE-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31900556-bctd-h7a2te-s"
+    ],
+    "dotaz": "BCTDH7A2TE-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Haier",
   "model": "BHA6SD696M6DB9-S",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/31801163-bha6sd696m6db9-s"
+    ],
+    "dotaz": "BHA6SD696M6DB9-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Haier",
   "model": "HWDQ90B416FWBB-S",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Haier",
-  "model": "HDBI H7A2TBEX-S",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/31801018-hwdq90b416fwbb-s"
+    ],
+    "dotaz": "HWDQ90B416FWBB-S",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -11857,21 +13863,48 @@
   "znacka": "Candy",
   "model": "CCVB 15/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901202-ccvb-15-1"
+    ],
+    "dotaz": "CCVB15/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Candy",
   "model": "CCVB 30/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901207-ccvb-30-1"
+    ],
+    "dotaz": "CCVB30/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Candy",
   "model": "CCVB 60D/1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901209-ccvb-60d-1"
+    ],
+    "dotaz": "CCVB60D/1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
@@ -11920,7 +13953,16 @@
   "znacka": "Haier",
   "model": "HUC44GDEH1",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901646-huc44gdeh1"
+    ],
+    "dotaz": "HUC44GDEH1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",

@@ -4987,7 +4987,7 @@
     "675–730 mm (hmotnost 2–9 kg)"
    ]
   ],
-  "source": null,
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901918-xi-6b0m3bb",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (haier-europe.com).",
   "typ": "Plně integrovaná",
@@ -5019,7 +5019,7 @@
     "675–730 mm"
    ]
   ],
-  "source": null,
+  "source": "https://www.hoover-home.com/cs_CZ/products/32901641-hi-6b4s1pta",
   "verify": false,
   "note": "Doplněno z technického výkresu výrobce (hoover-home.com).",
   "typ": "Plně integrovaná",
@@ -13766,6 +13766,650 @@
   "verify": false,
   "note": null,
   "typ": "Volně stojící",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CIP 3D9E0B",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 554,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901968-cip-3d9e0b",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CS 5C4F1A",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901711-cs-5c4f1a",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 6B4S1PSA",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901585-ci-6b4s1psa",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 3C6F0A",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901576-ci-3c6f0a",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 4C6F0A",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901620-ci-4c6f0a",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 3C7F0A",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901610-ci-3c7f0a",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 3C6F1A1",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901714-ci-3c6f1a1",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CS 6B4S1PMA",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901696-cs-6b4s1pma",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 6C4F1PA",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901693-ci-6c4f1pa",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI1C7SB1FA1",
+  "has": true,
+  "a": 816,
+  "b": 448,
+  "c": 559,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901792-ci1c7sb1fa1",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI0C7SB0FA",
+  "has": true,
+  "a": 816,
+  "b": 448,
+  "c": 559,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901763-ci0c7sb0fa",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CH 5B3F1B",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 572,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CI 4C4F1A",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901818-ci-4c4f1a",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Candy",
+  "model": "CIP 3E7L0W",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/32901803-cip-3e7l0w",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XS 4A4M4BB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901923-xs-4a4m4bb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XH 4A4F4B",
+  "has": true,
+  "a": 848,
+  "b": 597,
+  "c": 572,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "z"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901916-xh-4a4f4b",
+  "verify": false,
+  "note": null,
+  "typ": "S panelem",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XI1C1TB4LPCFB",
+  "has": true,
+  "a": 816,
+  "b": 448,
+  "c": 559,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901841-xi1c1tb4lpcfb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XS 63A4M4B",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901822-xs-63a4m4b",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XS 6B0M4PDB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901804-xs-6b0m4pdb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "SXI1C3BF2BT-01",
+  "has": true,
+  "a": 816,
+  "b": 448,
+  "c": 575,
+  "tags": [
+   "Šířka 45 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "45",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901797-sxi1c3bf2bt-01",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XI 4A4M4PB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901750-xi-4a4m4pb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XS 4A4M4PB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901748-xs-4a4m4pb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XI 6B0M3PB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901743-xi-6b0m3pb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XDD 66E5LS",
+  "has": true,
+  "a": 880,
+  "b": 599,
+  "c": 571,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901724-xdd-66e5ls",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XI 6B0S3FSB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901697-xi-6b0s3fsb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XS 6B0S3FSB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901690-xs-6b0s3fsb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XS 6A0M4PDB",
+  "has": true,
+  "a": 818,
+  "b": 597,
+  "c": 555,
+  "tags": [
+   "Šířka 60 cm",
+   "Standardní výška"
+  ],
+  "f": {
+   "w": "60",
+   "h": "s",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901672-xs-6a0m4pdb",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
+  "stav": "Aktuální model"
+ },
+ {
+  "brand": "Haier",
+  "model": "XIT 6C3TB3B",
+  "has": true,
+  "a": 857,
+  "b": 597,
+  "c": 554,
+  "tags": [
+   "Šířka 60 cm",
+   "Vysoká / XL"
+  ],
+  "f": {
+   "w": "60",
+   "h": "v",
+   "p": "i"
+  },
+  "rows": [],
+  "source": "https://www.haier-europe.com/cs_CZ/products/32901663-xit-6c3tb3b",
+  "verify": false,
+  "note": null,
+  "typ": "Plně integrovaná",
   "stav": "Aktuální model"
  }
 ]
