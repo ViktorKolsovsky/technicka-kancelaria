@@ -4977,7 +4977,9 @@
   "kategoria": "lednice",
   "znacka": "Gorenje",
   "model": "RKI517D61",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {
@@ -8926,6 +8928,24 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Whirlpool",
+  "model": "WL S2760 BF/S",
+  "ine": [
+   "neurcene"
+  ],
+  "hladane": []
+ },
+ {
+  "kategoria": "varne-desky",
+  "znacka": "Electrolux",
+  "model": "LIR60433",
+  "ine": [
+   "neurcene"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "trouby",

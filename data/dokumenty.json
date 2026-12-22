@@ -11360,6 +11360,21 @@
   ]
  },
  {
+  "subor": "drawings/lir60433.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "8016c7dfcf521d6159840ae9d53bda3ab81a5b801672487ca388b672ff506ef2",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "LIR60433"
+   }
+  ]
+ },
+ {
   "subor": "drawings/lkv6260.webp",
   "druh": "vykres",
   "stav": "prevzate",
@@ -45537,6 +45552,21 @@
   ]
  },
  {
+  "subor": "drawings/rki517d61.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "55d8e2e3909bd034023e94400f31c78bd8b66c07e73f0b6b71c4670ee4adeca5",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "RKI517D61"
+   }
+  ]
+ },
+ {
   "subor": "drawings/rq5p640sykd.webp",
   "druh": "foto",
   "stav": "prevzate",
@@ -48975,6 +49005,21 @@
     "kategoria": "mycky",
     "znacka": "Whirlpool",
     "model": "WIP 4O33N PLE S B"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/wl-s2760-bf-s.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "7349d3e74fb5fbed8c1695b7e2edada007231efe1057602a3aeb2bfe5f2d7e72",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Whirlpool",
+    "model": "WL S2760 BF/S"
    }
   ]
  },

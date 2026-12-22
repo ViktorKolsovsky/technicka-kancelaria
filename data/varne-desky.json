@@ -11132,5 +11132,43 @@
   "source": "https://www.haier-europe.com/cs_CZ/products/33803469-haih82mtmcf",
   "verify": false,
   "note": null
+ },
+ {
+  "brand": "Whirlpool",
+  "model": "WL S2760 BF/S",
+  "type": "indukce",
+  "w": 590,
+  "d": 510,
+  "h": 54,
+  "cw": 561,
+  "cd": 486,
+  "ih": null,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": null,
+  "avail": null,
+  "source": null,
+  "verify": true,
+  "note": "Rozměry z montážního výkresu dodaného uživatelem; výřez 560–562 × 480–492 mm, rám 4 mm nad deskou, 50 mm pod deskou. Ověřit."
+ },
+ {
+  "brand": "Electrolux",
+  "model": "LIR60433",
+  "type": "indukce",
+  "w": 590,
+  "d": 520,
+  "h": 44,
+  "cw": 560,
+  "cd": 490,
+  "ih": null,
+  "volt": null,
+  "plug": null,
+  "kw": null,
+  "conn": "Kabel min. 1500 mm; min. 55 mm od zadní hrany, min. 28 mm pod deskou nad troubou",
+  "avail": null,
+  "source": null,
+  "verify": true,
+  "note": "Rozměry z montážního výkresu dodaného uživatelem (výřez 490+1 × 560+1 mm). Ověřit."
  }
 ]
