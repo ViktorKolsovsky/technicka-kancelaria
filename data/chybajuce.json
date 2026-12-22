@@ -5646,6 +5646,15 @@
   ]
  },
  {
+  "kategoria": "lednice",
+  "znacka": "Hisense",
+  "model": "RF749N4SWSE",
+  "ine": [
+   "neurcene"
+  ],
+  "hladane": []
+ },
+ {
   "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "HK634200XB",
@@ -8551,7 +8560,9 @@
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIS 67H FF",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {
@@ -11378,7 +11389,9 @@
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VT 354 DXB",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {
@@ -14546,7 +14559,9 @@
   "kategoria": "mycky",
   "znacka": "Gorenje",
   "model": "GV583B10AD",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {

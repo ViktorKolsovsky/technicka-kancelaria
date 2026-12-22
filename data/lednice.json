@@ -7154,5 +7154,21 @@
   "source": "https://www.haier-europe.com/cs_CZ/products/34901579-hbw7518dt",
   "verify": false,
   "note": null
+ },
+ {
+  "brand": "Hisense",
+  "model": "RF749N4SWSE",
+  "type": "volně stojící 70 (americká/side by side)",
+  "h": 1785,
+  "w": 914,
+  "d": 725,
+  "niche": null,
+  "clr": "nad 100 mm, za 50 mm, po stranách 50 mm; u pevné stěny šířka pro otevření dveří 1471,4 mm",
+  "ice": null,
+  "water": true,
+  "avail": null,
+  "source": null,
+  "verify": false,
+  "note": "Rozměry z návodu k použití výrobce (strany 12 a 14). French door se zásobníkem na vodu ve dveřích. Hloubka s otevřenými dveřmi 1115 mm."
  }
 ]

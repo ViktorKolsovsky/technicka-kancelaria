@@ -6517,6 +6517,21 @@
   ]
  },
  {
+  "subor": "drawings/gv583b10ad.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "14cfa94fa39245e1c280800cd75361fff77e48f76af5d7d200520cd5fd2c1f4e",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Gorenje",
+    "model": "GV583B10AD"
+   }
+  ]
+ },
+ {
   "subor": "drawings/gv642c65.webp",
   "druh": "vykres",
   "stav": "prevzate",
@@ -45582,6 +45597,53 @@
   ]
  },
  {
+  "subor": "drawings/rf749n4swse-2.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "f36fa4b2307b91d4f0d0f82bd9186021b20f223c9e83249f1ec9221bf1fd4e11",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Hisense",
+    "model": "RF749N4SWSE",
+    "poradie": 2
+   }
+  ]
+ },
+ {
+  "subor": "drawings/rf749n4swse-3.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "4eeff1f12c47aba3cbd868d50deb31ab7f3505b584f7891aef07174c2a641ed9",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Hisense",
+    "model": "RF749N4SWSE",
+    "poradie": 3
+   }
+  ]
+ },
+ {
+  "subor": "drawings/rf749n4swse.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "c2465ecc3e61d3b7bb25f570693350237dbf258bb57a7b4f5c1b0fca8f4e4fa4",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Hisense",
+    "model": "RF749N4SWSE"
+   }
+  ]
+ },
+ {
   "subor": "drawings/rki517d61.webp",
   "druh": "neurcene",
   "stav": "na-kontrolu",
@@ -48223,6 +48285,21 @@
   ]
  },
  {
+  "subor": "drawings/vdis-67h-ff.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "2f8ed6999700a74b94062d66a974e9e91ded560e639acba71efb8384694f6650",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIS 67H FF"
+   }
+  ]
+ },
+ {
   "subor": "drawings/vdit-33d-c-2.webp",
   "druh": "vykres",
   "stav": "prevzate",
@@ -48675,6 +48752,21 @@
     "kategoria": "trouby",
     "znacka": "Mora",
     "model": "VT 231 GX"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/vt-354-dxb.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "31234028f7899dd3aa172885911db6e30f9af9b5e94ed418e5d81b6c561a7853",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VT 354 DXB"
    }
   ]
  },
