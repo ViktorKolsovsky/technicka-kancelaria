@@ -4963,7 +4963,9 @@
   "kategoria": "lednice",
   "znacka": "Gorenje",
   "model": "NRKI517D61WF",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {
@@ -8591,7 +8593,9 @@
   "kategoria": "varne-desky",
   "znacka": "Concept",
   "model": "IDV1260",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {

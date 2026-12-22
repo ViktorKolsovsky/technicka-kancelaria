@@ -9384,6 +9384,21 @@
   ]
  },
  {
+  "subor": "drawings/idv1260.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "a957c4b3da262e6c52cf710c5f28c1461b2fbf79019ca17d47bf15078de6f850",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Concept",
+    "model": "IDV1260"
+   }
+  ]
+ },
+ {
   "subor": "drawings/idv1460.webp",
   "druh": "vykres",
   "stav": "prevzate",
@@ -42170,6 +42185,21 @@
     "kategoria": "trouby",
     "znacka": "Samsung",
     "model": "NQ5B4553HBK"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/nrki517d61wf.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "384652e7c9e3e11c5da40f62ae416a4117910f348566b06debef7d93fc9dd784",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "NRKI517D61WF"
    }
   ]
  },
