@@ -6698,6 +6698,21 @@
   ]
  },
  {
+  "subor": "drawings/gvb67365.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-22",
+  "sha256": "8bd59c83c304624217c3fb6fa45fab2fde3e1a8f08b6c50b85aee4f7d8c85cc4",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Gorenje",
+    "model": "GVB67365"
+   }
+  ]
+ },
+ {
   "subor": "drawings/gw642abx.webp",
   "druh": "vykres",
   "stav": "prevzate",

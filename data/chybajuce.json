@@ -13483,7 +13483,9 @@
   "kategoria": "mycky",
   "znacka": "Gorenje",
   "model": "GVB67365",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": []
  },
  {
