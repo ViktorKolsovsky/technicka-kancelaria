@@ -3833,65 +3833,74 @@
  {
   "kategoria": "lednice",
   "znacka": "LG",
-  "model": "GBBS312CSW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
   "model": "GBBS322AEV",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322aev/"
+    ],
+    "dotaz": "GBBS322AEV",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322aev/"
+    ],
+    "dotaz": "GBBS322AEV",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "LG",
   "model": "GBBS322ASW",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GBV5140CSW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GBV5240CSW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GBV7280CSW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GSGV80PYLD",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GTFN256SER",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322asw/"
+    ],
+    "dotaz": "GBBS322ASW",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322asw/"
+    ],
+    "dotaz": "GBBS322ASW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "LG",
   "model": "GTFN256SET",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-chladnicky/gtfn256set/"
+    ],
+    "dotaz": "GTFN256SET",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-chladnicky/gtfn256set/"
+    ],
+    "dotaz": "GTFN256SET",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4201,20 +4210,6 @@
   "kategoria": "lednice",
   "znacka": "Kluge",
   "model": "KCN256JA",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GBBS514CPY",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "LG",
-  "model": "GBBSJ2CCPY",
   "ine": [],
   "hladane": []
  },
@@ -7068,7 +7063,24 @@
   "znacka": "LG",
   "model": "KVN6403AF",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/sitemap.xml"
+    ],
+    "dotaz": "KVN6403AF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/sitemap.xml"
+    ],
+    "dotaz": "KVN6403AF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -10017,20 +10029,6 @@
  },
  {
   "kategoria": "trouby",
-  "znacka": "LG",
-  "model": "WS5D7210S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "LG",
-  "model": "WS5D7230S",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VT 312 AX",
   "ine": [],
@@ -12424,35 +12422,96 @@
   "znacka": "LG",
   "model": "MG7Z2593B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593b/"
+    ],
+    "dotaz": "MG7Z2593B",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593b/"
+    ],
+    "dotaz": "MG7Z2593B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "LG",
   "model": "MG7Z2593D",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593d/"
+    ],
+    "dotaz": "MG7Z2593D",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593d/"
+    ],
+    "dotaz": "MG7Z2593D",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "LG",
   "model": "MH6535NBS",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "LG",
-  "model": "MS2044V",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/mikrovlnne-trouby/mh6535nbs/"
+    ],
+    "dotaz": "MH6535NBS",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/mikrovlnne-trouby/mh6535nbs/"
+    ],
+    "dotaz": "MH6535NBS",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "LG",
   "model": "MS2595CIS",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/sitemap.xml"
+    ],
+    "dotaz": "MS2595CIS",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/sitemap.xml"
+    ],
+    "dotaz": "MS2595CIS",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -13492,20 +13551,6 @@
   "kategoria": "mycky",
   "znacka": "Guzzanti",
   "model": "GZ 8704",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "LG",
-  "model": "DB365TXS",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "LG",
-  "model": "DF965FWS",
   "ine": [],
   "hladane": []
  },

@@ -36228,6 +36228,261 @@
   ]
  },
  {
+  "subor": "drawings/najdene/lg-db365txs-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/mycky-nadobi/db365txs/",
+  "pridane": "2026-12-28",
+  "sha256": "85e77debc67f06ea6071f05d170f33f3bf04c9a3f7e81ba93c95de705c9c3a9b",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "LG",
+    "model": "DB365TXS",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/mycky-nadobi/db365txs/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-df965fws-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/mycky-nadobi/df965fws/",
+  "pridane": "2026-12-28",
+  "sha256": "348443006a1f6c76343b86b18d92dff92a7a3fc20af3aee0497654730a203c86",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "LG",
+    "model": "DF965FWS",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/mycky-nadobi/df965fws/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbbs312csw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs312csw/",
+  "pridane": "2026-12-28",
+  "sha256": "408040ff779bbc5eed5a9f3699e6cb60d7c9505aa56954c5ad3d8f9f359155c9",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBBS312CSW",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs312csw/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbbs514cpy-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs514cpy/",
+  "pridane": "2026-12-28",
+  "sha256": "6772b84476d162e32a7e9a3649b37a2fa158d27d8ce670d28542d9cd6bfa07fb",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBBS514CPY",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs514cpy/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbbs514cpy-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs514cpy/",
+  "pridane": "2026-12-28",
+  "sha256": "25af3b9c3738e5902eb9a1224db7abc19e2dea18a2182179f6166728b683c1c4",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBBS514CPY",
+    "poradie": 2,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs514cpy/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbbsj2ccpy-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbsj2ccpy/",
+  "pridane": "2026-12-28",
+  "sha256": "00b1c2d6e3a6a01acd98f772ebe19597c5228daaa1c98a7f2311715193bfc337",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBBSJ2CCPY",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbsj2ccpy/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbv5140csw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5140csw/",
+  "pridane": "2026-12-28",
+  "sha256": "9db0ee4cb2bdd8fdc175a5143290f0b1541832bf6061013717707becd4a43067",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBV5140CSW",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5140csw/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbv5140csw-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5140csw/",
+  "pridane": "2026-12-28",
+  "sha256": "057d24c4ebb42d6b5063785e6d951228166560787c0c76b4b9fa86ab004ffbe5",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBV5140CSW",
+    "poradie": 2,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5140csw/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbv5240csw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5240csw/",
+  "pridane": "2026-12-28",
+  "sha256": "03d31f48d0e6b14f3ee923a28be10b60ba80b814231e5c95b023775c1fc4193f",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBV5240CSW",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5240csw/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gbv7280csw-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv7280csw/",
+  "pridane": "2026-12-28",
+  "sha256": "2d6c53f63ad44e6f19cda0b591175a87f94bbe0208681a962eade0a558fa209d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GBV7280CSW",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv7280csw/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gsgv80pyld-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/chladnicky/americke-chladnicky/gsgv80pyld/",
+  "pridane": "2026-12-28",
+  "sha256": "10de1ba99fee5b307034bbc0a110240952bc62c361a6a756ed70c4c162af937e",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GSGV80PYLD",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/chladnicky/americke-chladnicky/gsgv80pyld/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-gtfn256ser-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/vestavne-spotrebice/vestavne-chladnicky/gtfn256ser/",
+  "pridane": "2026-12-28",
+  "sha256": "265a5fa8d0b485c8e6bc143aa74691a1b364b4a88d6c0850427d940565c5601b",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "LG",
+    "model": "GTFN256SER",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/vestavne-spotrebice/vestavne-chladnicky/gtfn256ser/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-ms2044v-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/mikrovlnne-trouby/ms2044v/",
+  "pridane": "2026-12-28",
+  "sha256": "15d5b7365d267498c9e24844aa1c3cb1e760ff1a68cb36493e4ac7077080877d",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "LG",
+    "model": "MS2044V",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/mikrovlnne-trouby/ms2044v/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-ws5d7210s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/vestavne-spotrebice/vestavne-trouby/ws5d7210s/",
+  "pridane": "2026-12-28",
+  "sha256": "36d036688df320c60993646ce21686cb123d6657f833fad069df1e9576c11cdd",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "LG",
+    "model": "WS5D7210S",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/vestavne-spotrebice/vestavne-trouby/ws5d7210s/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/lg-ws5d7230s-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.lg.com/cz/vestavne-spotrebice/vestavne-trouby/ws5d7230s/",
+  "pridane": "2026-12-28",
+  "sha256": "147e20bc1c298172cbbbf011dafa021aceca5f270aed6bc51261a5a56727e3d2",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "LG",
+    "model": "WS5D7230S",
+    "poradie": 1,
+    "zdroj": "https://www.lg.com/cz/vestavne-spotrebice/vestavne-trouby/ws5d7230s/"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/liebherr-ewpi-9470-1.webp",
   "druh": "vykres",
   "stav": "overene",

@@ -76,3 +76,10 @@ _h = '{"assetType":"product_image","url":"https://assets-cdn.liebherr.com/versio
 assert liebherr.vykresy(_h) == ["https://assets-cdn.liebherr.com/versions/8a69-b/"], "berie sa len rozmerový výkres"
 assert liebherr.vykresy('{"assetType":"dimensional_drawing","x":1},{"assetType":"product_image","url":"https://assets-cdn.liebherr.com/versions/cc/web/"}') == [], "fotka iného súboru sa nepriradí výkresu"
 assert liebherr.najdi("Liebherr", "EWPi9470", lambda u: b'<loc>https://www.liebherr.com/cs-cz/p/ewpi-9470-1</loc>' if "sitemap" in u else b'<title data-next-head="">EWPi 9470 Vino</title>' + _h.encode() if u.endswith("-1") else b"IMG")[2] == [b"IMG"], "názov stránky s atribútmi sa prečíta"
+
+import lg
+_lx = '<loc>https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5240cpy/gbv5250cpy/</loc><loc>https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbv5240csw/</loc>'
+assert lg.adresa("GBV5240CSW", _lx).endswith("/gbv5240csw/") and lg.adresa("GBV5240", _lx) is None, "LG: len presný model"
+_lh = '/content/dam/channel/wcms/cz/images/spec/4e98f8de_gtfn256ser_Dimension_D.jpg /content/dam/channel/wcms/cz/images/spec/b5_gtfn256ser_Dimension_M.jpg /content/dam/channel/wcms/cz/images/spec/aa_gtfn256set_Dimension_D.jpg'
+assert lg.vykresy(_lh, "GTFN256SER") == ["/content/dam/channel/wcms/cz/images/spec/4e98f8de_gtfn256ser_Dimension_D.jpg"], "LG: obrázok iného modelu sa nepriradí"
+assert lg.vykresy("/content/dam/channel/wcms/cz/images/spec/GBBS312CSW-dimenion-d.jpg /content/dam/channel/wcms/cz/images/spec/GBBS312CSW-dimension-m.jpg /content/dam/channel/wcms/cz/images/spec/GBBS312CSWX-d.jpg", "GBBS312CSW") == ["/content/dam/channel/wcms/cz/images/spec/GBBS312CSW-dimenion-d.jpg"], "LG: iný názov súboru, bez mobilnej verzie a bez podobného modelu"
