@@ -108,3 +108,14 @@ _fp = [{"title": "HOOD IN-NOVA SMART X A90 (P31)", "images": []}, {"title": "HOO
 assert faber.produkt("IN-NOVASMARTXA90", _fp) is _fp[1] and faber.produkt("GALILEOBOLDA8300", _fp) is None, "Faber: len presný názov"
 assert faber.vykresy(_fp[1]) == ["https://cdn.shopify.com/f/TE001_1.jpg?v=2"], "Faber: len technický nákres TE"
 assert faber.produkt("GALILEOBOLDA83", _fp) is _fp[2] and faber.produkt("GALILEOBOLDA8", _fp) is None, "Faber: potvrdený alias A83 = A830, nič iné"
+
+import predajci
+_di = predajci.index_adries("<loc>https://www.datart.cz/odsavac-par-gorenje-g600-whi96236b-cerny</loc><loc>https://www.datart.cz/odsavac-par-electrolux-lfg716x-nerez.html</loc>")
+assert _di.get("whi96236b") and _di.get("lfg716x") and "lfg716" not in _di, "Datart: model musí tvoriť celé časti adresy"
+assert predajci.sedi_nazov("Odsavač par Gorenje G600 WHI96236B černý", "GORENJE", "WHI96236B") and not predajci.sedi_nazov("Odsavač par Gorenje WHI96236BX", "GORENJE", "WHI96236B") and not predajci.sedi_nazov("Odsavač par Mora WHI96236B", "GORENJE", "WHI96236B"), "Datart: značka a presný model v názve"
+_dh = '<div class="product-gallery-slider owl-carousel">\n<div class="item" data-src="https://image.datart.cz/foto/ilustrace/800/1/a.jpg">\n</div>\n</div>\n<div data-src="https://image.datart.cz/foto/800/9/iny.jpg">'
+assert predajci.galeria(_dh) == ["https://image.datart.cz/foto/ilustrace/800/1/a.jpg"], "Datart: len galéria výrobku"
+_fb = _io.BytesIO(); _fs = _I.new("RGB", (400, 300), "white"); _D.Draw(_fs).rectangle((40, 40, 120, 260), fill=(0, 160, 60)); _fs.save(_fb, "PNG")
+assert predajci.je_vykres(_png(_k)) and not predajci.je_vykres(_fb.getvalue()), "Datart: farebný štítok nie je výkres"
+assert predajci.index_adries("<loc>https://www.nay.sk/mikrovlnna-rura-gorenje-retro-mo-4250-cli-bezova</loc>").get("mo4250cli"), "Nay: adresy sa indexujú"
+assert predajci.galeria('<div class="product-gallery-slider owl-carousel">\n<div data-src="https://image.nay.sk/foto/800/4/x.jpg">\n</div>\n</div>') == ["https://image.nay.sk/foto/800/4/x.jpg"], "Nay: galéria"

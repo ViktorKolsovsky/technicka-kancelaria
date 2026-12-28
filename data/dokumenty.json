@@ -12161,6 +12161,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-awcd280b6b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vinoteka-aeg-serie-7000-awcd280b6b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "948e594f0b279044c7d7b847dada80ad63226be85f7364770f45b9284a73ad04",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "AWCD280B6B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vinoteka-aeg-serie-7000-awcd280b6b-cerna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-awct89b9m-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -12250,6 +12267,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-fse73407p-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-fse73407p.html",
+  "pridane": "2026-12-28",
+  "sha256": "f443bae285f8aae0393cc58363e9bf7c777aa176997790c79ef17de0c6399f0b",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "FSE73407P",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-fse73407p.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-fse74557p-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -12297,6 +12331,23 @@
     "model": "FSK75507Z",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/8bf115a7-9da0-4cd6-adb6-1712e04ec662/2606092X7V-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gb87d91cb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-8000-gb87d91cb-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "2b9c4ce5b14821d9b6de5f1a5dba01e53c2235e10bdfac11103571e99face155",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AEG",
+    "model": "GB87D91CB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-8000-gb87d91cb-cerny"
    }
   ]
  },
@@ -12522,6 +12573,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-gi87d91cb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-8000-gi87d91cb-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "035c3f6c69843369297ff0ae3a567611329de1838bd30f2f28ed13898cd4d0d5",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AEG",
+    "model": "GI87D91CB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-8000-gi87d91cb-cerny"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-gi9200b2sn-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -12535,6 +12603,81 @@
     "model": "GI9200B2SN",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/0e2fb7d2-5a5d-494c-93f5-dba53611466a/E4RM3Q/260303AFP8/PDF/260303AFP8.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gt6210d2snm-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt6210d2snm",
+  "pridane": "2026-12-28",
+  "sha256": "970fd84ea848bb5e138e46b7b3f6ba341ead9ba58613404579fb9b8934fbfdd6",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT6210D2SNM",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt6210d2snm"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT5200D1SNM",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt5200d1snm"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gv77d61sb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-7000-gv77d61sb-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "30793e7422a6e465a1999bfeb2197651d3db27f913f189db7fae531c2301fbd2",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AEG",
+    "model": "GV77D61SB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-7000-gv77d61sb-cerny"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gv77d61sz-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-7000-gv77d61sz-matna-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "8124683dd40a5bded3015261c460644b2c8ea09dba382bfcaa82d599c53c3e52",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AEG",
+    "model": "GV77D61SZ",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-7000-gv77d61sz-matna-cerny"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-gv77d91sb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-7000-gv77d91sb-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "14d444a4a7af967bbd4b5243db61fbbddf15f354fca6606222eba0c34ba2103a",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AEG",
+    "model": "GV77D91SB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-aeg-serie-7000-gv77d91sb-cerny"
    }
   ]
  },
@@ -12569,6 +12712,40 @@
     "model": "HKB64420NB",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/1cd40f51-0386-441b-b788-0a3e35271226/E4RM3Q/5968e2c9-8230-4e10-a5c5-3601d23a8398/ORIGINAL/5968e2c9-8230-4e10-a5c5-3601d23a8398.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-hkb75423nl-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/bazar/plynova-varna-deska-aeg-serie-7000-hkb75423nl-matna-cerna-s-mirnym-poskozenim-12-mesicu-zaruka",
+  "pridane": "2026-12-28",
+  "sha256": "7b17273aef0a2631adf4b86eed8a851dd106f202c9933fa14f8d91fe9b702ced",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "HKB75423NL",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/bazar/plynova-varna-deska-aeg-serie-7000-hkb75423nl-matna-cerna-s-mirnym-poskozenim-12-mesicu-zaruka"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-hkb75453nb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/plynova-varna-deska-aeg-mastery-hkb75453nb-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "f64789232058b99e96fcdc04cfc9bddd1fbd4504ec59d59258c907425384b3a7",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "HKB75453NB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/plynova-varna-deska-aeg-mastery-hkb75453nb-cerna.html"
    }
   ]
  },
@@ -12654,6 +12831,23 @@
     "model": "LUL6LE88S",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/600d47e8-8f11-432d-9969-5d3980257d05/260610SVP9-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-mfb295db-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-mastery-mfb295db-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "aef650b02dcba105d3b868ae9f41ce0f53a88e62a62ece19c7d0fe449743fab8",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "MFB295DB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-mastery-mfb295db-cerna.html"
    }
   ]
  },
@@ -13364,6 +13558,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-os5mg20eb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-os5mg20eb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "fe8e4dbaeb842cd80cc4a8de132894178f4901f62f33cf0829867ab411b0b02a",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "OS5MG20EB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-os5mg20eb-cerna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-osc7c181dc-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -13432,6 +13643,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-tb6sm171db-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-tb6sm171db-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "b41d41e6f0a28c745f99ea0915103068a0b85dd3141a6dada5ad2024fe2acf29",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "TB6SM171DB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-tb6sm171db-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tb6sm261fb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-tb6sm261fb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "67b1e023e55e6562a9d105b33e2afdbcc2f6cea03367636f7708382106c49f1c",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "TB6SM261FB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-aeg-tb6sm261fb-cerna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-tc7cs181ds-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -13462,6 +13707,72 @@
     "model": "TC8MS181CC",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/2bcde8bc-d79f-407f-ae21-85b0fe0fb4cc/2512068Y34-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-tc8ms181cs-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-aeg-serie-8000-tc8ms181cs-bila",
+  "pridane": "2026-12-28",
+  "sha256": "37324134338fb523c137e1075a4e5c83df5149dae69f641b9bccc689563470ff",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "TC8MS181CS",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-aeg-serie-8000-tc8ms181cs-bila"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GF6200D2SNW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-6000-gf6200d2snw-bila"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GF6100C2SNM",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-6000-gf6100c2snm-nerez"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GI6210D2SG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-6000-gi6210d2sg"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT7200A2SNM",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt7200a2snm"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT6200B2SNM",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt6200b2snm"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT6210D2SNM",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt6210d2snm"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT5200D1SNM",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt5200d1snm"
    }
   ]
  },
@@ -13670,6 +13981,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-tt64cb00cb-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-aeg-serie-6000-tt64cb00cb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "d479dd03be59e4d874cab679b9a9334419a53d2dfaf6735af26162a5e6e9e152",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TT64CB00CB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-aeg-serie-6000-tt64cb00cb-cerna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-tt84cb00cb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -13700,6 +14028,74 @@
     "model": "TT84CC13CB",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/2345a8d2-f9fc-48b2-9921-a67ea3baa8d8/260718UMXF-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/amica-dds-3200-mr-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/Vestavna-varna-deska-AMICA-DDS-3200-MR.html",
+  "pridane": "2026-12-28",
+  "sha256": "14a1f38c5e9caeb67a269e990cb8d6e49cbf9c26342a05933f377915cc82a8ea",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Amica",
+    "model": "DDS 3200 MR",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/Vestavna-varna-deska-AMICA-DDS-3200-MR.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/amica-sp-62-ab-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-amica-sp-62-ab-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "a6304771f7f2b9d01fa2a053ad25a87895ae101a66c7ea037cd338c4b116f37f",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AMICA",
+    "model": "SP 62 AB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-amica-sp-62-ab-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/amica-tmi-25-bxb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-amica-tmi-25-bxb-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "2e68e215801ee4e12f803fa7949197b90f828649dbe317e1530a41f50db68169",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Amica",
+    "model": "TMI 25 BXB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-amica-tmi-25-bxb-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/amica-wba-4060-db-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vinoteka-amica-wba-4060-db-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "46699ce09e7243e4c0dcdd86853d621379461afc5add2a2ada33cc2fc5dbeda7",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Amica",
+    "model": "WBA 4060 DB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vinoteka-amica-wba-4060-db-cerna.html"
    }
   ]
  },
@@ -32808,6 +33204,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-ca20fmw7nb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-candy-ca20fmw7nb-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "6d2be6d3abb6d9cf7930d5e647259387dde5c29831b825291ff78030fa6bccfd",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "CA20FMW7NB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-candy-ca20fmw7nb-cerna.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-ca38fl7n20wxb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33348,6 +33761,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-cbt625-2w-1-cbt625-2x-1-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-candy-cbt625-2w-1-bily.html",
+  "pridane": "2026-12-28",
+  "sha256": "2448ad63dc3d3307619a771b7c36dae6e1c4ff70fed2f64343942bc0e6b7a9f8",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CBT625/2W/1 / CBT625/2X/1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-cbt625-2w-1-bily.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cbt625-2x-1-cbt625-2w-1-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33395,6 +33825,95 @@
     "model": "CDG6CBG",
     "poradie": 2,
     "zdroj": "https://www.candy-home.com/cs_CZ/products/36901644-cdg6cbg"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cft610-4n-1-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-4n-1-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "ab18555d6339b3febde936c75f2b14b3ad38024b0ff8ca4d0f53698a541c9fcd",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/4N/1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-4n-1-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cft610-4w-1-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-candy-cft610-4w-1-bily.html",
+  "pridane": "2026-12-28",
+  "sha256": "ba90d6bd4fd697d745993926e50475d00d6279b66e709f7b26ca5c664394c5aa",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/4W/1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-cft610-4w-1-bily.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cft610-4w-1-3.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-candy-cft610-4w-1-bily.html",
+  "pridane": "2026-12-28",
+  "sha256": "41b77b857661aac63ccae1a944ba9280f6cfdd8c3f136fe97de3032262afe295",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/4W/1",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-cft610-4w-1-bily.html"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/5X/1",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-5x-1-nerez.html"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/4N/1",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-4n-1-cerny.html"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/5S/1/4U",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-cft610-5s-1-4u-sedy.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cft610-5x-1-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-5x-1-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "27f7ce8be3b6fc94bc2b51341cbf0e0b1f79b37e1d6abf57ac0f0452b863fce8",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CFT610/5X/1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-5x-1-nerez.html"
    }
   ]
  },
@@ -33554,6 +34073,57 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-cio-225-ee-n-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-candy-cio-225-ee-n.html",
+  "pridane": "2026-12-28",
+  "sha256": "5ef10484109f241d79c894d75d22d5c29f077baf8e858d5752288b29463d6f91",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CIO 225 EE/N",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-candy-cio-225-ee-n.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cip-3d9e0b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-candy-cip-3d9e0b",
+  "pridane": "2026-12-28",
+  "sha256": "76b6988d5d654add20c61723eb7ddc03a493d1c9503c6c2cb25562b6c6903a29",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Candy",
+    "model": "CIP 3D9E0B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-candy-cip-3d9e0b"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cm4s59ew-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-candy-cm4s59ew-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "70cda20f18b1067cc3022b09e62646b126ecf9b458b40f253ecf61ce31e9ade9",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CM4S59EW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-candy-cm4s59ew-bila.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cs-5c4f1a-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33595,6 +34165,40 @@
     "model": "XS 6B0S3FSB",
     "poradie": 1,
     "zdroj": "https://www.haier-europe.com/cs_CZ/products/32901690-xs-6b0s3fsb"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-csd76mx-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-candy-csd76mx-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "01202871c797084cad0c07d0a1e26c6ff2f4ccd96cd57dd9b09f1bd2381919af",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CSD76MX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-candy-csd76mx-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cus68ew-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mraznicka-candy-cus68ew-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "e1ed8ca6cb1bcb9775b6c92ad0b1aaf286ec77f6784a677d937f2dfe8455a0ec",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CUS68EW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mraznicka-candy-cus68ew-bila.html"
    }
   ]
  },
@@ -33724,6 +34328,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-p-ci-27bch64ccb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/set-vyrobku-candy-pci-27bch64ccb-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "a7d8a1163bf36c0b0e1dcf78c94b1902edf6629fae63caf5fb3da519d713df2f",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "P CI 27BCH64CCB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/set-vyrobku-candy-pci-27bch64ccb-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-p-ci30bci642cbb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/set-vyrobku-candy-pci30bci642cbb-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "9a631ac22c6ef6100463a43ba0146cdafb1530ea1869d5d4aadae586a2ea3a37",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "P CI30BCI642CBB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/set-vyrobku-candy-pci30bci642cbb-cerny.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-cir60430cb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33809,6 +34447,30 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-e62sb100sw-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-600-e62sb100sw-bila",
+  "pridane": "2026-12-28",
+  "sha256": "e4804b36726164ec2c34fea87d6026c0e862c85fb3609bd98fe66f6fc3744e84",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62SB100SW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-600-e62sb100sw-bila"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E62SB100SX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-600-e62sb100sx-nerez"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-e62sd100sx-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33856,6 +34518,30 @@
     "model": "E62SD201SX",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/d71563c7-04c5-4872-81ec-7138bd641ad8/260411XGVT-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e72ia200sx-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-700-e72ia200sx",
+  "pridane": "2026-12-28",
+  "sha256": "8e5f7cdb5123604795c32a388f9f82b323f5bc0f6688ad3bf050b3763ed91a51",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E72IA200SX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-700-e72ia200sx"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT7200A2SNM",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt7200a2snm"
    }
   ]
  },
@@ -33945,6 +34631,221 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-e92lx220p-1.webp",
+  "druh": "pripojenie",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-900-e92lx220p",
+  "pridane": "2026-12-28",
+  "sha256": "b34d682754d2ba0580a9b4f1d532360dbb3c2b82588ca1e9d15a3dce34db558b",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E92LX220P",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-900-e92lx220p"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E72IA200SX",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-700-e72ia200sx"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "GT7200A2SNM",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt7200a2snm"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ebc95t-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vestavne-espresso-electrolux-serie-800-ebc95t-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "cbc94951a863a2707fbc40a62c8023f9e6cec1612b4a02164295fceb1fb255e3",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Electrolux",
+    "model": "EBC95T",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vestavne-espresso-electrolux-serie-800-ebc95t-cerny"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ebd4x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/ohrevna-zasuvka-electrolux-ebd4x.html",
+  "pridane": "2026-12-28",
+  "sha256": "a9c517add8e2856af982d51f1f41dc95472a4ac0a440bea4f97d05254afcc5da",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Electrolux",
+    "model": "EBD4X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/ohrevna-zasuvka-electrolux-ebd4x.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ebd4x-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/ohrevna-zasuvka-electrolux-ebd4x.html",
+  "pridane": "2026-12-28",
+  "sha256": "098835debe4e4c133378817527d5f1082abe143531e6245a8389d9391038f205",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Electrolux",
+    "model": "EBD4X",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/ohrevna-zasuvka-electrolux-ebd4x.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410cb-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "64a1fe423a6242fd620b1f3cd92e8b7b9fa6f80e4ba9d0fbeafe5889ae784ab7",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410cb-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "e1a8ed755435c6696017ad87ce8617581546ee4f66e4653e4472260365b9998d",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CB",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna"
+   },
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TT64CB00CB",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-aeg-serie-6000-tt64cb00cb-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410cb-3.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "73f8290c6bd625be175231eca0c91f256f0a3d30088d599d9cd03a70ca7ab422",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CB",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna"
+   },
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "TT64CB00CB",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-aeg-serie-6000-tt64cb00cb-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410cb-4.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "d88c45d85bdcf682d574a3d4f92b5fb7c4f31d3adb65de4307b3d38444e6071f",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CB",
+    "poradie": 4,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410cb-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410ct-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410ct-saphirmatt-se-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "b3b3c934894bf70dcd64bd27c6554e5b4bc283316a101553b84eb0edebeb8b79",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CT",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410ct-saphirmatt-se-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410ct-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410ct-saphirmatt-se-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "796be8f478f41d86828a264b830919f4dcbbd219a2f32ac8a7c4bb012fcb9677",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CT",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410ct-saphirmatt-se-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc63410ct-3.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410ct-saphirmatt-se-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "82585edb1493a600470f8e94d5cf834c843f3726b0996306f79c0a20c95f3df9",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC63410CT",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc63410ct-saphirmatt-se-cerna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-ecc83410ck-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33962,6 +34863,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-ecc8344-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc8344-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "8df3043b6597028e7a3a159bb936f838d14e90665be014e15dd7afc31a740b79",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC8344",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc8344-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ecc8344-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc8344-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "a539fa2ee8a45dfa067ca221cf7ef66ff531573789c943e691a7754e23cfff2e",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "ECC8344",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-serie-600-ecc8344-cerna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-eea12100l-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33975,6 +34910,23 @@
     "model": "EEA12100L",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/65e13bd9-5391-450b-bc88-e74c5b6805ed/E4RM3Q/240911FEYC/PDF/240911FEYC.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eea23200l-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-300-airdry-eea23200l.html",
+  "pridane": "2026-12-28",
+  "sha256": "71e59ef5840a65f781303d279245f2eed602f87bc35a3b74079e848f1aa6a229",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "EEA23200L",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-300-airdry-eea23200l.html"
    }
   ]
  },
@@ -34026,6 +34978,108 @@
     "model": "EES63400L",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/15fa7d78-ea9f-4e8a-a590-f8e87ea4ef9c/E4RM3Q/250719RYD1/PDF/250719RYD1.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-efc226r-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-efc226r-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "9f5acb006aa3b13a2884dee7325687f72aaef292c957b7a2523eb7e210ed3955",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "EFC226R",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-efc226r-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-efc226v-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-efc226v.html",
+  "pridane": "2026-12-28",
+  "sha256": "9e11878380a1e1675cf1935b8e9646ad17d1ba7ad1a81e535a00499b0213ac2c",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "EFC226V",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-efc226v.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ege6172nok-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/Vestavna-varna-deska-ELECTROLUX-EGE6172NOK.html",
+  "pridane": "2026-12-28",
+  "sha256": "b4aba01b65b02427cdb901cfac4f30ad7b78e083f4c02cd86cb485db2f0a9cff",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EGE6172NOK",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/Vestavna-varna-deska-ELECTROLUX-EGE6172NOK.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-egh6343ror-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-egh6343ror-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "cf566f0b1d02a564b5606a67eea01c3156acbe84fbec7ae59b6b6e72dd54dca5",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EGH6343ROR",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-egh6343ror-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-egh6343ror-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-egh6343ror-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "8b53c4a514d6e7a12381faa56e6b094701cb022c0a6fbcc598a872d3f9082865",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EGH6343ROR",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-egh6343ror-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-egt6242nvk-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/Vestavna-varna-deska-ELECTROLUX-EGT6242NVK.html",
+  "pridane": "2026-12-28",
+  "sha256": "9d3a256fdb4a7fd4cd1b91618a2855ea0a701bc840f9deab8a904f960994999e",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EGT6242NVK",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/Vestavna-varna-deska-ELECTROLUX-EGT6242NVK.html"
    }
   ]
  },
@@ -34200,6 +35254,47 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-eit60443x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-inspiration-eit60443x-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "abaceff51e53eae5afbf0cae3a275f048b5fc297abfa8b3e33fd1f1c16ff5fb3",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIT60443X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-inspiration-eit60443x-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eiv63440bw-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-inspiration-eiv63440bw-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "9f37d717e9f9678580e93cc207edfef56c9bd0e9feda9c5e16226a0175574bcc",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIV63440BW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-inspiration-eiv63440bw-bila.html"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIV63440BS",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-inspiration-eiv63440bs-stribrna.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-eiv64453-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -34230,6 +35325,40 @@
     "model": "EIV73440IZ",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/fbf4e995-1bcb-4beb-885d-58def54b9d84/260203YQJA-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-emz421mmti-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-emz421mmti-titanium.html",
+  "pridane": "2026-12-28",
+  "sha256": "ba00c2f953fe3d6fe65f337088966a1fd5f995d0fdcb8f89d4f7aed4445ab3f1",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "EMZ421MMTI",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-emz421mmti-titanium.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-emz725mmk-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-emz725mmk-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "c7c23047e0c311fd1b925700912291b3dd58c04ededa05c466035f6488a8006b",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "EMZ725MMK",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-emz725mmk-cerna.html"
    }
   ]
  },
@@ -34582,6 +35711,37 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-ess43210sw-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-700-ess43210sw-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "7349bf65fc54e741cba9c8ea174b51fe84871efd1bd2d27de548753358d65c5d",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "ESS43210SW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-700-ess43210sw-bila.html"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "ESG42310SW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-700-esg42310sw-bila.html"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "ESS42220SX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-600-ess42220sx-nerez.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-ew7f348sci-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -34595,6 +35755,40 @@
     "model": "EW7F348SCI",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/a7924ccf-a345-47ba-9978-a614f2eb315b/2606071VJ1-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kbc85z-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vestavne-espresso-electrolux-900-pro-kbc85z-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "1569ead89891a4f341a32fdbb327ea17cd7781fbbfa21b7839c7d5639fcd648b",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Electrolux",
+    "model": "KBC85Z",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vestavne-espresso-electrolux-900-pro-kbc85z-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kcc83443-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-kcc83443-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "a3d5e854efc7817e28eb1a58913751b3520c55ad54437b5391b484d337a71b8f",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Electrolux",
+    "model": "KCC83443",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-electrolux-kcc83443-cerna.html"
    }
   ]
  },
@@ -34616,6 +35810,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-kfib19x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-kfib19x.html",
+  "pridane": "2026-12-28",
+  "sha256": "30e08cd0d79b1783bd11fdf8de43c6e03a15dcb28f9e1a1e5b4169ccd9a4cce3",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "KFIB19X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-kfib19x.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgg6426k-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-inspiration-kgg6426k-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "add70f9ba1fb8c3d685918b04c52b735f869dc1eb3c102595369b11fcbb9d60e",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGG6426K",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-inspiration-kgg6426k-cerna.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-kgg64362w-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -34629,6 +35857,23 @@
     "model": "KGG64362W",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/71241413-4d95-487b-b3b3-eee391141c10/E4RM3Q/c785bdd9-4121-448f-b6e1-8af0c371fd6b/ORIGINAL/c785bdd9-4121-448f-b6e1-8af0c371fd6b.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgs6426sx-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-kgs6426sx-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "f6012fae23758a1ba6442265a6597dfa0a90f53297d939580962e4d166559eab",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGS6426SX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-kgs6426sx-nerez.html"
    }
   ]
  },
@@ -34765,6 +36010,23 @@
     "model": "KL97X500P",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/220f2849-e570-45a2-b650-aad77022174a/E4RM3Q/2601245HTY/PDF/2601245HTY.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kmfd264tex-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-kmfd264tex-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "e44542c2453b090a43cd62e1ee2714fe50eeb6e1f1d917ad1c3f8c7884cc1015",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "KMFD264TEX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-kmfd264tex-cerna.html"
    }
   ]
  },
@@ -35081,6 +36343,207 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-lfc516x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-500-lfc516x-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "7141aecafe6bbe2c09387f1b38190363fb5d01e135d67a71a3ddbfbacad0a292",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFC516X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-500-lfc516x-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfc519x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-500-lfc519x-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "e6dbd56ed2e67c56be047d6696e3157fe623c1b5c60f0985968b335d87fa42fb",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFC519X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-500-lfc519x-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfp226s-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfp226s-sedy.html",
+  "pridane": "2026-12-28",
+  "sha256": "199566f2203cac1c41223c24e0089d6d6bcc18d86654296452761c1d0679fc81",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFP226S",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfp226s-sedy.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfp326fb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfp326fb-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "f750595792feb406c865c6df4e6591237d95986c9504d527d9e7472f7cfe9a47",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFP326FB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfp326fb-cerny.html"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFP326FW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfp326fw-bily.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfp416x-1.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-28",
+  "sha256": "0290ef5e7405fb035215afdd944260492afb21826589ad5d6cc4f9253060bfae",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFP416X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfp416x-sedy.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfp616x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-600-flex-lfp616x-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "4663a2488709c7a8125fbc41b1df228da46011753e6115c79ffeed5f2600a000",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFP616X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-600-flex-lfp616x-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfu215x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfu215x-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "815023f1d947893f0cc93119d4177da0905e30b551dad3c8066851da3573e935",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFU215X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-lfu215x-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfv216k-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-300-lfv216k-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "905951e7522f30d91c8d127294c3e74929f44a8551bcfc0a96931c8ced994154",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFV216K",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-300-lfv216k-cerny"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfv326k-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-600-lfv326k-cerny",
+  "pridane": "2026-12-28",
+  "sha256": "711463a197738a8d314ad72a45401cf510dd84018e9e4598d6c0f5a22bb0fc08",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFV326K",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-600-lfv326k-cerny"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFV326W",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-serie-600-lfv326w-bily"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfv439k-1.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-28",
+  "sha256": "ecae6b269daace965ee25e2f342cf8d5b8604bdf2e496c9486311814751b871c",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFV439K",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-700-sense-lfv439k-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfv626k-lfv436k-1.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-28",
+  "sha256": "738aa560b88b695904f66e335f8ac44cb4a47ace812b5d3dcd552c3c04434662",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFV626K / LFV436K",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-electrolux-700-sense-lfv436k-cerny.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-lhr3233ck-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -35094,6 +36557,23 @@
     "model": "LHR3233CK",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/0fe8e5c1-2635-4077-8ec8-c84dc1150d1c/E4RM3Q/b4299457-896d-4ef5-8228-646b5b635061/ORIGINAL/b4299457-896d-4ef5-8228-646b5b635061.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lil61434c-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-lil61434c-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "2b79f2c975ffdb992e6e77427ce49428fcba5386119632a8722839c6bfc17687",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "LIL61434C",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-lil61434c-cerna.html"
    }
   ]
  },
@@ -35132,6 +36612,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-liv63431bk-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-liv63431bk-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "79222d21fb164b7c8ba72c9f0db8572811ad29e2acd62dcc69cde059456e3f95",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "LIV63431BK",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-liv63431bk-cerna.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-lmf4263tet-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -35145,6 +36642,40 @@
     "model": "LMF4263TET",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/c66c7181-554b-4f5a-a79c-374193c271bf/E4RM3Q/250719PV4U/PDF/250719PV4U.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lms2203emk-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-serie-300-lms2203emk-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "c38ca31439031e0abc127621ff176b10192f8c253c06f971c1efde522327c212",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMS2203EMK",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-serie-300-lms2203emk-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lms2203emx-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-lms2203emx.html",
+  "pridane": "2026-12-28",
+  "sha256": "50a975b9187bcee6168ae15e7c06494c6c03020450f7e176d71c0f86398fa599",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Electrolux",
+    "model": "LMS2203EMX",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-electrolux-lms2203emx.html"
    }
   ]
  },
@@ -35254,6 +36785,23 @@
     "model": "ADÉLE 90 PRF0199701",
     "poradie": 2,
     "zdroj": "https://www.elica.com/GB-en/hoods/wall-mounted/adele"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-ikona-light-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-elica-ikona-light-bl-mat-f-60-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "0de6ee6cb433d750196f37e2f1f6b10e1f1190897ad45ba0c29440b163dad607",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELICA",
+    "model": "IKONA LIGHT",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-elica-ikona-light-bl-mat-f-60-cerny.html"
    }
   ]
  },
@@ -35428,6 +36976,91 @@
   ]
  },
  {
+  "subor": "drawings/najdene/faber-2740-pb-srm-x-a60-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-2740-pb-srm-x-a60-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "12fce4a43a3fa6d6fd548237588eb354a876a1e61f747da11361c70af4ab6409",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "2740 PB SRM X A60",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-2740-pb-srm-x-a60-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-2740-pb-srm-x-a60-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-2740-pb-srm-x-a60-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "8d208af12f7416728cd2d2678a1e69a5faf7dd97b81be9082698887edfbfa2a9",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "2740 PB SRM X A60",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-2740-pb-srm-x-a60-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-741-pb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-741-pb-w-a50-bily.html",
+  "pridane": "2026-12-28",
+  "sha256": "e29b2f92f7e013b2f3883954bcca9c538ed9179b6ac0f2c5e0b59fcf61ad3a27",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "741 PB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-741-pb-w-a50-bily.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-cylindra-isola-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-cylindra-isola-ev8-x-a37-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "aed50e0b70c306515d6a075be16f053b58229b48b35d68d73d80ba1d8bf6de8d",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "CYLINDRA ISOLA",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-cylindra-isola-ev8-x-a37-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-cylindra-isola-3.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-cylindra-isola-ev8-x-a37-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "3bcf6bb9d8b8b2c60288ca0b72e9fd6823152bb4d2c3ebc6cd5139108d396771",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "CYLINDRA ISOLA",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-cylindra-isola-ev8-x-a37-nerez.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/faber-fch-64-bk-kl-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -35479,6 +37112,88 @@
   ]
  },
  {
+  "subor": "drawings/najdene/faber-fch-95-bk-kl-1.webp",
+  "druh": "pripojenie",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-95-bk-kl-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "6104a678edfe2ad44d1eca604f4ba61479e6eed6af7f2216ccc3988becf010c9",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH 95 BK KL",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-95-bk-kl-cerna.html"
+   },
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH SLIM 94 BK KL",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-slim-94-bk-kl-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-fch-95-bk-kl-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-95-bk-kl-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "78f1507dec13bd55ac70894cf56d96aa5c9969dd37a42da793d992b5854421d0",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH 95 BK KL",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-95-bk-kl-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-fch-slim-94-bk-kl-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-slim-94-bk-kl-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "8d7e7e41eaa6c9c11b35cda24e24649e7446c982c2a85163ed4db95c0c97677c",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH SLIM 94 BK KL",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-faber-fch-slim-94-bk-kl-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-flexa-hip-ng-bk-a50-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-flexa-hip-ng-bk-a50-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "835252cfc936950adcdf0bd9a91b2a6f039a4f86c968bad85c3bd6a48460c254",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "FLEXA HIP NG BK A50",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-flexa-hip-ng-bk-a50-cerny.html"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "FLEXA HIP NG W A60",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-flexa-hip-ng-w-a60-bily.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/faber-galileo-bold-a83-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -35516,6 +37231,23 @@
     "model": "GALILEO BOLD F83",
     "poradie": 2,
     "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-bold-f830"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-linear-f83-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-faber-galileo-linear-f83-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "684a273707efb42e881918d34dc8bfbffefa891974b81eacf813cb0e717ceb7c",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO LINEAR F83",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-s-odsavanim-faber-galileo-linear-f83-cerna.html"
    }
   ]
  },
@@ -35673,6 +37405,750 @@
   ]
  },
  {
+  "subor": "drawings/najdene/faber-stilo-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-faber-stilo-comfort-bk-matt-a60-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "cfc3903942dbfee60f74c35468816805638077ba58401901a3a8feab6cb5154f",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "STILO",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-faber-stilo-comfort-bk-matt-a60-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/fagor-3af3-550n-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-fagor-3af3-550n-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "33b47dbca1a7ef25254d76ddc3749032dd46086dbcc0309a115d48e56904e83e",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FAGOR",
+    "model": "3AF3-550N",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-fagor-3af3-550n-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-b6128b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g800-b6128b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "ed4f11c10653476ac406de9ced1b0e293736c0a5b551b285383f5d38e26fcf4d",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "B6128B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-b6128b-cerna"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPSA6138B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bpsa6138b-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bcm4058b-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bcm4058b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "045c3a958680fa9f953e9e503dcfb9956223d91f8661bbbedfee9063ce157651",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BCM4058B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bcm4058b-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bcm4058b-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bcm4058b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "ecb8117489181f3f3f74841cf9cf4a1c0a29b5e6251ee0ee2388c748ca0e596f",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BCM4058B",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bcm4058b-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bcm4058b-3.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bcm4058b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "642dd954e20d50dfb102dfc8f617c8734d0e01478316d27d3f3d9d8a9476b09d",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BCM4058B",
+    "poradie": 3,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bcm4058b-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bm201sg3bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-g800-bm201sg3bg-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "fc8b22a41f3e914bd2d44552a61805b3d2db9515623d9fc87642433e8d3f702f",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BM201SG3BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-g800-bm201sg3bg-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bm201sg3bg-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-g800-bm201sg3bg-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "f076b7d9d096bdf8fecabcc648d6a3417e0509e6f2fab2b7695e4b6505904cf8",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BM201SG3BG",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-g800-bm201sg3bg-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bm251sg2bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-superior-bm251sg2bg-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "ed055e7999013bf52ab9f81acab5f21efaca2b09bf1d801bd477f9a37e7e1e34",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BM251SG2BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-superior-bm251sg2bg-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bm251sg2wg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-superior-bm251sg2wg-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "641dc648055912931c91bf4cac7e0c0ae9f4c56548f98c5251be5c327f5c745d",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BM251SG2WG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-superior-bm251sg2wg-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bmi201ag1x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-advanced-bmi201ag1x-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "99fe10ee2d6fb5dbba80a28e4f771c28ce6e82d40007c963950d8e8b1f870ee0",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BMI201AG1X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-advanced-bmi201ag1x-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bmi251sg3bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-superior-bmi251sg3bg-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "02938ed6f521039f2296cbed41859041e43e01aab4ec158375af54dac6c6f863",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BMI251SG3BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-superior-bmi251sg3bg-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bmx201ag1bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-advanced-bmx201ag1bg-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "562dd6cd5b1ab3fb47efe294cf1ee64511c2e05cb972f416196b62acf3ac8fc4",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BMX201AG1BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-advanced-bmx201ag1bg-cerna.html"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Gorenje",
+    "model": "BM201AG1BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-gorenje-advanced-bm201ag1bg-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bo6735e05x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bo6735e05x-homemade-cerna-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "174f0189138eedd40b45617d37e3a8c97339e712763631ed2f363bdbef51e05b",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BO6735E05X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bo6735e05x-homemade-cerna-nerez"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BO6735E05B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bo6735e05b-homemade-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BSA6737E15X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bsa6737e15x-steamassist-cerna-nerez"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPSAX6747A08BGWI",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-bpsax6747a08bgwi-connectlife-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BOSX6737E13BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bosx6737e13bg-extrasteam-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BSA6747A04BGWI",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-bsa6747a04bgwi-connectlife-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BOS67372CLI",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-retro-bos67372cli-extrasteam.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BOS67372CLB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-retro-bos67372clb-extrasteam-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bosb6737e06x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g400-bosb6737e06x-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "254a4102f9b657cf2583093846624ef4a1fe783191ec3a1e9f4b2356edeea39c",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BOSB6737E06X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g400-bosb6737e06x-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bp6138b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bp6138b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "1a08f5fbbc92a58fb993d4e0a04e46a0700d2e92b6153915c475f9d61748438f",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BP6138B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bp6138b-cerna"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "GO66E Pizza350C",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-go66e-pizza350c-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPSA6747DGWI",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-bpsa6747dgwi-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bps6737e07b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bps6737e07b-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "94e887199b8d253bf5d7b4cf19527aa727daf963ae3b47adb124ada30b3f8ee9",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPS6737E07B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bps6737e07b-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BOS6737E06B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bos6737e06b-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bps6737e14bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bps6737e14bg-pyroclean-cerna-sklo.html",
+  "pridane": "2026-12-28",
+  "sha256": "db19e3d27f598d768d848e28eb58030342287bb80d4c1c3d2d2e9fe4fd946fed",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPS6737E14BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-essential-bps6737e14bg-pyroclean-cerna-sklo.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bps6747a06bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-bps6747a06bg-pyroclean-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "f0e4404592529bdd03b429da52a68f682e8c904bd6f5ee40714f47efe0c3e15d",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPS6747A06BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-bps6747a06bg-pyroclean-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bps6747a06x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g600-bps6747a06x-cerna-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "d838d3ae9fccc60e58fc8ae1eaa1c4041ba96d5c9ea56de8c4bf72954df87479",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPS6747A06X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g600-bps6747a06x-cerna-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bsa6138b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bsa6138b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "f3c6d489d9b27064cb28151f191f04ef4740edbc2fa97973eb1f638e31e89a5e",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BSA6138B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-g800-bsa6138b-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-bsa6737e15bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-bsa6737e15bg-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "0f8eef9bf223205c0c4e0d88d019beef65b593e1ff98475b30c1db385d07b75e",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BSA6737E15BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-bsa6737e15bg-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-cm4g8bg-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/espresso-gorenje-g800-cm4g8bg-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "9bd43b300001ace15ae6e3df9818b16115a1a1b0a8f4ad721bec90b81838f9aa",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Gorenje",
+    "model": "CM4G8BG",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/espresso-gorenje-g800-cm4g8bg-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-ec642cli-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-gorenje-retro-ec642cli-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "b55168c815c4fd86bd01df2442a14ed76bd87a2f92edffd8bd78b392a1e876be",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "EC642CLI",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-gorenje-retro-ec642cli-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-ect603fm-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-gorenje-ect603fm-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "38b8e60f6ab1aead09190e6f6d03064cba39254127737cd44d93fcd0e8091867",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "ECT603FM",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-gorenje-ect603fm-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gbf22ilpmf-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-gbf22ilpmf-extrasteam-cerna-sklo.html",
+  "pridane": "2026-12-28",
+  "sha256": "a76ce56d0977d9fff486bfb896b79c193f5152b0266ac10913c300730b6928a7",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "GBF22ILPMF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-gbf22ilpmf-extrasteam-cerna-sklo.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gi6401bsce-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-gi6401bsce-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "925352bce9bc1013838eb9ba85709ddd079a381072a6abe013d7e5cae5abacb2",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6401BSCE",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-gi6401bsce-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gi6432bsce-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-gi6432bsce-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "944928ce67173b2be01c9c54324c860efca2b89225313565d20dd1e3f541a70c",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6432BSCE",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-gi6432bsce-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gi6432bxwf-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g600-gi6432bxwf-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "e2dd48687cb8a408802ae3fb95a3def6cdd8530bf1ca399a1cdc5ca0a79ffd71",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6432BXWF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g600-gi6432bxwf-cerna"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6433SRWF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g800-gi6433srwf-infinitematt-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gi6443bscwf-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g800-gi6443bscwf-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "e08b609e4c20b8cfb0eb5910e2222d64b108ec25ef45869bddb55bdde8dd4ca3",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6443BSCWF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g800-gi6443bscwf-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gi8432bscwf-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g600-gi8432bscwf-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "4f3d3b8c47f355872921c409e1535b25c9f340156c678236527f514fcb0c5a7b",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI8432BSCWF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g600-gi8432bscwf-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gv663a65-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-gorenje-gv663a65-extra-ticha",
+  "pridane": "2026-12-28",
+  "sha256": "41225b89094c41d36b504020ed60e12652e67e74ba33901243f1226857736c7e",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Gorenje",
+    "model": "GV663A65",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-gorenje-gv663a65-extra-ticha"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gw642ab-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/plynova-varna-deska-gorenje-advanced-gw642ab-wok-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "4b1852055c67b34003a771486e39ac676ff2512019780de671546229e1e480fc",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GW642AB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/plynova-varna-deska-gorenje-advanced-gw642ab-wok-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-nrki517e61wf-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-gorenje-g600-nrki517e61wf-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "d57d9b69e03d5dd7b39d2555737c58bf4976f7f5d7db3cc1234effb999b1a7e9",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "NRKI517E61WF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-gorenje-g600-nrki517e61wf-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-nrki519d61wf-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-gorenje-g600-nrki519d61wf-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "6542fe13cbdddf041d999cd9e8e03e17fe657c0ecc8687ad2b192107935efc08",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "NRKI519D61WF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-gorenje-g600-nrki519d61wf-bila.html"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "NRKI519E41",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-gorenje-nrki519e41-bila"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-rbiu609da1-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-gorenje-g600-rbiu609da1-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "92750e7a8abc84490ba186406d1bb49d3aa5a864c58248cfbeff7885e9ce669c",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "RBIU609DA1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-gorenje-g600-rbiu609da1-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/guzzanti-gsl-60is1-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-guzzanti-gsl-60is1-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "754a65c9fe04106b6dd9c6b069a97fc5549e525d4c49e52934aea5130ac8c896",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "GUZZANTI",
+    "model": "GSL 60IS1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-guzzanti-gsl-60is1-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/guzzanti-gz-441-gz-442-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/odsavac-par-guzzanti-gz-441-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "f7be09a99f752cd432264abb8a995319ffd0caf030ccbabd1d61ef58d119cd61",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "GUZZANTI",
+    "model": "GZ 441 / GZ 442",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/odsavac-par-guzzanti-gz-441-cerny.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-h38dmwid26nb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -35761,6 +38237,23 @@
     "model": "H38FMWID627N",
     "poradie": 1,
     "zdroj": "https://www.haier-europe.com/cs_CZ/products/38900778-h38fmwid627n"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-h38mwid4id27n-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-haier-h38mwid4id27n-cerna-sklo",
+  "pridane": "2026-12-28",
+  "sha256": "1ae1ce05eee3fd5b261ba498f07729ecbc373620e02713f88f3092892572e108",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Haier",
+    "model": "H38MWID4ID27N",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-haier-h38mwid4id27n-cerna-sklo"
    }
   ]
  },
@@ -36330,6 +38823,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-hwo45nb2h0x1-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-haier-full-touch-series-2-hwo45nb2h0x1-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "aa6eaeab7242a3f692d0e72ead887db680e53588f09b2757107da7fceee2b0a4",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Haier",
+    "model": "HWO45NB2H0X1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-haier-full-touch-series-2-hwo45nb2h0x1-nerez.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-xdd-66e5ls-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -36469,6 +38979,88 @@
     "model": "XS 6B0M4PDB",
     "poradie": 1,
     "zdroj": "https://www.haier-europe.com/cs_CZ/products/32901804-xs-6b0m4pdb"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hisense-bas614p8b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-hisense-bas614p8b-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "b2f8a9c74acf9d0eb3a0ffd7dde04aa87cafe1dc4dcf8abb357fad811faba53b",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Hisense",
+    "model": "BAS614P8B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-hisense-bas614p8b-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hisense-hi6421msc-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-hisense-hi6421msc-matna-cerna",
+  "pridane": "2026-12-28",
+  "sha256": "a9026bb335a66c6fbfb451d02d0de63bd484d1a8a82b0a5868095c9481e5c387",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Hisense",
+    "model": "HI6421MSC",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-hisense-hi6421msc-matna-cerna"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIMS 67H C",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdims-67h-c-purematt-cerna"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIMS 65G C",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdims-65g-c-purematt-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hisense-rb3b370sawd1-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-hisense-rb3b370sawd1-bile",
+  "pridane": "2026-12-28",
+  "sha256": "8f1e03c9896c76ee5dc10f440965664eb569093d861ab9cd10826447890aeaab",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Hisense",
+    "model": "RB3B370SAWD1",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-hisense-rb3b370sawd1-bile"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hoover-hmg20c5sb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-hoover-h-microwave-500-hmg20c5sb-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "615f28c54e216b04bb8176c55460ee85bdce959d2974001cf8f565857a1393ed",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Hoover",
+    "model": "HMG20C5SB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-hoover-h-microwave-500-hmg20c5sb-cerna.html"
    }
   ]
  },
@@ -36844,6 +39436,142 @@
   ]
  },
  {
+  "subor": "drawings/najdene/miele-cva-7440-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vestavne-espresso-miele-cva-7440-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "13b3c74e1775475d30faf9fcd94e51d496c969be85f8eb956e486abbe1921a54",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Miele",
+    "model": "CVA 7440",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vestavne-espresso-miele-cva-7440-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/miele-esw-7010-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/ohrevna-zasuvka-miele-esw-7010-cerny.html",
+  "pridane": "2026-12-28",
+  "sha256": "f9a2e09bbafdfb14e642a165a0e8d77d15430347101cd99a350026095ea4d2a1",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Miele",
+    "model": "ESW 7010",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/ohrevna-zasuvka-miele-esw-7010-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/miele-evs-7010-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vakuovacka-miele-evs7010-obsw-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "8641f6083854bf87a5e0391c28adfe854408fbb1d7bf8ca8c8290cb48ed4923b",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Miele",
+    "model": "EVS 7010",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vakuovacka-miele-evs7010-obsw-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-im-565-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-565.html",
+  "pridane": "2026-12-28",
+  "sha256": "8a2e6dc77c07d57db10d0123da7dd31ce72a567144092ee29f583bc92f33822b",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Mora",
+    "model": "IM 565",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-565.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-im-6463-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-6463.html",
+  "pridane": "2026-12-28",
+  "sha256": "06f0e974c0d0ac3cdf8520fd8d5ef342010e9d93720d1eb245ec44f131e7689d",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Mora",
+    "model": "IM 6463",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-6463.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-im-6463-2.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-6463.html",
+  "pridane": "2026-12-28",
+  "sha256": "09df939789e2d43372d2709afb352e88dd4c174afce1ed87fd4cbe3099fe28c4",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Mora",
+    "model": "IM 6463",
+    "poradie": 2,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-6463.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-im647c6-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-647c6",
+  "pridane": "2026-12-28",
+  "sha256": "0a4c003f562623062088aba59d33cda1c8466c9f5d5a6e834974aa607ebf81ec",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Mora",
+    "model": "IM647C6",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-mora-im-647c6"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-imb-6675-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mycka-nadobi-mora-imb-6675",
+  "pridane": "2026-12-28",
+  "sha256": "c503fdccd7bb20d46a6694ca1e58736e57422897677c8154cb1e564d5ffd6b15",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Mora",
+    "model": "IMB 6675",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mycka-nadobi-mora-imb-6675"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/mora-ok-648-g-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -36954,6 +39682,64 @@
   ]
  },
  {
+  "subor": "drawings/najdene/mora-vdis-677-ff-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdis-677-ff-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "0c65cda5f574a2b01bdd9a5e979c9a2b443cba0c6ead5dc5a3ddb2296d2bcf45",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIS 677 FF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdis-677-ff-cerna.html"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIS 655 FF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdis-655-ff-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdit-67e-x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/bazar/indukcni-varna-deska-mora-vdit-67e-x-cerna-s-mirnym-poskozenim-12-mesicu-zaruka",
+  "pridane": "2026-12-28",
+  "sha256": "daee8915de5d0ff2ed8301f050a2abf54c194031f1ed0d6052cd2de581d2b42c",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIT 67E X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/bazar/indukcni-varna-deska-mora-vdit-67e-x-cerna-s-mirnym-poskozenim-12-mesicu-zaruka"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdp-645-gb3-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/Vestavna-varna-deska-MORA-VDP-645-GB3.html",
+  "pridane": "2026-12-28",
+  "sha256": "59f02f3e50f002d9a6245e3e76d45993432422879d6917893a6d194657520306",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDP 645 GB3",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/Vestavna-varna-deska-MORA-VDP-645-GB3.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/mora-vdp-645-gb9-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -36967,6 +39753,23 @@
     "model": "VDP 645 GB9",
     "poradie": 1,
     "zdroj": "https://www.mora.cz/plynova-vestavna-deska-vdp-645-gb9/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdsk-331-ff-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-mora-vdsk-331-ff-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "82a8d626762c66917589f75edd4a08f8827aea7efa5e1092d1a73469eca7c934",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDSK 331 FF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-mora-vdsk-331-ff-cerna.html"
    }
   ]
  },
@@ -37008,6 +39811,98 @@
     "model": "VDST 651 FF",
     "poradie": 1,
     "zdroj": "https://www.mora.cz/vdst-651-ff/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdst-331-ff-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-mora-vdst-331-ff-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "1dcb2c025be3059d13c24c4c57d100247341f85839fef479dcb6587cfb258074",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDST 331 FF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-mora-vdst-331-ff-cerna.html"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDST 332 FF",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/sklokeramicka-varna-deska-mora-vdst-332-ff-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vmt-325-x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-325-x-nerez.html",
+  "pridane": "2026-12-28",
+  "sha256": "9af32a75ba51397869bba0900ba3eb1501437188cb03e99f52d7a35eb95fa22b",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Mora",
+    "model": "VMT 325 X",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-325-x-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vmt-445-b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-445-b-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "0c6a54356feaf7fb78dfb23fa97bd347b3202050bd7c7d595a9d5a450139497e",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Mora",
+    "model": "VMT 445 B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-445-b-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vmt-445-w-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-445-w-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "5870a92f512efaa8941726e33ac30e4929b1869e6131468a3b3527f653695c6a",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Mora",
+    "model": "VMT 445 W",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-445-w-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vmt-745-b-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-745-b-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "6743b7083c442a96a98f74a6a3c289f2a648bbe9c5fa17f6accf2d2688e68d75",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Mora",
+    "model": "VMT 745 B",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-mora-vmt-745-b-cerna.html"
    }
   ]
  },
@@ -37115,6 +40010,30 @@
   ]
  },
  {
+  "subor": "drawings/najdene/mora-vtcs-786-dxb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-mora-vtcs-786-dxb-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "b4df069d7aac1780cb63fbed36be0490517d232b45e91109f00ec348ed80fb19",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTCS 786 DXB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-mora-vtcs-786-dxb-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTS 545 BW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-mora-vts-545-bw-bila.html"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/mora-vtps-545-bx-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -37128,6 +40047,40 @@
     "model": "VTPS 545 BX",
     "poradie": 1,
     "zdroj": "https://www.mora.cz/elektricka-pyrolyticka-trouba-samostatna-s-funkci-pary-vtps-545-bx/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vts-543-bw-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-mora-vts-543-bw-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "7428173f163ff5477d543e025143e8b552832bc0c53cc69389881c881b4b6462",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTS 543 BW",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-mora-vts-543-bw-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vts-556-db-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/trouba-mora-vts-556-db-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "e4111f8e847d52e172cf7f04ace8b2d7fd7ed104d72c06211c9afdb8c2533194",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTS 556 DB",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/trouba-mora-vts-556-db-cerna.html"
    }
   ]
  },
@@ -38040,6 +40993,23 @@
     "model": "I94CAQ6N0B",
     "poradie": 1,
     "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/I94CAQ6N0B.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/samsung-mg22m8254ak-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/mikrovlnna-trouba-samsung-mg22m8254ak-e2-cerna.html",
+  "pridane": "2026-12-28",
+  "sha256": "287e720a22db54a0a85eab300d116cf4270eab98298824bb64f341670ed83026",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Samsung",
+    "model": "MG22M8254AK",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/mikrovlnna-trouba-samsung-mg22m8254ak-e2-cerna.html"
    }
   ]
  },
@@ -42518,6 +45488,40 @@
     "model": "AKR 749/1 NB",
     "poradie": 1,
     "zdroj": "https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-akr-749-1-nb/859991551250"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-bi-wdwg-861485-eu-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vestavna-pracka-se-susickou-whirlpool-bi-wdwg-861485-eu-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "7b62a364fbb6fbbef51c7618df13a75d62b4f8709b1ebd6881a40f9ab49376a6",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Whirlpool",
+    "model": "BI WDWG 861485 EU",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vestavna-pracka-se-susickou-whirlpool-bi-wdwg-861485-eu-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-bi-wmwg-71483e-eu-n-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.datart.cz/vestavna-pracka-whirlpool-freshcare-bi-wmwg-71483e-eu-n-bila.html",
+  "pridane": "2026-12-28",
+  "sha256": "faf3e3a5e604c8d2542c004fdbc5f9a39cf0d6dda44388dce92fdb9cb51a6598",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Whirlpool",
+    "model": "BI WMWG 71483E EU N",
+    "poradie": 1,
+    "zdroj": "https://www.datart.cz/vestavna-pracka-whirlpool-freshcare-bi-wmwg-71483e-eu-n-bila.html"
    }
   ]
  },

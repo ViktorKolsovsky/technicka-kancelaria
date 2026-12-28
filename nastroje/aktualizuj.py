@@ -136,7 +136,7 @@ def najdi_list(zdroj, znacka, model, cache):
     return None, dovod, adresy
 
 
-def uloz_vykresy(dokumenty, kategoria, znacka, model, url, vykresy):
+def uloz_vykresy(dokumenty, kategoria, znacka, model, url, vykresy, stav="overene"):
     """Uloží nové výkresy. Rovnaký obrázok sa druhýkrát neukladá, len sa priradí k modelu."""
     podla_obsahu = {z["sha256"]: z for z in dokumenty if z["subor"].startswith("drawings/najdene/")}
     nove = 0
@@ -147,7 +147,7 @@ def uloz_vykresy(dokumenty, kategoria, znacka, model, url, vykresy):
             cesta = f"drawings/najdene/{slug(znacka + ' ' + model)}-{n}.webp"
             (KOREN / cesta).parent.mkdir(exist_ok=True)
             (KOREN / cesta).write_bytes(b)
-            z = {"subor": cesta, "druh": "vykres", "stav": "overene", "zdroj": url, "pridane": DNES, "sha256": h, "modely": []}
+            z = {"subor": cesta, "druh": "vykres", "stav": stav, "zdroj": url, "pridane": DNES, "sha256": h, "modely": []}
             dokumenty.append(z)
             podla_obsahu[h] = z
             nove += 1
