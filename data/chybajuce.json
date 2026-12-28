@@ -682,14 +682,18 @@
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPP2060",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPP2260",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1824,7 +1828,9 @@
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPV3560BC",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -4045,36 +4051,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "LXB1SE11W0",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/96d87001-b930-4980-9080-d59ae75bc4bf/E4RM3Q/fc48df6f-1449-4388-8028-b0f3ba61ca65/ORIGINAL/fc48df6f-1449-4388-8028-b0f3ba61ca65.pdf"
-    ],
-    "dotaz": "LXB1SE11W0",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "LXB1AE13W0",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "LXB1AE13W0",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
   "znacka": "AEG",
   "model": "AWS4020B5B",
   "ine": [],
@@ -4533,13 +4509,6 @@
   "kategoria": "lednice",
   "znacka": "Gorenje",
   "model": "NRKI619D61WFE",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Gorenje",
-  "model": "RIU609EA1",
   "ine": [],
   "hladane": []
  },
@@ -5219,22 +5188,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "AEG",
-  "model": "IKE64471FB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/2ed53364-e784-4e02-b467-4e983930a9e7/E4RM3Q/78427899-def3-43da-819c-6738cc8a70ac/ORIGINAL/78427899-def3-43da-819c-6738cc8a70ac.pdf"
-    ],
-    "dotaz": "IKE64471FB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "AEG",
   "model": "IKE85753IB",
   "ine": [],
   "hladane": [
@@ -5422,7 +5375,9 @@
   "kategoria": "varne-desky",
   "znacka": "Beko",
   "model": "HDMC 32400 TX",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -5555,7 +5510,9 @@
   "kategoria": "varne-desky",
   "znacka": "Beko",
   "model": "HILG64220SW",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -5632,22 +5589,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
-  "model": "CDK6GF4WEKB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33802752-cdk6gf4wekb"
-    ],
-    "dotaz": "CDK6GF4WEKB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
   "model": "CEH6DXECTT/1",
   "ine": [],
   "hladane": [
@@ -5696,34 +5637,11 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
-  "model": "CH 64 XB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33801795-ch64xb"
-    ],
-    "dotaz": "CH64XB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
   "model": "CHG6LPX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CHG6LPX",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -5754,22 +5672,6 @@
     ],
     "dotaz": "CHW6BR4WGTWA",
     "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CHW6LBB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33801977-chw6lbb"
-    ],
-    "dotaz": "CHW6LBB",
-    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -6106,22 +6008,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
-  "model": "KGS6404SX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/7f196a64-51c4-453f-993e-379ff48ce30a/E4RM3Q/a1e33120-b1af-4942-bf88-b9a714fd53d7/ORIGINAL/a1e33120-b1af-4942-bf88-b9a714fd53d7.pdf"
-    ],
-    "dotaz": "KGS6404SX",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
   "model": "KIV634I",
   "ine": [],
   "hladane": [
@@ -6209,13 +6095,6 @@
   "kategoria": "varne-desky",
   "znacka": "Gorenje",
   "model": "GI6433BCWF",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Gorenje",
-  "model": "GIC8422BSC",
   "ine": [],
   "hladane": []
  },
@@ -6322,22 +6201,6 @@
     ],
     "dotaz": "HH64DCT",
     "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Hoover",
-  "model": "HH64DBB3P",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.hoover-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HH64DBB3P",
-    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -6471,22 +6334,6 @@
     ],
     "dotaz": "VDIS658FF",
     "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDIT 65D X",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-28",
-    "kde": [
-     "https://www.mora.cz/sitemap.xml"
-    ],
-    "dotaz": "VDIT65DX",
-    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -7219,15 +7066,6 @@
  },
  {
   "kategoria": "varne-desky",
-  "znacka": "AEG",
-  "model": "ORO64A07FB",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
   "znacka": "Electrolux",
   "model": "KGG643723L",
   "ine": [],
@@ -7352,22 +7190,6 @@
  },
  {
   "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "CIS62450",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/a59a882e-160b-48db-b14d-5d3bca1ccf51/E4RM3Q/02c26c63-6480-4d94-a187-91c10e3f103b/ORIGINAL/02c26c63-6480-4d94-a187-91c10e3f103b.pdf"
-    ],
-    "dotaz": "CIS62450",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
   "znacka": "AEG",
   "model": "TI64IB10IZ",
   "ine": [],
@@ -7426,77 +7248,6 @@
      "https://api.electrolux-medialibrary.com/asset/8e75ee0f-e27c-4674-99b7-cfe834a7bdc4/E4RM3Q/240731K4ST/PDF/240731K4ST.pdf"
     ],
     "dotaz": "TO64IM00XB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KGG75362K",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/ed380e4d-9b6a-4ace-a86c-c41b4de87acc/E4RM3Q/151a5d3b-8c02-4886-bc6d-846e095e8aff/ORIGINAL/151a5d3b-8c02-4886-bc6d-846e095e8aff.pdf"
-    ],
-    "dotaz": "KGG75362K",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EGH6343RON",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/24d63576-4a4a-4153-ab90-02beb315aa30/E4RM3Q/e3447b4d-4834-48c4-8399-06434c65b07e/ORIGINAL/e3447b4d-4834-48c4-8399-06434c65b07e.pdf"
-    ],
-    "dotaz": "EGH6343RON",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KGG643753K",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "KGG643753K",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "EHF46547XK",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "KGS6424SX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/a8aca564-497b-48ee-8c8d-e28d783427c2/E4RM3Q/dfbdbf74-b81e-46c2-90b1-7741e86aea4f/ORIGINAL/dfbdbf74-b81e-46c2-90b1-7741e86aea4f.pdf"
-    ],
-    "dotaz": "KGS6424SX",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -7670,27 +7421,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Gorenje",
-  "model": "GI6401MSC",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Gorenje",
-  "model": "GI6421SYB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Gorenje",
-  "model": "GI6401BX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Gorenje",
   "model": "IT643SYW7",
   "ine": [],
   "hladane": []
@@ -7825,13 +7555,6 @@
   "kategoria": "varne-desky",
   "znacka": "Gorenje",
   "model": "ECS648BCSC",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Gorenje",
-  "model": "GT642AXW",
   "ine": [],
   "hladane": []
  },
@@ -8781,13 +8504,6 @@
  },
  {
   "kategoria": "trouby",
-  "znacka": "Gorenje",
-  "model": "BSA6737ORAB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
   "znacka": "Guzzanti",
   "model": "GZ 8502",
   "ine": [],
@@ -9375,22 +9091,6 @@
      "https://www.teka.com/global/product-sitemap.xml"
     ],
     "dotaz": "HLB85-G1PBM",
-    "dovod": "model nie je v zozname výrobkov Teka"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Teka",
-  "model": "HLB 8510 P BK",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.teka.com/global/product-sitemap.xml"
-    ],
-    "dotaz": "HLB8510PBK",
     "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
@@ -10236,21 +9936,7 @@
  {
   "kategoria": "trouby",
   "znacka": "Gorenje",
-  "model": "BO6735E02X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Gorenje",
   "model": "BSA6747A04XWI",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Gorenje",
-  "model": "BPSX6747A05BG",
   "ine": [],
   "hladane": []
  },
@@ -10452,30 +10138,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Candy",
-  "model": "P CI30BCVW6BB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33900725-p-ci30bcvw6bb"
-    ],
-    "dotaz": "P CI30BCVW6BB",
-    "dovod": "list nemá rozmerový výkres"
-   },
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33900725-p-ci30bcvw6bb"
-    ],
-    "dotaz": "PCI30BCVW6BB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Candy",
   "model": "P CI25XCI642C/E",
   "ine": [],
   "hladane": [
@@ -10557,22 +10219,6 @@
      "https://www.haier-europe.com/cs_CZ/products/33704557-h6-id2l4f43eabb"
     ],
     "dotaz": "H6 ID2L4F43EABB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Haier",
-  "model": "HWO45NM6SXB2",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/33703464-hwo45nm6sxb2"
-    ],
-    "dotaz": "HWO45NM6SXB2",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -10694,13 +10340,6 @@
   "kategoria": "mikrovlnky",
   "znacka": "Amica",
   "model": "TMI 20 BDFB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Amica",
-  "model": "TMI 25 CXW",
   "ine": [],
   "hladane": []
  },
@@ -13005,22 +12644,6 @@
  {
   "kategoria": "mycky",
   "znacka": "AEG",
-  "model": "FEE73407ZM",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/4d3a750e-6b07-41e8-8317-8d3404f195cc/E4RM3Q/8accf782-e876-4b9b-8a16-c5601737e67a/ORIGINAL/8accf782-e876-4b9b-8a16-c5601737e67a.pdf"
-    ],
-    "dotaz": "FEE73407ZM",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "mycky",
-  "znacka": "AEG",
   "model": "FSE72537P",
   "ine": [],
   "hladane": [
@@ -13180,20 +12803,6 @@
     ],
     "dotaz": "ESF2400OW",
     "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "ESG43310SX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "ESG43310SX",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
    }
   ]
  },
@@ -14346,13 +13955,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Amica",
-  "model": "WBA 2455 DB",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "vinoteky",

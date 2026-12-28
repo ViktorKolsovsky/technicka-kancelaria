@@ -12267,6 +12267,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-fee73407zm-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/umyvacka-riadu-aeg-serie-7000-fee73407zm",
+  "pridane": "2026-12-28",
+  "sha256": "5a25ef88ae8fd8b7a9531b56205597ed25e1e21155526190a7a30f9f20a5a7db",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "AEG",
+    "model": "FEE73407ZM",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/umyvacka-riadu-aeg-serie-7000-fee73407zm"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-fse73407p-1.webp",
   "druh": "chybny",
   "stav": "predajca",
@@ -13525,18 +13542,18 @@
  },
  {
   "subor": "drawings/najdene/aeg-oro64a07fb-1.webp",
-  "druh": "chybny",
-  "stav": "overene",
-  "zdroj": "https://api.electrolux-medialibrary.com/asset/5745ff54-7c0e-461d-83d1-f8db7a27a6ad/E4RM3Q/251011H54E/PDF/251011H54E.pdf",
-  "pridane": "2026-12-18",
-  "sha256": "1a35c2a8c706462d63f55a94f87e8d84122d127db3a643e9b2f9a775b3ce4bc7",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-aeg-serie-3000-oro64a07fb-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "5453bfa2f03087ebf756ded80e16d3c7e1b60713539d586aa6587c3cabe0d764",
   "modely": [
    {
     "kategoria": "varne-desky",
     "znacka": "AEG",
     "model": "ORO64A07FB",
     "poradie": 1,
-    "zdroj": "https://api.electrolux-medialibrary.com/asset/5745ff54-7c0e-461d-83d1-f8db7a27a6ad/E4RM3Q/251011H54E/PDF/251011H54E.pdf"
+    "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-aeg-serie-3000-oro64a07fb-cierna"
    }
   ]
  },
@@ -14079,6 +14096,30 @@
     "model": "TMI 25 BXB",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/mikrovlnna-trouba-amica-tmi-25-bxb-cerna.html"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Amica",
+    "model": "TMI 25 CXW",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/mikrovlnna-rura-amica-tmi-25-cxw-biela"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/amica-wba-2455-db-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/vinoteka-amica-wba-2455-db-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "a93eb4edcb3d1cfb313f6f9c0b68a8055d4fc6979c5a49a2e91eeabea5e6998c",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Amica",
+    "model": "WBA 2455 DB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/vinoteka-amica-wba-2455-db-cierna"
    }
   ]
  },
@@ -14096,6 +14137,40 @@
     "model": "WBA 4060 DB",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/vinoteka-amica-wba-4060-db-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hdmc-32400-tx-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-beko-hdmc-32400-tx-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "2b96726ac9177ba529cde40257ca0c17488e43a526f1f71db27cdd40c6225b67",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Beko",
+    "model": "HDMC 32400 TX",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-beko-hdmc-32400-tx-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hilg64220sw-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-beko-hilg64220sw-biela",
+  "pridane": "2026-12-28",
+  "sha256": "d29445d3c9b63fef576277a1e247c322e130e5208f2183f74e3e06405a280c61",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Beko",
+    "model": "HILG64220SW",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-beko-hilg64220sw-biela"
    }
   ]
  },
@@ -33829,6 +33904,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-cdk6gf4wekb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-cdk6gf4wekb-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "23a4148ca288a15928c7d48f5cc2d4a78851112db6a3ea87d4b105755d736fc5",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CDK6GF4WEKB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-cdk6gf4wekb-cierna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cft610-4n-1-1.webp",
   "druh": "chybny",
   "stav": "predajca",
@@ -33914,6 +34006,57 @@
     "model": "CFT610/5X/1",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-5x-1-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-ch-64-xb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-candy-idea-ch-64-xb-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "fc5a3833a615fa03a515ec84e3c66d74f65d1bf30ae1ffc458701adabc8d802d",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CH 64 XB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-candy-idea-ch-64-xb-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-chg6lpx-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-chg6lpx-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "f652f2e082f28edc94527629037352a022796bef2419af7936f0aff99bd8b6db",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CHG6LPX",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-chg6lpx-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-chw6lbb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-chw6lbb-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "9f91aa1df39f50210abe6a84f77c43fb2d73900276fcf9a3df3080a1db9fce19",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CHW6LBB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-chw6lbb-cierna"
    }
   ]
  },
@@ -34362,6 +34505,74 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-p-ci30bcvw6bb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/set-vyrobkov-candy-pci30bcvw6bb-cierny",
+  "pridane": "2026-12-28",
+  "sha256": "88d417812763df96a68e7ab98154c50ccf4d94264735a0084988bbe35ec9d176",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "P CI30BCVW6BB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/set-vyrobkov-candy-pci30bcvw6bb-cierny"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opp2060-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2060-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "74dea4e6ed6c21a337aeb883c8ede2e7bb05eec45fd5912dc3cb714cb4c94ecc",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPP2060",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2060-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opp2260-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2260-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "4f0eab34c6808d5862dccab1dc534ca4c93433b32823f950181aed4e7367b0ff",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPP2260",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2260-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opv3560bc-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/odsavac-par-concept-opv3560bc-cierny-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "57fb7189dbdb97cf9b74a8f5c9597768cd7a148affa04fc521b4ef50342f1a83",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPV3560BC",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/odsavac-par-concept-opv3560bc-cierny-nerez"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-cir60430cb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -34375,6 +34586,23 @@
     "model": "CIR60430CB",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/0b65e26b-8571-4548-96db-c91626eded10/E4RM3Q/fdffccfe-594a-4f76-bcd6-e9f15f2af936/ORIGINAL/fdffccfe-594a-4f76-bcd6-e9f15f2af936.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-cis62450-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/indukcna-varna-doska-electrolux-cis62450-949599328",
+  "pridane": "2026-12-28",
+  "sha256": "a96e7b15c16221741269ec56f29b2a7f3ed8b7cba3e00ba37ce6c16c3b32e5cd",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "CIS62450",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/indukcna-varna-doska-electrolux-cis62450-949599328"
    }
   ]
  },
@@ -35063,6 +35291,13 @@
     "model": "EGH6343ROR",
     "poradie": 2,
     "zdroj": "https://www.datart.cz/plynova-varna-deska-electrolux-egh6343ror-cerna.html"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EGH6343RON",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-egh6343ron-kremova"
    }
   ]
  },
@@ -35085,18 +35320,18 @@
  },
  {
   "subor": "drawings/najdene/electrolux-ehf46547xk-1.webp",
-  "druh": "chybny",
-  "stav": "overene",
-  "zdroj": "https://api.electrolux-medialibrary.com/asset/db4a9278-e74d-4182-bbdd-e3d728d67bd2/E4RM3Q/98abacb5-fcc7-4c30-a607-fe18c881a3bd/ORIGINAL/98abacb5-fcc7-4c30-a607-fe18c881a3bd.pdf",
-  "pridane": "2026-12-18",
-  "sha256": "358d26d965201935aae616007d6a0ded94c736b8808011ddc9abaaa981621931",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-electrolux-ehf46547xk-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "1dc937026cd458c4314edb062dc9c53705cdfcebde91f8460a6764723cf1ae9c",
   "modely": [
    {
     "kategoria": "varne-desky",
     "znacka": "Electrolux",
     "model": "EHF46547XK",
     "poradie": 1,
-    "zdroj": "https://api.electrolux-medialibrary.com/asset/db4a9278-e74d-4182-bbdd-e3d728d67bd2/E4RM3Q/98abacb5-fcc7-4c30-a607-fe18c881a3bd/ORIGINAL/98abacb5-fcc7-4c30-a607-fe18c881a3bd.pdf"
+    "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-electrolux-ehf46547xk-nerez"
    }
   ]
  },
@@ -35291,6 +35526,13 @@
     "model": "EIV63440BS",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/indukcni-varna-deska-electrolux-inspiration-eiv63440bs-stribrna.html"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "AEG",
+    "model": "IKE64471FB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/bazar/indukcna-varna-doska-aeg-serie-6000-ike64471fb-cierna-s-miernym-poskodenim-12-mesiacov-zaruka"
    }
   ]
  },
@@ -35738,6 +35980,13 @@
     "model": "ESS42220SX",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/mycka-nadobi-electrolux-serie-600-ess42220sx-nerez.html"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "ESG43310SX",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/umyvacka-riadu-electrolux-serie-700-esg43310sx-nerez"
    }
   ]
  },
@@ -35857,6 +36106,74 @@
     "model": "KGG64362W",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/71241413-4d95-487b-b3b3-eee391141c10/E4RM3Q/c785bdd9-4121-448f-b6e1-8af0c371fd6b/ORIGINAL/c785bdd9-4121-448f-b6e1-8af0c371fd6b.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgg643753k-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-kgg643753k-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "1d1ad58655d031994bd912f1036eb81a02ecd6ac9799d6d5a988fea35cc0e1b7",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGG643753K",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-kgg643753k-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgg75362k-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-600-pro-kgg75362k-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "867a62e9573d5359a04f9f61513080f10b91684955652a321bb124096c353274",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGG75362K",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-600-pro-kgg75362k-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgs6404sx-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-kgs6404sx-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "14424b7a2a6ce6a9a99ee51b62376b73f9102a53a96c701f3ff4e0336698d635",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGS6404SX",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-kgs6404sx-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kgs6424sx-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-kgs6424sx-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "08ddcbbf4cf6bd04fbd651bb4829aeeb1d1b4c18f44141e1937e00f503d0807a",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "KGS6424SX",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-electrolux-kgs6424sx-nerez"
    }
   ]
  },
@@ -36755,6 +37072,30 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-lxb1se11w0-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/chladnicka-electrolux-lxb1se11w0-biela",
+  "pridane": "2026-12-28",
+  "sha256": "610eaf86120e51306d364771b7447a6b8d3a70766326b648a77d9cbdcb7fc437",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LXB1SE11W0",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/chladnicka-electrolux-lxb1se11w0-biela"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LXB1AE13W0",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/chladnicka-electrolux-lxb1ae13w0-biela"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/elica-ad-le-90-prf0199701-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -37640,6 +37981,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/gorenje-bo6735e02x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/rura-gorenje-essential-bo6735e02x-homemade-cierna-nerez",
+  "pridane": "2026-12-28",
+  "sha256": "6c8265116121ec326ce97330a04f12f7d20e4e2b5f77f4402cfaf8f68d48c565",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BO6735E02X",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/rura-gorenje-essential-bo6735e02x-homemade-cierna-nerez"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/gorenje-bo6735e05x-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -37702,6 +38060,13 @@
     "model": "BOS67372CLB",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/trouba-gorenje-retro-bos67372clb-extrasteam-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BSA6737ORAB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/rura-gorenje-ora-ito-ii-bsa6737orab-steamassist-cierna"
    }
   ]
  },
@@ -37750,6 +38115,13 @@
     "model": "BPSA6747DGWI",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/trouba-gorenje-advanced-bpsa6747dgwi-cerna.html"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Gorenje",
+    "model": "BPSX6747A05BG",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/rura-gorenje-advanced-bpsx6747a05bg-cierna"
    }
   ]
  },
@@ -37948,6 +38320,30 @@
   ]
  },
  {
+  "subor": "drawings/najdene/gorenje-gi6421syb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/indukcna-varna-doska-gorenje-gi6421syb-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "b9fb47d0f04b02991876b52609a72507a133945f322a977c2adb7aee18df6819",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6421SYB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/indukcna-varna-doska-gorenje-gi6421syb-cierna"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6401BX",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/indukcna-varna-doska-gorenje-essential-gi6401bx-cierna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/gorenje-gi6432bsce-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -38019,6 +38415,40 @@
     "model": "GI8432BSCWF",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/indukcni-varna-deska-gorenje-g600-gi8432bscwf-cerna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gic8422bsc-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/indukcna-varna-doska-gorenje-g400-gic8422bsc-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "5503f550e9f3cd92bcb87ec9714b6b37789ed9126bba20fbe6cded0de84adc3b",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GIC8422BSC",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/indukcna-varna-doska-gorenje-g400-gic8422bsc-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-gt642axw-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/plynova-varna-platna-gorenje-advanced-gt642axw-bigsurface-biela",
+  "pridane": "2026-12-28",
+  "sha256": "1965f06080aacd561001430b899452244808ff13c6d095ed85ccf9ea8214b90d",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GT642AXW",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/plynova-varna-platna-gorenje-advanced-gt642axw-bigsurface-biela"
    }
   ]
  },
@@ -38111,6 +38541,23 @@
     "model": "RBIU609DA1",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/chladnicka-gorenje-g600-rbiu609da1-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-riu609ea1-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/chladnicka-gorenje-advanced-riu609ea1",
+  "pridane": "2026-12-28",
+  "sha256": "32e77dc1c121745f390f2b5ae4ba5083f428c16924dd97130edf55426b5c3bb0",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Gorenje",
+    "model": "RIU609EA1",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/chladnicka-gorenje-advanced-riu609ea1"
    }
   ]
  },
@@ -38840,6 +39287,57 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-hwo45nm6sxb2-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "01119c20ce466a8b18e476a5f0bf9ebc444aa460951768e9116caf8820244d28",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO45NM6SXB2",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hwo45nm6sxb2-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "aae096c7e515c8a56881a3b6a759752612110c22cf01362b7ed2438579013942",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO45NM6SXB2",
+    "poradie": 2,
+    "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hwo45nm6sxb2-3.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "ee81d0f6b6e979ade6811abd2a88ddbb84717d386a233d2bd7de8d266660fea2",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO45NM6SXB2",
+    "poradie": 3,
+    "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-xdd-66e5ls-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -39027,6 +39525,13 @@
     "model": "VDIMS 65G C",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdims-65g-c-purematt-cerna"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Gorenje",
+    "model": "GI6401MSC",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/indukcna-varna-doska-gorenje-g400-gi6401msc-infinitematt-se-cierna"
    }
   ]
  },
@@ -39044,6 +39549,23 @@
     "model": "RB3B370SAWD1",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/chladnicka-s-mraznickou-hisense-rb3b370sawd1-bile"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hoover-hh64dbb3p-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-hoover-h-hob-500-hh64dbb3p-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "c7b14e19ef015659d5c45d1e846ebbde7830b779b306d8924e403e4a82ce2a6c",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Hoover",
+    "model": "HH64DBB3P",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-hoover-h-hob-500-hh64dbb3p-cierna"
    }
   ]
  },
@@ -39702,6 +40224,23 @@
     "model": "VDIS 655 FF",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/indukcni-varna-deska-mora-vdis-655-ff-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdit-65d-x-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/indukcna-varna-doska-mora-vdit-65d-x-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "c7306efbdad50e23e9d3fb5d1253c7fd72898d18b56ae16a75f1f20bf9021c26",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIT 65D X",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/indukcna-varna-doska-mora-vdit-65d-x-cierna"
    }
   ]
  },
@@ -45454,6 +45993,40 @@
     "model": "GFG2",
     "poradie": 1,
     "zdroj": "https://www.teka.com/global/product/gfg-2_40446753/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-hlb-8510-p-bk-1.webp",
+  "druh": "chybny",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/rura-teka-hlb-8510-p-bk-maestro-pizza-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "230892ddd4b2d319d52d3e102614bf540c198961fb17e2bb6002ea7c41d261ac",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Teka",
+    "model": "HLB 8510 P BK",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/rura-teka-hlb-8510-p-bk-maestro-pizza-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-hlb-8510-p-bk-2.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/rura-teka-hlb-8510-p-bk-maestro-pizza-cierna",
+  "pridane": "2026-12-28",
+  "sha256": "4bc1f88d816a76532d0fd9c954ea8eb6699ae897168b7f357b32f636b2803573",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Teka",
+    "model": "HLB 8510 P BK",
+    "poradie": 2,
+    "zdroj": "https://www.nay.sk/rura-teka-hlb-8510-p-bk-maestro-pizza-cierna"
    }
   ]
  },
