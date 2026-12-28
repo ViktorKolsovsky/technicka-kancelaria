@@ -42243,6 +42243,91 @@
   ]
  },
  {
+  "subor": "drawings/najdene/whirlpool-akr-62f-lt-k-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.whirlpool.cz/w/zavesny-odsavac-par-whirlpool-akr-62f-lt-k/859991629320",
+  "pridane": "2026-12-28",
+  "sha256": "8be6c0a8e0bbcb1df07c0822845504db6c885d802d1e8851f2d1d62b22578a03",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "WHIRLPOOL",
+    "model": "AKR 62F LT K",
+    "poradie": 1,
+    "zdroj": "https://www.whirlpool.cz/w/zavesny-odsavac-par-whirlpool-akr-62f-lt-k/859991629320"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-akr-749-1-nb-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-akr-749-1-nb/859991551250",
+  "pridane": "2026-12-28",
+  "sha256": "07d521faf367ec9ad4332a800a12f0241f463a1ddabdee59183dc2a53898fa43",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "WHIRLPOOL",
+    "model": "AKR 749/1 NB",
+    "poradie": 1,
+    "zdroj": "https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-akr-749-1-nb/859991551250"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-wb-s4360-cpne-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.whirlpool.cz/w/indukcni-sklokeramicka-varna-deska-whirlpool-wb-s4360-cpne/869991694770",
+  "pridane": "2026-12-28",
+  "sha256": "757dd944a7cf68561f7d44f461fa0201c38fd5125614b17b526cbc980b42debd",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Whirlpool",
+    "model": "WB S4360 CPNE",
+    "poradie": 1,
+    "zdroj": "https://www.whirlpool.cz/w/indukcni-sklokeramicka-varna-deska-whirlpool-wb-s4360-cpne/869991694770"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-wct3-63f-ltk-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-wct3-63f-ltk/859991672930",
+  "pridane": "2026-12-28",
+  "sha256": "29dd777f1e190ec8208b28cd82fc3e424c2d95eaaa4b6114e690569bc4ce7cce",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "WHIRLPOOL",
+    "model": "WCT3 63F LTK",
+    "poradie": 1,
+    "zdroj": "https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-wct3-63f-ltk/859991672930"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-whvp-62f-lt-w-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.whirlpool.cz/w/zavesny-odsavac-par-whirlpool-whvp-62f-lt-w/859991639540",
+  "pridane": "2026-12-28",
+  "sha256": "6dd9b497b29c54de5a913f41319e54d7a95f817a08079678eb67e5b1965d20e7",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "WHIRLPOOL",
+    "model": "WHVP 62F LT W",
+    "poradie": 1,
+    "zdroj": "https://www.whirlpool.cz/w/zavesny-odsavac-par-whirlpool-whvp-62f-lt-w/859991639540"
+   }
+  ]
+ },
+ {
   "subor": "drawings/nba5p531ab-2.webp",
   "druh": "vykres",
   "stav": "prevzate",

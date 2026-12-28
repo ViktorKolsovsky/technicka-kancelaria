@@ -96,3 +96,8 @@ _k = _I.new("L", (400, 300), 255); _D.Draw(_k).rectangle((50, 50, 350, 250), out
 assert mora.je_kresba(_png(_k)) and not mora.je_kresba(_png(_I.new("L", (400, 300), 225))), "Mora: kresba áno, sivá fotka nie"
 _p = _I.new("L", (400, 300), 255); _D.Draw(_p).rectangle((20, 140, 380, 160), fill=60)
 assert not mora.je_kresba(_png(_p)), "Mora: bočná fotka varnej dosky (tenký pás) nie je výkres"
+
+import whirlpool
+_wx = '<loc>https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-akr-749-1-nb/859991551250</loc><loc>https://www.whirlpool.cz/w/vestavna-vinoteka-whirlpool-whw60d2b/859991711960</loc>'
+assert whirlpool.adresa("AKR749/1NB", _wx).endswith("/859991551250") and whirlpool.adresa("AKR749/1", _wx) is None, "Whirlpool: len presný model"
+assert whirlpool.je_kresba(_k) and not whirlpool.je_kresba(_p), "Whirlpool: kresba áno, tenký pás nie"

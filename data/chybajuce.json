@@ -1138,13 +1138,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "WHIRLPOOL",
-  "model": "WHVP 62F LT W",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "BEKO",
   "model": "HCF 61620 X / HCF 91620 X / HCG 61620 X / HCG 91620 X / HCG 61320 X / HCG 71320 X",
   "ine": [],
@@ -1246,7 +1239,16 @@
   "znacka": "WHIRLPOOL",
   "model": "AKR 650/1 IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKR650/1IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2059,20 +2061,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "WHIRLPOOL",
-  "model": "AKR 749/1 NB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "WHIRLPOOL",
-  "model": "AKR 62F LT K",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPK3560ss",
   "ine": [],
@@ -2255,16 +2243,18 @@
  {
   "kategoria": "digestore",
   "znacka": "WHIRLPOOL",
-  "model": "WCT3 63F LTK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "WHIRLPOOL",
   "model": "AKR 520 WH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKR520WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -3964,21 +3954,48 @@
   "znacka": "Whirlpool",
   "model": "ART 65031",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART65031",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Whirlpool",
   "model": "ART 66102",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART66102",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Whirlpool",
   "model": "ART 66112",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART66112",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4375,7 +4392,16 @@
   "znacka": "Whirlpool",
   "model": "ART 9811 SF2",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART9811SF2",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -7305,7 +7331,16 @@
   "znacka": "Whirlpool",
   "model": "AKT8090NE",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/varna-deska-whirlpool-akt-8090-ne/869990964280"
+    ],
+    "dotaz": "AKT8090NE",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -8655,13 +8690,6 @@
   "kategoria": "varne-desky",
   "znacka": "Beko",
   "model": "HII85780UFT",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Whirlpool",
-  "model": "WB S4360 CPNE",
   "ine": [],
   "hladane": []
  },
@@ -10467,77 +10495,176 @@
   "znacka": "Whirlpool",
   "model": "AKZ 6270 IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ6270IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZ9 6220 WH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96220WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZ9 6230 WH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96230WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZ9 6270 IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96270IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZ9 6290 NB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96290NB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZ9 9480 NB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ99480NB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZM 8420 IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZM8420IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZM 8480 IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZM8480IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "AKZM 8480 NB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZM8480NB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "OAKZ9 7961 SP NB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "OAKZ97961SPNB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
   "model": "W11I OM1 4MS2 H",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "W11IOM14MS2H",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -12721,35 +12848,80 @@
   "znacka": "Whirlpool",
   "model": "AMW 423/IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AMW423/IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Whirlpool",
   "model": "AMW 730 IX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AMW730IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Whirlpool",
   "model": "AMW 730 WH",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AMW730WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Whirlpool",
   "model": "W11I MW161",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "W11IMW161",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Whirlpool",
   "model": "WMW47HMB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WMW47HMB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -13691,7 +13863,16 @@
   "znacka": "Whirlpool",
   "model": "WIC 3C23 PFE",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WIC3C23PFE",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -13964,7 +14145,16 @@
   "znacka": "Whirlpool",
   "model": "WIO 3T133 PE 6.5",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WIO3T133PE6.5",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -15382,28 +15572,64 @@
   "znacka": "Whirlpool",
   "model": "BI WMWG 81485E EU",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/whirlpool-vestavna-pracka-s-prednim-plnenim-vestavna-pracka-whirlpool-8-0-kg.-bi-wmwg-81485e-eu/869991664650"
+    ],
+    "dotaz": "BIWMWG81485EEU",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Whirlpool",
   "model": "BI WMWG 71483E EU N",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/whirlpool-vestavna-pracka-s-prednim-plnenim-vestavna-pracka-whirlpool-7-0-kg.-bi-wmwg-71483e-eu-n/869991620860"
+    ],
+    "dotaz": "BIWMWG71483EEUN",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Whirlpool",
   "model": "BI WDWG 861485 EU",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/whirlpool-pracka-se-susickou-8-6-kg-s-prednim-plnenim-vestavne-technologie-6.-smysl-bila-bi-wdwg-861485-eu/869991664240"
+    ],
+    "dotaz": "BIWDWG861485EU",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
   "znacka": "Whirlpool",
   "model": "BI WDWG 751482 EU N",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/integrovana-pracka-se-susickou-whirlpool-7-0-kg.-bi-wdwg-751482-eu-n/869991620880"
+    ],
+    "dotaz": "BIWDWG751482EUN",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -16380,20 +16606,47 @@
   "znacka": "Whirlpool",
   "model": "WHW60D2B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/vestavna-vinoteka-whirlpool-whw60d2b/859991711960"
+    ],
+    "dotaz": "WHW60D2B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Whirlpool",
   "model": "WHWBU30S2HB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WHWBU30S2HB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
   "znacka": "Whirlpool",
   "model": "WHWBU60D2B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WHWBU60D2B",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  }
 ]

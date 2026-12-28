@@ -32,8 +32,9 @@ import elica  # noqa: E402
 import liebherr  # noqa: E402
 import lg  # noqa: E402
 import mora  # noqa: E402
+import whirlpool  # noqa: E402
 
-VYROBCOVIA = {z: m for m in (bsh, electrolux, hgr, smeg, teka, elica, liebherr, lg, mora) for z in m.ZNACKY}
+VYROBCOVIA = {z: m for m in (bsh, electrolux, hgr, smeg, teka, elica, liebherr, lg, mora, whirlpool) for z in m.ZNACKY}
 DNES = datetime.date.today().isoformat()
 
 
