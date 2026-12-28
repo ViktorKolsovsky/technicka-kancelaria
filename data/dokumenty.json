@@ -35428,6 +35428,74 @@
   ]
  },
  {
+  "subor": "drawings/najdene/faber-fch-64-bk-kl-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-induction-fch-64-bk-kl",
+  "pridane": "2026-12-28",
+  "sha256": "983f91756337279e31d586e284bbc0183ed8f627796d0eee08b810e274e88d6c",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH 64 BK KL",
+    "poradie": 1,
+    "zdroj": "https://www.faberspa.com/en/products/hob-induction-fch-64-bk-kl"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-fch-64-bk-kl-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-induction-fch-64-bk-kl",
+  "pridane": "2026-12-28",
+  "sha256": "34c334353186eed16d1a0474322966719fa4cd65296ed267964eb551c6c12fb4",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH 64 BK KL",
+    "poradie": 2,
+    "zdroj": "https://www.faberspa.com/en/products/hob-induction-fch-64-bk-kl"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-fch-64-bk-kl-3.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-induction-fch-64-bk-kl",
+  "pridane": "2026-12-28",
+  "sha256": "33275d4ceac75878646d51c85409a798b7510321cfab2df870a49020bb45979b",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "FCH 64 BK KL",
+    "poradie": 3,
+    "zdroj": "https://www.faberspa.com/en/products/hob-induction-fch-64-bk-kl"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-in-nova-smart-x-a90-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hood-in-nova-smart-x-a90",
+  "pridane": "2026-12-28",
+  "sha256": "710a5c54e0a4eeb333c600f8439e2305777887c5fe765fec5bf176a68f25de5e",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "FABER",
+    "model": "IN-NOVA SMART X A90",
+    "poradie": 1,
+    "zdroj": "https://www.faberspa.com/en/products/hood-in-nova-smart-x-a90"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-h38dmwid26nb-1.webp",
   "druh": "vykres",
   "stav": "overene",

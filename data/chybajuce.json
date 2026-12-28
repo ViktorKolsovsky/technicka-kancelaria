@@ -1118,7 +1118,16 @@
   "znacka": "FABER",
   "model": "2740 PB SRM X A60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products/hood-2740-pb-srm-x-a60"
+    ],
+    "dotaz": "2740PBSRMXA60",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1197,21 +1206,48 @@
   "znacka": "FABER",
   "model": "INKA SMART HC X A52",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products/hood-inka-smart-hc-x-a52"
+    ],
+    "dotaz": "INKASMARTHCXA52",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "FABER",
   "model": "INKA PLUS HIP",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "INKAPLUSHIP",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "FABER",
   "model": "INKA LUX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "INKALUX",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1724,14 +1760,32 @@
   "znacka": "FABER",
   "model": "741 PB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "741PB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "FABER",
   "model": "CYLINDRA ISOLA",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "CYLINDRAISOLA",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1902,16 +1956,18 @@
  {
   "kategoria": "digestore",
   "znacka": "FABER",
-  "model": "IN-NOVA SMART X A90",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "FABER",
   "model": "STILO",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "STILO",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -2416,14 +2472,32 @@
   "znacka": "FABER",
   "model": "FLEXA HIP NG BK A50",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "FLEXAHIPNGBKA50",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "FABER",
   "model": "FLEXA HIP NG W A60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "FLEXAHIPNGWA60",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -3154,79 +3228,162 @@
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
-  "model": "FCH 64 BK KL",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Faber",
   "model": "FCH 84 KL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "FCH84KL",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "FCH 95 BK KL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products/hob-induction-fch-95-bk-kl"
+    ],
+    "dotaz": "FCH95BKKL",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "FCH SLIM 94 BK KL",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products/hob-induction-fch-slim-94-bk-kl"
+    ],
+    "dotaz": "FCHSLIM94BKKL",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEO",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO BOLD A83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEOBOLDA83",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO BOLD F83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEOBOLDF83",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO LINEAR F83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEOLINEARF83",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO SLIM F60",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEOSLIMF60",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO STRIPES A83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEOSTRIPESA83",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "Faber",
   "model": "GALILEO STRIPES F83",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEOSTRIPESF83",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",

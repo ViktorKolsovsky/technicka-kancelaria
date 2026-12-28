@@ -101,3 +101,9 @@ import whirlpool
 _wx = '<loc>https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-akr-749-1-nb/859991551250</loc><loc>https://www.whirlpool.cz/w/vestavna-vinoteka-whirlpool-whw60d2b/859991711960</loc>'
 assert whirlpool.adresa("AKR749/1NB", _wx).endswith("/859991551250") and whirlpool.adresa("AKR749/1", _wx) is None, "Whirlpool: len presný model"
 assert whirlpool.je_kresba(_k) and not whirlpool.je_kresba(_p), "Whirlpool: kresba áno, tenký pás nie"
+
+import faber
+_fp = [{"title": "HOOD IN-NOVA SMART X A90 (P31)", "images": []}, {"title": "HOOD IN-NOVA SMART X A90", "images": [{"src": "https://cdn.shopify.com/f/PP001_1.jpg"}, {"src": "https://cdn.shopify.com/f/TE001_1.jpg?v=2"}]},
+       {"title": "HOB EXTRACTOR GALILEO BOLD A830", "images": []}]
+assert faber.produkt("IN-NOVASMARTXA90", _fp) is _fp[1] and faber.produkt("GALILEOBOLDA83", _fp) is None, "Faber: len presný názov"
+assert faber.vykresy(_fp[1]) == ["https://cdn.shopify.com/f/TE001_1.jpg?v=2"], "Faber: len technický nákres TE"
