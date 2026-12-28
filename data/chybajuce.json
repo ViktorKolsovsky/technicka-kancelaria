@@ -15926,65 +15926,19 @@
  {
   "kategoria": "vinoteky",
   "znacka": "Liebherr",
-  "model": "EWPi 9470",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "EWPi 9471",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
   "model": "UWTES 1672",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "UWgb 3631",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "UWpri 3661",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "UWpri 3761",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "UWpri 3762",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "WKEes 553",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Liebherr",
-  "model": "WKEgb 582",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.liebherr.com/sitemap-cs-cz.xml",
+     "https://www.liebherr.com/sitemap-de-de.xml"
+    ],
+    "dotaz": "UWTES1672",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",

@@ -67,3 +67,12 @@ assert not electrolux.je_strana_vykresov(16, udaje), "strana technických údajo
 import smeg
 assert smeg.najdi("Smeg", "KBT700XE", lambda u: b"<html>")[0] is None, "bez PDF listu sa nič neuloží"
 print("testy v poriadku")
+
+import liebherr
+_sm = '<loc>https://www.liebherr.com/cs-cz/p/uwpri-3672-3066560</loc><loc>https://www.liebherr.com/cs-cz/p/uwpri-3661-3066552</loc>'
+assert liebherr.adresa("UWpri3661", [_sm]).endswith("uwpri-3661-3066552"), "číslo stránky na konci adresy nie je súčasť modelu"
+assert liebherr.adresa("UWpri366", [_sm]) is None, "podobné označenie nie je ten istý model"
+_h = '{"assetType":"product_image","url":"https://assets-cdn.liebherr.com/versions/aa/web/"},{"assetType":"dimensional_drawing","metaInfos":[{"key":"t"}],"url":"https://assets-cdn.liebherr.com/versions/8a69-b/web/"}'
+assert liebherr.vykresy(_h) == ["https://assets-cdn.liebherr.com/versions/8a69-b/"], "berie sa len rozmerový výkres"
+assert liebherr.vykresy('{"assetType":"dimensional_drawing","x":1},{"assetType":"product_image","url":"https://assets-cdn.liebherr.com/versions/cc/web/"}') == [], "fotka iného súboru sa nepriradí výkresu"
+assert liebherr.najdi("Liebherr", "EWPi9470", lambda u: b'<loc>https://www.liebherr.com/cs-cz/p/ewpi-9470-1</loc>' if "sitemap" in u else b'<title data-next-head="">EWPi 9470 Vino</title>' + _h.encode() if u.endswith("-1") else b"IMG")[2] == [b"IMG"], "názov stránky s atribútmi sa prečíta"

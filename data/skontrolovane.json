@@ -7230,5 +7230,41 @@
  "Elica NIKOLATESLAPRIME": {
   "kedy": "2026-12-18",
   "zdroj": null
+ },
+ "Liebherr EWPi9470": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/ewpi-9470-3066552"
+ },
+ "Liebherr EWPi9471": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/ewpi-9471-3066552"
+ },
+ "Liebherr UWTES1672": {
+  "kedy": "2026-12-28",
+  "zdroj": null
+ },
+ "Liebherr UWgb3631": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwgb-3631-3066552"
+ },
+ "Liebherr UWpri3661": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3661-3066552"
+ },
+ "Liebherr UWpri3761": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3761-3066552"
+ },
+ "Liebherr UWpri3762": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3762-3066560"
+ },
+ "Liebherr WKEes553": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/wkees-553-3066552"
+ },
+ "Liebherr WKEgb582": {
+  "kedy": "2026-12-28",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/wkegb-582-3066552"
  }
 }

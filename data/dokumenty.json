@@ -36228,6 +36228,122 @@
   ]
  },
  {
+  "subor": "drawings/najdene/liebherr-ewpi-9470-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/ewpi-9470-3066552",
+  "pridane": "2026-12-28",
+  "sha256": "3e2bc55d152b0c0fbe5caa74b607681859c1c558b3294708ae111cd9387113f6",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "EWPi 9470",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/ewpi-9470-3066552"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "EWPi 9471",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/ewpi-9471-3066552"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/liebherr-uwgb-3631-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwgb-3631-3066552",
+  "pridane": "2026-12-28",
+  "sha256": "2a628b530d6da82f080fb7986690e1426f9fc5a4af825d26869c92868e58180b",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "UWgb 3631",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/uwgb-3631-3066552"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/liebherr-uwpri-3661-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3661-3066552",
+  "pridane": "2026-12-28",
+  "sha256": "e43e54b84cb3ff40fd4585ed7a314b2cb643ea199118be108c12384142fcf0e4",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "UWpri 3661",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3661-3066552"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/liebherr-uwpri-3761-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3761-3066552",
+  "pridane": "2026-12-28",
+  "sha256": "1a4f93766a46ec69e5b7eb6339257e3d31c8009b823e72e8177da2e348615e8f",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "UWpri 3761",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3761-3066552"
+   },
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "UWpri 3762",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/uwpri-3762-3066560"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/liebherr-wkees-553-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/wkees-553-3066552",
+  "pridane": "2026-12-28",
+  "sha256": "34fdca447e68eabf47ba6f9a2f13a3442cece2a0402f6457fdd8033f0ca3f3d4",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "WKEes 553",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/wkees-553-3066552"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/liebherr-wkegb-582-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.liebherr.com/cs-cz/p/wkegb-582-3066552",
+  "pridane": "2026-12-28",
+  "sha256": "e8ca23ea6592df39092cf22f2867497a7ab1f7bdafa688730c253c9636603794",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Liebherr",
+    "model": "WKEgb 582",
+    "poradie": 1,
+    "zdroj": "https://www.liebherr.com/cs-cz/p/wkegb-582-3066552"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/neff-d64bhm1n0b-1.webp",
   "druh": "vykres",
   "stav": "overene",
