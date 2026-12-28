@@ -8,6 +8,9 @@ CITA_UDAJE = False  # berieme len výkres, rozmery v databáze nemeníme
 NENAJDENE = "model nie je v katalógu výrobcu"
 PREDPONY = r"^(HOOD|HOB EXTRACTOR|HOB INDUCTION|HOB)\s+"
 _katalog = []
+# Rovnaký model, u nás skrátený názov (potvrdil používateľ 28.12.2026). Iné podobné názvy sa nespájajú.
+ALIASY = {"GALILEOBOLDA83": "GALILEOBOLDA830", "GALILEOBOLDF83": "GALILEOBOLDF830", "GALILEOLINEARF83": "GALILEOLINEARF830",
+          "GALILEOSLIMF60": "GALILEOSLIMF600", "GALILEOSTRIPESA83": "GALILEOSTRIPESA830", "GALILEOSTRIPESF83": "GALILEOSTRIPESF830"}
 
 
 def norm(s):
@@ -37,6 +40,7 @@ def katalog(stiahni):
 
 def produkt(model, produkty):
     """Produkt, ktorého názov bez druhu (HOOD, HOB …) je presne tento model."""
+    model = ALIASY.get(norm(model).upper(), model)
     return next((p for p in produkty if norm(re.sub(PREDPONY, "", p["title"].strip())) == norm(model)), None)
 
 

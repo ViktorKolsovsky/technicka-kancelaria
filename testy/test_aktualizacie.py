@@ -105,5 +105,6 @@ assert whirlpool.je_kresba(_k) and not whirlpool.je_kresba(_p), "Whirlpool: kres
 import faber
 _fp = [{"title": "HOOD IN-NOVA SMART X A90 (P31)", "images": []}, {"title": "HOOD IN-NOVA SMART X A90", "images": [{"src": "https://cdn.shopify.com/f/PP001_1.jpg"}, {"src": "https://cdn.shopify.com/f/TE001_1.jpg?v=2"}]},
        {"title": "HOB EXTRACTOR GALILEO BOLD A830", "images": []}]
-assert faber.produkt("IN-NOVASMARTXA90", _fp) is _fp[1] and faber.produkt("GALILEOBOLDA83", _fp) is None, "Faber: len presný názov"
+assert faber.produkt("IN-NOVASMARTXA90", _fp) is _fp[1] and faber.produkt("GALILEOBOLDA8300", _fp) is None, "Faber: len presný názov"
 assert faber.vykresy(_fp[1]) == ["https://cdn.shopify.com/f/TE001_1.jpg?v=2"], "Faber: len technický nákres TE"
+assert faber.produkt("GALILEOBOLDA83", _fp) is _fp[2] and faber.produkt("GALILEOBOLDA8", _fp) is None, "Faber: potvrdený alias A83 = A830, nič iné"

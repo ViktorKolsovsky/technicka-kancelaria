@@ -35479,6 +35479,183 @@
   ]
  },
  {
+  "subor": "drawings/najdene/faber-galileo-bold-a83-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-bold-a830",
+  "pridane": "2026-12-28",
+  "sha256": "8a5c69523c79943684d202f4ad3e377025edfd61164a05aa93a4d6e79c6e9fa0",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO BOLD A83",
+    "poradie": 1,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-bold-a830"
+   },
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO BOLD F83",
+    "poradie": 1,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-bold-f830"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-bold-f83-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-bold-f830",
+  "pridane": "2026-12-28",
+  "sha256": "ac7361ffe4edcb82ab33fc30611c9212d3057cf398abf506b53a7664bdfc2c98",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO BOLD F83",
+    "poradie": 2,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-bold-f830"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-slim-f60-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600",
+  "pridane": "2026-12-28",
+  "sha256": "00781c0414bc3af88cf48a65338cb3acd2ea48ce2bf2a937b72aa0a35d806d3e",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO SLIM F60",
+    "poradie": 1,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-slim-f60-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600",
+  "pridane": "2026-12-28",
+  "sha256": "1a7e8979a75e3962f5efec4b23ed120560a203bbaaed612b0991ef12254ff079",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO SLIM F60",
+    "poradie": 2,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-slim-f60-3.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600",
+  "pridane": "2026-12-28",
+  "sha256": "bb3893ce1a4c35aac9472671bc4bab664b976e4a46e5ae0b8821858acdb59b74",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO SLIM F60",
+    "poradie": 3,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-slim-f60-4.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600",
+  "pridane": "2026-12-28",
+  "sha256": "8b2f1fac20e5d300cb03459dfec8cba8829c1a980230428b45d40728c8ae9e6e",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO SLIM F60",
+    "poradie": 4,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-slim-f600"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-stripes-a83-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830",
+  "pridane": "2026-12-28",
+  "sha256": "55a130a9f0af486563a2adabe3cbe13d51cbbb9b6313cadcc4526307014f0cf4",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO STRIPES A83",
+    "poradie": 1,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-stripes-a83-2.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830",
+  "pridane": "2026-12-28",
+  "sha256": "6eb05efe2c5406f29b46b98eca3e865b83e82de04e45645ae34666cd60f62baf",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO STRIPES A83",
+    "poradie": 2,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-stripes-a83-3.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830",
+  "pridane": "2026-12-28",
+  "sha256": "cdd4a53a8b6f570ce263869785429eedd5246a4d39af4549a69b851336c60fed",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO STRIPES A83",
+    "poradie": 3,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/faber-galileo-stripes-a83-4.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830",
+  "pridane": "2026-12-28",
+  "sha256": "e9f4d193df710a615e80a99870dfa390943d1c061aff254ba55c87d080e9507f",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Faber",
+    "model": "GALILEO STRIPES A83",
+    "poradie": 4,
+    "zdroj": "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-a830"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/faber-in-nova-smart-x-a90-1.webp",
   "druh": "vykres",
   "stav": "overene",
