@@ -83,3 +83,16 @@ assert lg.adresa("GBV5240CSW", _lx).endswith("/gbv5240csw/") and lg.adresa("GBV5
 _lh = '/content/dam/channel/wcms/cz/images/spec/4e98f8de_gtfn256ser_Dimension_D.jpg /content/dam/channel/wcms/cz/images/spec/b5_gtfn256ser_Dimension_M.jpg /content/dam/channel/wcms/cz/images/spec/aa_gtfn256set_Dimension_D.jpg'
 assert lg.vykresy(_lh, "GTFN256SER") == ["/content/dam/channel/wcms/cz/images/spec/4e98f8de_gtfn256ser_Dimension_D.jpg"], "LG: obrázok iného modelu sa nepriradí"
 assert lg.vykresy("/content/dam/channel/wcms/cz/images/spec/GBBS312CSW-dimenion-d.jpg /content/dam/channel/wcms/cz/images/spec/GBBS312CSW-dimension-m.jpg /content/dam/channel/wcms/cz/images/spec/GBBS312CSWX-d.jpg", "GBBS312CSW") == ["/content/dam/channel/wcms/cz/images/spec/GBBS312CSW-dimenion-d.jpg"], "LG: iný názov súboru, bez mobilnej verzie a bez podobného modelu"
+
+import mora
+_mx = '<loc>https://www.mora.cz/varna-deska-vdis-642-ffw/</loc><loc>https://www.mora.cz/varna-deska-vdis-642-ff/</loc><loc>https://www.mora.cz/vcn-1821/</loc>'
+assert mora.adresa("VDIS642FF", _mx).endswith("vdis-642-ff/") and mora.adresa("VC1821", _mx) is None, "Mora: len presný model"
+assert mora.galeria('src="/data/foto/vdis-658-ff/b_bi-6b-2020.webp?t=1" src="/data/foto/vdis-658-ff/m_x.webp" src="/data/foto/vdis-658-ff/b_bi-6b-2020.webp"') == ["/data/foto/vdis-658-ff/b_bi-6b-2020.webp"], "Mora: len veľké obrázky galérie"
+import io as _io
+from PIL import Image as _I, ImageDraw as _D
+def _png(im):
+    b = _io.BytesIO(); im.save(b, "PNG"); return b.getvalue()
+_k = _I.new("L", (400, 300), 255); _D.Draw(_k).rectangle((50, 50, 350, 250), outline=0, width=3)
+assert mora.je_kresba(_png(_k)) and not mora.je_kresba(_png(_I.new("L", (400, 300), 225))), "Mora: kresba áno, sivá fotka nie"
+_p = _I.new("L", (400, 300), 255); _D.Draw(_p).rectangle((20, 140, 380, 160), fill=60)
+assert not mora.je_kresba(_png(_p)), "Mora: bočná fotka varnej dosky (tenký pás) nie je výkres"

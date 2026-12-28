@@ -927,28 +927,64 @@
   "znacka": "MORA",
   "model": "5720",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "5720",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "MORA",
   "model": "5721",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "5721",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "MORA",
   "model": "OK 613 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "OK613X",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
   "znacka": "MORA",
   "model": "OT 631 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/ot-631-x/"
+    ],
+    "dotaz": "OT631X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1912,13 +1948,6 @@
   "kategoria": "digestore",
   "znacka": "AMICA",
   "model": "SP 62 AB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "MORA",
-  "model": "OK 648 G",
   "ine": [],
   "hladane": []
  },
@@ -3904,20 +3933,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "Mora",
-  "model": "VC 1811",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Mora",
-  "model": "VCN 1821",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "Siguro",
   "model": "A160B Bulk",
   "ine": [],
@@ -4218,49 +4233,96 @@
   "znacka": "Mora",
   "model": "VC 122",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-chladnicka-vc-122/"
+    ],
+    "dotaz": "VC122",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Mora",
   "model": "VC 181",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-chladnicka-vc-181/"
+    ],
+    "dotaz": "VC181",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Mora",
   "model": "VC 182",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vc-182/"
+    ],
+    "dotaz": "VC182",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Mora",
   "model": "VC 1820",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Mora",
-  "model": "VC 1821",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VC1820",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Mora",
   "model": "VC 1822",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VC1822",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Mora",
   "model": "VCN 1832",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VCN1832",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4957,26 +5019,8 @@
  {
   "kategoria": "lednice",
   "znacka": "Gorenje",
-  "model": "NRKI517D61WF",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Gorenje",
   "model": "NRKI517E61WF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Gorenje",
-  "model": "RKI517D61",
-  "ine": [
-   "neurcene"
-  ],
   "hladane": []
  },
  {
@@ -5068,7 +5112,16 @@
   "znacka": "Mora",
   "model": "VCMDC 3244",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VCMDC3244",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -5639,15 +5692,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Hisense",
-  "model": "RF749N4SWSE",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -7087,84 +7131,128 @@
   "znacka": "Mora",
   "model": "VDI 61 FF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDI 643 C",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDI61FF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIS 658 FF",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vdis-658-ff/"
+    ],
+    "dotaz": "VDIS658FF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIT 65D X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIT65DX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIT 67E X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIT67EX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDP 645 GB3",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/varna-deska-vdp-645-gb3/"
+    ],
+    "dotaz": "VDP645GB3",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDP 645 GW7",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDP645GW7",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDSK 331 FF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDSK 651 C",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDSS 654 FF",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vdsk-331-ff/"
+    ],
+    "dotaz": "VDSK331FF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDST 331 FF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDST 651 FF",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vdst-331-ff/"
+    ],
+    "dotaz": "VDST331FF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -7666,16 +7754,18 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
-  "model": "VDI 643 X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
   "model": "VDIT 332 FF",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIT332FF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -8570,15 +8660,6 @@
  },
  {
   "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDIS 67H FF",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
   "znacka": "Whirlpool",
   "model": "WB S4360 CPNE",
   "ine": [],
@@ -8610,15 +8691,6 @@
   "znacka": "Concept",
   "model": "PDV7460ss",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Concept",
-  "model": "IDV1260",
-  "ine": [
-   "neurcene"
-  ],
   "hladane": []
  },
  {
@@ -8724,77 +8796,96 @@
   "znacka": "Mora",
   "model": "VDIMS 67H C",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIMS67HC",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIMS 65G C",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIMS65GC",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIMS 78H C",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIMS78HC",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIS 677 FF",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIS677FF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDIS 655 FF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDIS 65G X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDIS 67H C",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDIS 67H X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDIT 65D CW",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIS655FF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Mora",
   "model": "VDST 332 FF",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Mora",
-  "model": "VDP 645 GB9",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vdst-332-ff/"
+    ],
+    "dotaz": "VDST332FF",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -8955,24 +9046,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Whirlpool",
-  "model": "WL S2760 BF/S",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
-  "model": "LIR60433",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
  },
  {
   "kategoria": "trouby",
@@ -9240,13 +9313,6 @@
   "kategoria": "trouby",
   "znacka": "Gorenje",
   "model": "BO7530CLI",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VTPS 545 BX",
   "ine": [],
   "hladane": []
  },
@@ -10032,154 +10098,208 @@
   "znacka": "Mora",
   "model": "VT 312 AX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VT 332 CX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VT 342 AX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VT 344 BX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vt-312-ax/"
+    ],
+    "dotaz": "VT312AX",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VT 522 CX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VT 526 MX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vt-522-cx/"
+    ],
+    "dotaz": "VT522CX",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VT 538 BX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-trouba-vt-538-bx/"
+    ],
+    "dotaz": "VT538BX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VT 548 AX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VT548AX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VT 548 BX",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VT 548 MX",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-trouba-vt-548-bx/"
+    ],
+    "dotaz": "VT548BX",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTCS 556 BXB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VTCS 777 BX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VTCS 785 DB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTCS556BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTCS 786 DXB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTCS786DXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTPS 555 BXB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VTPS786DB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTPS555BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTS 545 BW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS545BW",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTS 545 DX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS545DX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTS 556 DB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS556DB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTS 785 BXB",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VTS 785 DXB",
-  "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS785BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTS 786 BXB",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS786BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -11094,14 +11214,32 @@
   "znacka": "Mora",
   "model": "VTS 543 BW",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS543BW",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
   "znacka": "Mora",
   "model": "VTS 545 BX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS545BX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -11381,15 +11519,6 @@
   "znacka": "Dieter Knoll",
   "model": "DKP39904XK",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Mora",
-  "model": "VT 354 DXB",
-  "ine": [
-   "neurcene"
-  ],
   "hladane": []
  },
  {
@@ -12518,7 +12647,16 @@
   "znacka": "Mora",
   "model": "VMT 452 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-mikrovlnna-trouba-vmt-452-x/"
+    ],
+    "dotaz": "VMT452X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -12775,14 +12913,32 @@
   "znacka": "Mora",
   "model": "VMT 325 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VMT325X",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Mora",
   "model": "VMT 445 W",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VMT445W",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -12873,14 +13029,32 @@
   "znacka": "Mora",
   "model": "VMT 445 B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VMT445B",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
   "znacka": "Mora",
   "model": "VMT 745 B",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VMT745B",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -13466,7 +13640,16 @@
   "ine": [
    "pripojenie"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM647C6",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -13540,15 +13723,6 @@
  },
  {
   "kategoria": "mycky",
-  "znacka": "Gorenje",
-  "model": "GVB67365",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
   "znacka": "Guzzanti",
   "model": "GZ 8704",
   "ine": [],
@@ -13559,63 +13733,144 @@
   "znacka": "Mora",
   "model": "IM 632",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/mycky-im-632/"
+    ],
+    "dotaz": "IM632",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IM 6475",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM6475",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IM 651",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/mycky-im-651/"
+    ],
+    "dotaz": "IM651",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IM 6687",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM6687",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IM 690",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/mycky-im-690/"
+    ],
+    "dotaz": "IM690",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IMB 6686",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IMB6686",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "VM 540 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/mycky-vm-540-x/"
+    ],
+    "dotaz": "VM540X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "VM 632 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vm-632-x/"
+    ],
+    "dotaz": "VM632X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "VM 6465 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VM6465X",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -13737,21 +13992,48 @@
   "znacka": "Mora",
   "model": "IM 641",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/im-641/"
+    ],
+    "dotaz": "IM641",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "VM 532 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vm-532-x/"
+    ],
+    "dotaz": "VM532X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "VM 631 X",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vm-631-x/"
+    ],
+    "dotaz": "VM631X",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -14605,15 +14887,6 @@
  {
   "kategoria": "mycky",
   "znacka": "Gorenje",
-  "model": "GV583B10AD",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Gorenje",
   "model": "GI673A91X",
   "ine": [],
   "hladane": []
@@ -14882,28 +15155,64 @@
   "znacka": "Mora",
   "model": "IMB 6675",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IMB6675",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IM 6463",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM6463",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "VM 6475 CX",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VM6475CX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
   "znacka": "Mora",
   "model": "IM 565",
   "ine": [],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM565",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",

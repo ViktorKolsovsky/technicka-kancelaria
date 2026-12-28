@@ -6518,8 +6518,8 @@
  },
  {
   "subor": "drawings/gv583b10ad.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "14cfa94fa39245e1c280800cd75361fff77e48f76af5d7d200520cd5fd2c1f4e",
@@ -6699,8 +6699,8 @@
  },
  {
   "subor": "drawings/gvb67365.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "8bd59c83c304624217c3fb6fa45fab2fde3e1a8f08b6c50b85aee4f7d8c85cc4",
@@ -9415,8 +9415,8 @@
  },
  {
   "subor": "drawings/idv1260.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "a957c4b3da262e6c52cf710c5f28c1461b2fbf79019ca17d47bf15078de6f850",
@@ -11406,8 +11406,8 @@
  },
  {
   "subor": "drawings/lir60433.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "8016c7dfcf521d6159840ae9d53bda3ab81a5b801672487ca388b672ff506ef2",
@@ -36599,6 +36599,294 @@
   ]
  },
  {
+  "subor": "drawings/najdene/mora-ok-648-g-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/odsavac-par-ok-648-g/",
+  "pridane": "2026-12-28",
+  "sha256": "f078e37ffd606f12ac94a5df2a65d7040075cb4240591a32d3d9599f1209d420",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "MORA",
+    "model": "OK 648 G",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/odsavac-par-ok-648-g/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vc-1811-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vc-1811/",
+  "pridane": "2026-12-28",
+  "sha256": "25a6a211712716d19b2199d7d57dffbcf3befa512a1ac76d2036a4d814dc486d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Mora",
+    "model": "VC 1811",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vc-1811/"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Mora",
+    "model": "VCN 1821",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vcn-1821/"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Mora",
+    "model": "VC 1821",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vc-1821/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdi-643-c-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/varna-deska-vdi-643-c/",
+  "pridane": "2026-12-28",
+  "sha256": "a352487a7e12291a28dc4afc16d4c54735dd5e8acf0506958d993550573c8ac0",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDI 643 C",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/varna-deska-vdi-643-c/"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDI 643 X",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/varna-deska-vdi-643-x/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdis-65g-x-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/indukcni-vestavna-sklokeramicka-deska-vdis-65g-x/",
+  "pridane": "2026-12-28",
+  "sha256": "df07ebdfa424ef874ad0578d1d85b2ab62a1fa7d20bb10564a248fa0ec654277",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIS 65G X",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/indukcni-vestavna-sklokeramicka-deska-vdis-65g-x/"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIS 67H C",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/indukcni-vestavna-sklokeramicka-deska-vdis-67h-c/"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIS 67H X",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/indukcni-vestavna-sklokeramicka-deska-vdis-67h-x/"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDIT 65D CW",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/indukcni-vestavna-sklokeramicka-deska-vdit-65d-cw/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdp-645-gb9-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/plynova-vestavna-deska-vdp-645-gb9/",
+  "pridane": "2026-12-28",
+  "sha256": "ddf16ba4056ebe0e7e696c9ffca6161e84def5dfad4c245e9391c488f5490f31",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDP 645 GB9",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/plynova-vestavna-deska-vdp-645-gb9/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdsk-651-c-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vdsk-651-c/",
+  "pridane": "2026-12-28",
+  "sha256": "c8942486f56f196bd8729d7d914595ce15b0419797fcfa61e4db824e7f09fffe",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDSK 651 C",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vdsk-651-c/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vdss-654-ff-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vdss-654-ff/",
+  "pridane": "2026-12-28",
+  "sha256": "34f1ce6a7dd3f605ebf81d46e76e547d06f000e183b6ce938c4d55ba03b63976",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDSS 654 FF",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vdss-654-ff/"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Mora",
+    "model": "VDST 651 FF",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vdst-651-ff/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vt-332-cx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vt-332-cx/",
+  "pridane": "2026-12-28",
+  "sha256": "cb11a5337e802b1b5c69e32a9e187205898567aaca0211cf4625ed670a79af89",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VT 332 CX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vt-332-cx/"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VT 342 AX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vt-342-ax/"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VT 344 BX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vt-344-bx/"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTCS 777 BX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vtcs-777-bx/"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTS 785 DXB",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/elektricka-trouba-samostatna-s-funkci-pary-vts-785-dxb-vts-785-dxb/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vt-526-mx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vestavna-trouba-vt-526-mx/",
+  "pridane": "2026-12-28",
+  "sha256": "7f4bd95b9ec02b9e3e8620dbe06adfb552a548f53846fd456de9fe33fa4be4ef",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VT 526 MX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vestavna-trouba-vt-526-mx/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vt-548-mx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vestavna-trouba-vt-548-mx/",
+  "pridane": "2026-12-28",
+  "sha256": "107a6e9116ceca9be2934ead5e82c19a54d207c317975c9eb0dd8e3c103bd618",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VT 548 MX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vestavna-trouba-vt-548-mx/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vtcs-785-db-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/vtcs-785-db/",
+  "pridane": "2026-12-28",
+  "sha256": "c9b6f3d5751a1ccaa6d629e2764256e1bc93be1395cd2e5bf17f874e61abab7f",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTCS 785 DB",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/vtcs-785-db/"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTPS786DB",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/elektricka-trouba-samostatna-s-funkci-pary-vtps-786-db/"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/mora-vtps-545-bx-1.webp",
+  "druh": "vykres",
+  "stav": "overene",
+  "zdroj": "https://www.mora.cz/elektricka-pyrolyticka-trouba-samostatna-s-funkci-pary-vtps-545-bx/",
+  "pridane": "2026-12-28",
+  "sha256": "3e19d3354b5ff5939e7949da25c08a1b28d835a0f67be892e2dcc5c73099cf08",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Mora",
+    "model": "VTPS 545 BX",
+    "poradie": 1,
+    "zdroj": "https://www.mora.cz/elektricka-pyrolyticka-trouba-samostatna-s-funkci-pary-vtps-545-bx/"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/neff-d64bhm1n0b-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -42591,8 +42879,8 @@
  },
  {
   "subor": "drawings/nrki517d61wf.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "384652e7c9e3e11c5da40f62ae416a4117910f348566b06debef7d93fc9dd784",
@@ -45984,8 +46272,8 @@
  },
  {
   "subor": "drawings/rf749n4swse-2.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "f36fa4b2307b91d4f0d0f82bd9186021b20f223c9e83249f1ec9221bf1fd4e11",
@@ -46000,8 +46288,8 @@
  },
  {
   "subor": "drawings/rf749n4swse-3.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "4eeff1f12c47aba3cbd868d50deb31ab7f3505b584f7891aef07174c2a641ed9",
@@ -46016,8 +46304,8 @@
  },
  {
   "subor": "drawings/rf749n4swse.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "c2465ecc3e61d3b7bb25f570693350237dbf258bb57a7b4f5c1b0fca8f4e4fa4",
@@ -46031,8 +46319,8 @@
  },
  {
   "subor": "drawings/rki517d61.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "55d8e2e3909bd034023e94400f31c78bd8b66c07e73f0b6b71c4670ee4adeca5",
@@ -48672,8 +48960,8 @@
  },
  {
   "subor": "drawings/vdis-67h-ff.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "2f8ed6999700a74b94062d66a974e9e91ded560e639acba71efb8384694f6650",
@@ -49143,8 +49431,8 @@
  },
  {
   "subor": "drawings/vt-354-dxb.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "31234028f7899dd3aa172885911db6e30f9af9b5e94ed418e5d81b6c561a7853",
@@ -49518,8 +49806,8 @@
  },
  {
   "subor": "drawings/wl-s2760-bf-s.webp",
-  "druh": "neurcene",
-  "stav": "na-kontrolu",
+  "druh": "vykres",
+  "stav": "prevzate",
   "zdroj": null,
   "pridane": "2026-12-22",
   "sha256": "7349d3e74fb5fbed8c1695b7e2edada007231efe1057602a3aeb2bfe5f2d7e72",
