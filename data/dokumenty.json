@@ -12161,6 +12161,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-abe818e6nc-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/abe818e6nc/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "c9e9a277a14131eac02b3ca088731928946766d9ab82498f94c8b1898bea388d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "ABE818E6NC",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/aeg/abe818e6nc/manual?p=2"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-awcd280b6b-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -12852,6 +12869,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-mbe2658dem-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/mbe2658dem/manual?p=7",
+  "pridane": "2026-12-29",
+  "sha256": "f33e046f46540adb086e9bcf0deb39faa6c278de19cf01592794aecb19854e75",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "AEG",
+    "model": "MBE2658DEM",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/aeg/mbe2658dem/manual?p=7"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-mfb295db-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -13149,6 +13183,40 @@
     "model": "LOE8F38X",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/08b7e083-3c17-4ef9-90fd-a5d6e0e4adc3/260506WUEW-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nch84b03ab-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/nch84b03ab/manual?p=11",
+  "pridane": "2026-12-29",
+  "sha256": "fe6a940119a62fd5e251dc569fec632a7a1aa56d7420d33b31918ef0187d8b32",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCH84B03AB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/aeg/nch84b03ab/manual?p=11"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-nch84b03ab-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/nch84b03ab/manual?p=11",
+  "pridane": "2026-12-29",
+  "sha256": "64161ea42214e2d9d7c4b8d50afdb24bfe0b41aaa1a76b1d6d69ded736119745",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "NCH84B03AB",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/aeg/nch84b03ab/manual?p=11"
    }
   ]
  },
@@ -13626,6 +13694,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/aeg-pe9000b80-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/pe9000b80/manual?p=11",
+  "pridane": "2026-12-29",
+  "sha256": "cae8d4d755e540a963da1ea4864de65f70410bbfa751b8db59bd80656720272d",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "PE9000B80",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/aeg/pe9000b80/manual?p=11"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-pe9000b80-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/pe9000b80/manual?p=11",
+  "pridane": "2026-12-29",
+  "sha256": "5a32f951c29e61022656272abae30f39418be143157191baa31463424e2eb4fb",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "AEG",
+    "model": "PE9000B80",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/aeg/pe9000b80/manual?p=11"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/aeg-rmb954e9vx-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -13656,6 +13758,23 @@
     "model": "RTB411E1AW",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/93a45e19-5b05-4842-b68a-a13b84c477cb/E4RM3Q/cd21d82b-2aa8-44d8-bc56-932368ce0985/ORIGINAL/cd21d82b-2aa8-44d8-bc56-932368ce0985.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/aeg-ske818e1dc-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/aeg/ske818e1dc/manual?p=25",
+  "pridane": "2026-12-29",
+  "sha256": "2e97c9be2cfac727e0e946b0894b8d531ab3bc1eab2694744ffb7ea9e4de84dc",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "AEG",
+    "model": "SKE818E1DC",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/aeg/ske818e1dc/manual?p=25"
    }
   ]
  },
@@ -14049,6 +14168,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/amica-ammb25e5sgvb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/amica/ammb25e5sgvb-studio/manual?p=164",
+  "pridane": "2026-12-29",
+  "sha256": "738fdcbc8838f04e18d9f6f7d71c6cfb52c368fedb6a5a4fe6f95a7e5edbb947",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Amica",
+    "model": "AMMB25E5SGVB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/amica/ammb25e5sgvb-studio/manual?p=164"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/amica-dds-3200-mr-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -14175,36 +14311,206 @@
   ]
  },
  {
-  "subor": "drawings/najdene/beko-hca63640b-hca63640bh-1.webp",
+  "subor": "drawings/najdene/beko-bcna306e5zsn-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/bcna306e5zsn/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "859adbf1ecdc576316177d50ea424de864c9d9580f0c948d697cdee4eb10503b",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Beko",
+    "model": "BCNA306E5ZSN",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/bcna306e5zsn/manual?p=4"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-bcna306e5zsn-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/bcna306e5zsn/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "3c05d2d8e03bc929aab4f65bfd79552cbe89a4abf58ed227014bbf342629120e",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Beko",
+    "model": "BCNA306E5ZSN",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/beko/bcna306e5zsn/manual?p=4"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-bmgb25332bg-1.webp",
   "druh": "chybny",
   "stav": "navod-web",
-  "zdroj": "https://www.manua.ls/beko/hca63640b/manual?p=2",
+  "zdroj": "https://www.manua.ls/beko/bmgb25332bg/manual?p=171",
   "pridane": "2026-12-29",
-  "sha256": "faa7bc4b1b8a049410fd05bdeb26dce9df8df28bb7765da4720c01c32b8fa921",
+  "sha256": "489d4890e244c8ec6535ec821fb052e9bb891d46d9f15e2f845491c157005736",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Beko",
+    "model": "BMGB25332BG",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/bmgb25332bg/manual?p=171"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-bmgb25332bg-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/bmgb25332bg/manual?p=171",
+  "pridane": "2026-12-29",
+  "sha256": "28e782a6a90cbbbc4fcf8395724ec3ccde223c5ff6d0045d7d27bd4b6e6ad6f8",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Beko",
+    "model": "BMGB25332BG",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/beko/bmgb25332bg/manual?p=171"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-cfb6432w-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/cfb-6432-w/manual?p=72",
+  "pridane": "2026-12-29",
+  "sha256": "0dd41ccc046490084506ed829f700fd012b4b60556b09ca43873905f8a15bc1d",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "BEKO",
+    "model": "CFB6432W",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/cfb-6432-w/manual?p=72"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-cfb6432w-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/cfb-6432-w/manual?p=72",
+  "pridane": "2026-12-29",
+  "sha256": "828b5d8910c34c7cfb40b973c6a419479f85d611d8ff239b00e1a9af8491de88",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "BEKO",
+    "model": "CFB6432W",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/beko/cfb-6432-w/manual?p=72"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hca63640b-hca63640bh-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hca63640b/manual?p=195",
+  "pridane": "2026-12-29",
+  "sha256": "92a58b9923aeda6d5886a91500db827bdd28005b8988148fb55bf62547a0b942",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "BEKO",
     "model": "HCA63640B / HCA63640BH",
     "poradie": 1,
-    "zdroj": "https://www.manua.ls/beko/hca63640b/manual?p=2"
+    "zdroj": "https://www.manua.ls/beko/hca63640b/manual?p=195"
    }
   ]
  },
  {
   "subor": "drawings/najdene/beko-hcf-61620-x-hcf-91620-x-hcg-61620-x-hcg-91620-x-hcg-61320-x-hcg-71320-x-1.webp",
-  "druh": "chybny",
+  "druh": "vykres",
   "stav": "navod-web",
-  "zdroj": "https://www.manua.ls/beko/hcg61620x/manual?p=3",
+  "zdroj": "https://www.manua.ls/beko/hcg61620x/manual?p=151",
   "pridane": "2026-12-29",
-  "sha256": "bc575aafe23caeb8258250307d54fe82fd4427013dc5df5d425923b2eb57e119",
+  "sha256": "65888eed660ca600cfe501aaa1134209a4c46c5ca1b1ad1108c77e67a3928c90",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "BEKO",
     "model": "HCF 61620 X / HCF 91620 X / HCG 61620 X / HCG 91620 X / HCG 61320 X / HCG 71320 X",
     "poradie": 1,
-    "zdroj": "https://www.manua.ls/beko/hcg61620x/manual?p=3"
+    "zdroj": "https://www.manua.ls/beko/hcg61620x/manual?p=151"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hcp61310b-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hcp61310b/manual?p=137",
+  "pridane": "2026-12-29",
+  "sha256": "7960ffba24dc755313979b7f3f4abe1b5d9c505ccbe01c0c6a8235cee2645e59",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "BEKO",
+    "model": "HCP61310B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/hcp61310b/manual?p=137"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hcp61310i-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hcp61310i/manual?p=137",
+  "pridane": "2026-12-29",
+  "sha256": "d2696e42dcb214f300b44bbadcd778ea3b3dd71c0979a6e4c99237b3a9e635f9",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "BEKO",
+    "model": "HCP61310I",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/hcp61310i/manual?p=137"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hdi-32400-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hdi-32400-to/manual?p=109",
+  "pridane": "2026-12-29",
+  "sha256": "abddf96e9fb597fabb1633daf70a3c3cffb1e8fe2948e4d8c3129d4f97c94118",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Beko",
+    "model": "HDI 32400",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/hdi-32400-to/manual?p=109"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hdi-32400-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hdi-32400-to/manual?p=109",
+  "pridane": "2026-12-29",
+  "sha256": "0f8a5fec7ebee3128ec2f70fc7e1717e132ec8fdcaf8034deac883d8bc56bcc5",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Beko",
+    "model": "HDI 32400",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/beko/hdi-32400-to/manual?p=109"
    }
   ]
  },
@@ -14222,6 +14528,23 @@
     "model": "HDMC 32400 TX",
     "poradie": 1,
     "zdroj": "https://www.nay.sk/sklokeramicka-varna-doska-beko-hdmc-32400-tx-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hic-64401-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hic-64401-x/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "edef82dc03e289346ed6a069eb8b1a2d4dd580ef62d892ed185b506a9255cb06",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Beko",
+    "model": "HIC 64401",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/hic-64401-x/manual?p=3"
    }
   ]
  },
@@ -24667,6 +24990,74 @@
   ]
  },
  {
+  "subor": "drawings/najdene/bosch-kge49aica-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/bosch/kge49aica/manual?p=160",
+  "pridane": "2026-12-29",
+  "sha256": "be72798169bd502f80f0a8dbd8a12d2d84b6155da2fac8f8d4a87ddf4abf2b79",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Bosch",
+    "model": "KGE49AICA",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/bosch/kge49aica/manual?p=160"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/bosch-kge49aica-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/bosch/kge49aica/manual?p=160",
+  "pridane": "2026-12-29",
+  "sha256": "2d92b0339a4a84257f596d6686565df05ecceb695ede73ca849c92f2d96f5453",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Bosch",
+    "model": "KGE49AICA",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/bosch/kge49aica/manual?p=160"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/bosch-kge49awca-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/bosch/kge49awca/manual?p=160",
+  "pridane": "2026-12-29",
+  "sha256": "aba69c313a290ac27673f5aca0f07a6e5a34f2535f0f56ac101d4aada777105d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Bosch",
+    "model": "KGE49AWCA",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/bosch/kge49awca/manual?p=160"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/bosch-kge49awca-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/bosch/kge49awca/manual?p=160",
+  "pridane": "2026-12-29",
+  "sha256": "8ada1410ec3ebcf54bff65491752c1751a581889a06622f61b2afc398dde8eff",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Bosch",
+    "model": "KGE49AWCA",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/bosch/kge49awca/manual?p=160"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/bosch-kgn362caf-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -28156,6 +28547,23 @@
     "model": "KUW21AHG0",
     "poradie": 3,
     "zdroj": "https://media3.bosch-home.com/Documents/specsheet/de-DE/KUW21AHG0.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/bosch-pbh6b5k60-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/bosch/pbh6b5k60/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "529b34bceb2a1878725a36c264f0d261b324387fd9062457fb3820c6112602e5",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Bosch",
+    "model": "PBH6B5K60",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/bosch/pbh6b5k60/manual?p=4"
    }
   ]
  },
@@ -33887,6 +34295,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-ca6-npl4k23ehbb-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=134",
+  "pridane": "2026-12-29",
+  "sha256": "fe47d12f7011d4b484bbfec42e8a4efb59b6e0981cbba603960b680c33a22c50",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "CA6 NPL4K23EHBB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=134"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-ca6-npl4k23ehbb-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=134",
+  "pridane": "2026-12-29",
+  "sha256": "5eb1e922f890fa98a75c861a2dcf91b7ca0d18d4de7247e3c557166436e634c2",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "CA6 NPL4K23EHBB",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=134"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cbg625-1x-4u-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -33951,6 +34393,23 @@
     "model": "CBT625/2X/1 / CBT625/2W/1",
     "poradie": 1,
     "zdroj": "https://www.candy-home.com/cs_CZ/products/36901741-cbt625-2x-1"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cc-64-ch-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cc64ch/manual?p=139",
+  "pridane": "2026-12-29",
+  "sha256": "18f1b4cbf4d5e25844153633d86b0024cad6863894c3db01363dabdaede59414",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CC 64 CH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cc64ch/manual?p=139"
    }
   ]
  },
@@ -34095,6 +34554,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-ch-64-dvt-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ch64dvt/manual?p=132",
+  "pridane": "2026-12-29",
+  "sha256": "3963f914d029d2f3640db51e979f123a19a4a14de2492ae5682edd068ab9af04",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CH 64 DVT",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ch64dvt/manual?p=132"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-ch-64-xb-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -34112,19 +34588,53 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-chg6bf4wpx-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/chg6bf4wpx/manual?p=73",
+  "pridane": "2026-12-29",
+  "sha256": "9a610255a9aaed703524830d72278f6537a1d52d31b7479e0fa38b0179ecbc02",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CHG6BF4WPX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/chg6bf4wpx/manual?p=73"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-chg6lpx-1.webp",
-  "druh": "chybny",
-  "stav": "predajca",
-  "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-chg6lpx-nerez",
-  "pridane": "2026-12-28",
-  "sha256": "f652f2e082f28edc94527629037352a022796bef2419af7936f0aff99bd8b6db",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/chg6lpx/manual?p=60",
+  "pridane": "2026-12-29",
+  "sha256": "7780f0c4cefd0e03811735b7747a2f09f43089d9eb25de48bf11c04c45588065",
   "modely": [
    {
     "kategoria": "varne-desky",
     "znacka": "Candy",
     "model": "CHG6LPX",
     "poradie": 1,
-    "zdroj": "https://www.nay.sk/plynova-varna-platna-candy-chg6lpx-nerez"
+    "zdroj": "https://www.manua.ls/candy/chg6lpx/manual?p=60"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-chw6br4wgtgh-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/chw6br4wgtgh/manual?p=69",
+  "pridane": "2026-12-29",
+  "sha256": "43bf13484bcf233806837c3cd81a97ae9edf79042aaf209501aabada7e7a5583",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CHW6BR4WGTGH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/chw6br4wgtgh/manual?p=69"
    }
   ]
  },
@@ -34301,6 +34811,85 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-ci642mcbb-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ci642mcbb/manual?p=8",
+  "pridane": "2026-12-29",
+  "sha256": "cc9529d628bb590514ed23d2470613d567920f7155dce17fe4886061eb21f40b",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CI642MCBB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ci642mcbb/manual?p=8"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cih8i4cf-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cih8i4cf/manual?p=55",
+  "pridane": "2026-12-29",
+  "sha256": "7f48c4468d364737e8ff69717fdfc6c53af21eaec2d444c387bc05ef03f254fd",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CIH8I4CF",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cih8i4cf/manual?p=55"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CIH6I4CF",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cih6i4cf/manual?p=55"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CIH6I4CE",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cih6i4ce/manual?p=55"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cih8i4cf-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cih8i4cf/manual?p=55",
+  "pridane": "2026-12-29",
+  "sha256": "d760af266340329932f9d2ad8173eb528b78e7a1830f44c1fcf5b12a4ff5d932",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CIH8I4CF",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cih8i4cf/manual?p=55"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CIH6I4CF",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cih6i4cf/manual?p=55"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CIH6I4CE",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cih6i4ce/manual?p=55"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cio-225-ee-n-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -34348,6 +34937,181 @@
     "model": "CM4S59EW",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/chladnicka-candy-cm4s59ew-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbql3518ev-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbql3518ev/manual?p=173",
+  "pridane": "2026-12-29",
+  "sha256": "3855dbbe47b5792fb04a764c77a26b408fba9728ffb6e4c76e2de9e061406393",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQL3518EV",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cnbql3518ev/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3518E",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3518e/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQT3518E",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ecnbqt3518e/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQL3518EV",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ecnbql3518ev/manual?p=173"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbql3518ev-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbql3518ev/manual?p=173",
+  "pridane": "2026-12-29",
+  "sha256": "c6b54d551481955fec2052108742f035d2902ae37d96f814d96faf58785516d3",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQL3518EV",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cnbql3518ev/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3518E",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3518e/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQT3518E",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/ecnbqt3518e/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQL3518EV",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/ecnbql3518ev/manual?p=173"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbqt3519ew-1.webp",
+  "druh": "text",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167",
+  "pridane": "2026-12-29",
+  "sha256": "127d2843f68d4bf48294a8aeb1e61c67205964a477ef37ac34a12c6120abe195",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3519EW",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQT3519EW",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ecnbqt3519ew/manual?p=167"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbqt3519ew-2.webp",
+  "druh": "text",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167",
+  "pridane": "2026-12-29",
+  "sha256": "559778746c632cddb64bbc4ca873539a21f83d47ef69e768e92f6bd268f57937",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3519EW",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQT3519EW",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/ecnbqt3519ew/manual?p=167"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbqt3719ew-1.webp",
+  "druh": "text",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbqt3719ew/manual?p=167",
+  "pridane": "2026-12-29",
+  "sha256": "33ccb4a60ecfeb79e4d60e3a750c4b94fdf7bdb7d3775e95696e6c30dd79f51a",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3719EW",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3719ew/manual?p=167"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbqt3719ew-2.webp",
+  "druh": "text",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbqt3719ew/manual?p=167",
+  "pridane": "2026-12-29",
+  "sha256": "29608b21aceed1986bba76b5fa3298f8ed1e93ce10c3f3b0c79a1d1fa4b714b3",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3719EW",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3719ew/manual?p=167"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cpy6mibp-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cpy6mibp/manual?p=60",
+  "pridane": "2026-12-29",
+  "sha256": "99ffb42c59ee05493fa4d6d8b0575b3c02e60031c24139ad6cf3e813a7c76458",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CPY6MIBP",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cpy6mibp/manual?p=60"
    }
   ]
  },
@@ -34427,6 +35191,40 @@
     "model": "CUS68EW",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/mraznicka-candy-cus68ew-bila.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cvfg6bf4pb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cvfg6bf4pb/manual?p=30",
+  "pridane": "2026-12-29",
+  "sha256": "f0e21c17b6a6c7b91a0a231f8e5b661d5def8efd1684bba8c54b667a19fa6da4",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CVFG6BF4PB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cvfg6bf4pb/manual?p=30"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cvg6br4wpb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cvg6br4wpb/manual?p=6",
+  "pridane": "2026-12-29",
+  "sha256": "fee524692c528cbdeb8547c0b63ffde1de0821214d47d3ada09d551c854c45e2",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Candy",
+    "model": "CVG6BR4WPB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cvg6br4wpb/manual?p=6"
    }
   ]
  },
@@ -34552,6 +35350,105 @@
     "model": "F ACDI Z600 L",
     "poradie": 1,
     "zdroj": "https://www.candy-home.com/cs_CZ/products/33704396-f-acdi-z600-l"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-fcp602x-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/fcp602x/manual?p=126",
+  "pridane": "2026-12-29",
+  "sha256": "02f97fa98b30231ee785847e5d3dd5d9d58fb8a265589e25347dcd7fa613c361",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "FCP602X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/fcp602x/manual?p=126"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "FCT615X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/fct615x/manual?p=126"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-fcp602x-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/fcp602x/manual?p=126",
+  "pridane": "2026-12-29",
+  "sha256": "d18a755ea1b7c6476d0ed89574aed2543ecb67e5976ccf00f19bc34b267004f4",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "FCP602X",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/fcp602x/manual?p=126"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "FCT615X",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/fct615x/manual?p=126"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-fct858xrwf-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/fct858-xrwf/manual?p=177",
+  "pridane": "2026-12-29",
+  "sha256": "9c0d5b2df5789648ad6d474f7f964727ad3dc3b85a8438688d74ca19da0a9510",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "FCT858XRWF",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/fct858-xrwf/manual?p=177"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-mic-g-25-gdfw-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/micg-25g-dfw/manual?p=76",
+  "pridane": "2026-12-29",
+  "sha256": "c4a400ec01e1cb7aabc5f8e50edc3df1c017a53d9e677ae3e8f80b76c5beffd2",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MIC G 25 GDFW",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/micg-25g-dfw/manual?p=76"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-mic-g-25-gdfw-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/micg-25g-dfw/manual?p=76",
+  "pridane": "2026-12-29",
+  "sha256": "5f4c917c2264abe017af50bfb3daecd076dc307ba4a7839160ff221c684daad6",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MIC G 25 GDFW",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/micg-25g-dfw/manual?p=76"
    }
   ]
  },
@@ -34787,6 +35684,40 @@
     "model": "OPV3560BC",
     "poradie": 1,
     "zdroj": "https://www.nay.sk/odsavac-par-concept-opv3560bc-cierny-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/de-dietrich-drc1775en-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/de-dietrich/drc1775en/manual?p=143",
+  "pridane": "2026-12-29",
+  "sha256": "f06bc850aa978f6a0531c46ae8b3ccf83abe61ebc4e72f554a80c3c16b4b5bac",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "De Dietrich",
+    "model": "DRC1775EN",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/de-dietrich/drc1775en/manual?p=143"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/dieter-knoll-dkp37903bk-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/dieter-knoll/dkp37903bk/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "fb5ee53b1ae9c9a403d78846576be5423b565d6d9640affc51f1e57f93cda9ce",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Dieter Knoll",
+    "model": "DKP37903BK",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/dieter-knoll/dkp37903bk/manual?p=2"
    }
   ]
  },
@@ -35673,6 +36604,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-eis82453-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/eis82453/manual?p=31",
+  "pridane": "2026-12-29",
+  "sha256": "19791d0630f9c39a88d39d6dd087d5bae74a14f14d9105ef3633b76cd488d559",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Electrolux",
+    "model": "EIS82453",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/eis82453/manual?p=31"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-eis87583-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -35785,6 +36733,40 @@
     "model": "EIV73440IZ",
     "poradie": 1,
     "zdroj": "https://electrolux.bynder.com/asset/fbf4e995-1bcb-4beb-885d-58def54b9d84/260203YQJA-pdf.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-elt9ve52m0-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/elt9ve52m0/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "39430993a460804ad383d2aa4a2cb7a89b25a2a051900f2e228ad81fbee3af41",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ELT9VE52M0",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/elt9ve52m0/manual?p=2"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-elt9ve52u0-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/elt9ve52u0/manual?p=71",
+  "pridane": "2026-12-29",
+  "sha256": "edb73dbd6a2241db0ad36212e42c265e189bd810440db114f861568fdc5e5649",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ELT9VE52U0",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/elt9ve52u0/manual?p=71"
    }
   ]
  },
@@ -35956,6 +36938,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-enn2800ajw-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/enn2800ajw/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "2b7eff5e8c8c7711e753d0348e0dd921ac3a779e7db94c7fc73869d463149ae8",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "ENN2800AJW",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/enn2800ajw/manual?p=3"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-ent7md36x-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -36017,6 +37016,23 @@
     "model": "EOA5220FOV",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/fc53751b-726e-4ffb-b1bd-9cb9c2f836a7/E4RM3Q/240819LWYV/PDF/240819LWYV.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eob7s31v-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/eob7s31v/manual?p=1",
+  "pridane": "2026-12-29",
+  "sha256": "93b8b6953923972a3b21ab873322a00b72700a202e7d167ff718992c1a923d74",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOB7S31V",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/eob7s31v/manual?p=1"
    }
   ]
  },
@@ -36109,6 +37125,40 @@
     "model": "EOF3H00BX",
     "poradie": 1,
     "zdroj": "https://api.electrolux-medialibrary.com/asset/fb0dc2f9-d34e-42ae-999c-f94cd94ca0b5/E4RM3Q/038dea42-9061-430a-ba8c-b1b99e80c6ad/ORIGINAL/038dea42-9061-430a-ba8c-b1b99e80c6ad.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eof3h50bk-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/eof3h50bk/manual?p=129",
+  "pridane": "2026-12-29",
+  "sha256": "6860d2a3f3d5fb8ff6922c373c32e23c2172f4d389d29b0ee28bc1b84d13e141",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF3H50BK",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/eof3h50bk/manual?p=129"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-eof3h50bk-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/eof3h50bk/manual?p=129",
+  "pridane": "2026-12-29",
+  "sha256": "65217fc918d36dcfdd0fa35af941a0b27b60fab7b5214d55a16efcb4d8eb8f86",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Electrolux",
+    "model": "EOF3H50BK",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/electrolux/eof3h50bk/manual?p=129"
    }
   ]
  },
@@ -36295,18 +37345,25 @@
  },
  {
   "subor": "drawings/najdene/electrolux-kfv829k-1.webp",
-  "druh": "chybny",
+  "druh": "vykres",
   "stav": "navod-web",
-  "zdroj": "https://www.manua.ls/electrolux/kfv829k/manual?p=140",
+  "zdroj": "https://www.manua.ls/electrolux/kfv829k/manual?p=144",
   "pridane": "2026-12-29",
-  "sha256": "51ae0051aaa696265cc05d6b84e6b03574dbd9684141221c6730cca4ab22f553",
+  "sha256": "e955245959dc47ddc8a57587fe3de939ec1285bd8755b38ebfc5601464187d7f",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "ELECTROLUX",
     "model": "KFV829K",
     "poradie": 1,
-    "zdroj": "https://www.manua.ls/electrolux/kfv829k/manual?p=140"
+    "zdroj": "https://www.manua.ls/electrolux/kfv829k/manual?p=144"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "KFV829Z",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/kfv829z/manual?p=144"
    }
   ]
  },
@@ -37307,6 +38364,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-lna6le14s-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/lna6le14s/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "79a52da940c4877b698182bf5f338e716241fbec78cb5b66de664ee72b1d2008",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LNA6LE14S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/lna6le14s/manual?p=3"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lna7ce18s-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/lna7ce18s/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "082b50bc98388a759838f7d8d47dacef4026af202a7d2e5c1de3809a5311d6e1",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Electrolux",
+    "model": "LNA7CE18S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/lna7ce18s/manual?p=2"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-loc8h39x-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -37504,6 +38595,23 @@
     "model": "NIKOLATESLA FIT 3Z BL/A/60",
     "poradie": 3,
     "zdroj": "https://www.elica.com/GB-en/hobs/extractor/nikolatesla-fit-3z"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/elica-nikolatesla-prime-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/elica/nikolatesla-prime-prf0155874/manual?p=32",
+  "pridane": "2026-12-29",
+  "sha256": "0317951b40a166fa8fcf8ced880cf9aa0420b4d82376350890eada41bcef6622",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Elica",
+    "model": "NIKOLATESLA PRIME",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/elica/nikolatesla-prime-prf0155874/manual?p=32"
    }
   ]
  },
@@ -38086,6 +39194,44 @@
     "model": "3AF3-550N",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/odsavac-par-fagor-3af3-550n-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/fagor-6h-114-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/fagor/6h-114-x/manual?p=46",
+  "pridane": "2026-12-29",
+  "sha256": "0e4e24fd401a625808bd98b67058a7369395d712c615f80c69954773c4bd8c82",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Fagor",
+    "model": "6H-114",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/fagor/6h-114-x/manual?p=46"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Fagor",
+    "model": "6H-196AX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/fagor/6h-196a-x/manual?p=46"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Fagor",
+    "model": "6H-196N",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/fagor/6h-196-n/manual?p=46"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Fagor",
+    "model": "6H-196X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/fagor/6h-196-x/manual?p=46"
    }
   ]
  },
@@ -38957,6 +40103,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/guzzanti-gz-8303-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/guzzanti/gz-8303/manual?p=96",
+  "pridane": "2026-12-29",
+  "sha256": "f1f5ff1eaf02ddd32e66df5bc2671caba2684a4cfd4cb27fde91e0f0415f42be",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Guzzanti",
+    "model": "GZ 8303",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/guzzanti/gz-8303/manual?p=96"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-h38dmwid26nb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -39264,6 +40427,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-h6-id2l4f43eabb-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/h6-id2l4f43eabb/manual?p=130",
+  "pridane": "2026-12-29",
+  "sha256": "33ddfead9db9ef5079219c8ad1ba72a3a6b4a1f6bc6223f947318f9fd466dccb",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "H6 ID2L4F43EABB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/h6-id2l4f43eabb/manual?p=130"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-h6-id2p3b3vhtb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -39481,6 +40661,57 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-hahg7w5heb-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hahg7w5heb/manual?p=85",
+  "pridane": "2026-12-29",
+  "sha256": "e789759c47c4976904d1503368670b591417d6f71573b550aebf601f709eb356",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Haier",
+    "model": "HAHG7W5HEB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hahg7w5heb/manual?p=85"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-haih6iemce-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/haih6iemce/manual?p=63",
+  "pridane": "2026-12-29",
+  "sha256": "c0c62f599fa727a9bd84559cc9adcec94335280338ea18b709d567b04a72de81",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Haier",
+    "model": "HAIH6IEMCE",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/haih6iemce/manual?p=63"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-haih6iemce-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/haih6iemce/manual?p=63",
+  "pridane": "2026-12-29",
+  "sha256": "8db3fb8fff7dc772d02f3890ff44276f381e3cae6aa93106df565c6765b02273",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Haier",
+    "model": "HAIH6IEMCE",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/haier/haih6iemce/manual?p=63"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-haih82mtmcf-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -39528,6 +40759,102 @@
     "model": "HATS9CBS4BWIFI",
     "poradie": 1,
     "zdroj": "https://www.haier-europe.com/cs_CZ/products/36901931-hats9cbs4bwifi"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hbqw5719e-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hbqw5719e/manual?p=173",
+  "pridane": "2026-12-29",
+  "sha256": "86ec4e37d3d9c282254a160d694df3bd14a52ad1eb103c32ae38ebfda7fa1a4c",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "HBQW5719E",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hbqw5719e/manual?p=173"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hbqw5719e-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hbqw5719e/manual?p=173",
+  "pridane": "2026-12-29",
+  "sha256": "a93efb4053b49e5c739401dcc51ed2a47c1c8e944c933cc134c23731a2e5677a",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "HBQW5719E",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/haier/hbqw5719e/manual?p=173"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hbqw7519d-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hbqw7519d/manual?p=173",
+  "pridane": "2026-12-29",
+  "sha256": "9cb4e0c454ce82460b36ed76f55962ca7325e5aaefe8ac8b37f26cf4ad772e1d",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "HBQW7519D",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hbqw7519d/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "EHBQW5519E",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/ehbqw5519e/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "EHBQW5518E",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/ehbqw5518e/manual?p=173"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hbqw7519d-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hbqw7519d/manual?p=173",
+  "pridane": "2026-12-29",
+  "sha256": "9a79a662b5dc59d1f58746e53f439bd37e38430dafb1a27b2c2243f26461a05a",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "HBQW7519D",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/haier/hbqw7519d/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "EHBQW5519E",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/haier/ehbqw5519e/manual?p=173"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Haier",
+    "model": "EHBQW5518E",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/haier/ehbqw5518e/manual?p=173"
    }
   ]
  },
@@ -39695,6 +41022,71 @@
     "model": "HWO45NM6SXB2",
     "poradie": 3,
     "zdroj": "https://www.nay.sk/kompaktna-rura-haier-series-6-i-message-steam-compact-hwo45nm6sxb2-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hwo60sm2b3bh-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/i-message-series-2-hwo60sm2b3bh/manual?p=49",
+  "pridane": "2026-12-29",
+  "sha256": "caaa3bdbce11ac45530aeba2ce550579580c918f77be04ffe32267d70630bfe6",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO60SM2B3BH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/i-message-series-2-hwo60sm2b3bh/manual?p=49"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO60SM2F9XH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hwo60sm2f9xh/manual?p=49"
+   },
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO60SM5S5BH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hwo60sm5s5bh/manual?p=49"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hwo60sm5f8bh-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hwo60sm5f8bh/manual?p=58",
+  "pridane": "2026-12-29",
+  "sha256": "8a73dd14e826eebd4bf22deaec1c89ffa26cd53d74280d52c605098e5660fc9a",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO60SM5F8BH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hwo60sm5f8bh/manual?p=58"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/haier-hwo60sm6ts9bhd-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/i-touch-series-6-hwo60sm6ts9bhd/manual?p=49",
+  "pridane": "2026-12-29",
+  "sha256": "f05c0eb56ee64483d31360e7184865794ea5e1a9667452cacedb02a12807d4cc",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Haier",
+    "model": "HWO60SM6TS9BHD",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/i-touch-series-6-hwo60sm6ts9bhd/manual?p=49"
    }
   ]
  },
@@ -39944,6 +41336,217 @@
     "model": "HMG20C5SB",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/mikrovlnna-trouba-hoover-h-microwave-500-hmg20c5sb-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/ikea-huttra-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/ikea/huttra-40443227/manual?p=23",
+  "pridane": "2026-12-29",
+  "sha256": "85c9918691d3c0de8a1f2cc6ef5aa44dec31420cdaae69ae07a0bad7fcb00a38",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Ikea",
+    "model": "HUTTRA",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/ikea/huttra-40443227/manual?p=23"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/ikea-tillreda-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/ikea/tillreda-20493505/manual?p=24",
+  "pridane": "2026-12-29",
+  "sha256": "e53bc4b608997a8d0047e183c9cfad8565b1379745e4dd53e120977985e4e7d5",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "IKEA",
+    "model": "TILLREDA",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/ikea/tillreda-20493505/manual?p=24"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-airjet-flexpro-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/airjet-flexpro/manual?p=162",
+  "pridane": "2026-12-29",
+  "sha256": "0c8ceeeb11499b97a92975fb962fc515c40a9037e9a3b11b95b24c467921ec38",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Klarstein",
+    "model": "AirJet FlexPro",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/airjet-flexpro/manual?p=162"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-airjet-flexpro-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/airjet-flexpro/manual?p=162",
+  "pridane": "2026-12-29",
+  "sha256": "b2ba9666113aeb003c2af171b862b9fe09898251de7d4da5141a8469b567ff89",
+  "modely": [
+   {
+    "kategoria": "varne-desky-odsavac",
+    "znacka": "Klarstein",
+    "model": "AirJet FlexPro",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/klarstein/airjet-flexpro/manual?p=162"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-goldflame-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/goldflame-4/manual?p=115",
+  "pridane": "2026-12-29",
+  "sha256": "cf58aae34156b95b6b0a5a7818919e28b36c241bbd8eaa8016b89d36638cec6b",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "Goldflame",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/goldflame-4/manual?p=115"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-magnichef-4-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/magnichef-4/manual?p=13",
+  "pridane": "2026-12-29",
+  "sha256": "ae46fe175a0d4550e3f944d8955d845d8c468edf48b176a6185cbfce1fc6221c",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "Magnichef 4",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/magnichef-4/manual?p=13"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-magnichef-4-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/magnichef-4/manual?p=13",
+  "pridane": "2026-12-29",
+  "sha256": "7836f9592d2726ba0a032e40047f7bc772c26829ff56018837b2de72158b251f",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "Magnichef 4",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/klarstein/magnichef-4/manual?p=13"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-multichef-4-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=128",
+  "pridane": "2026-12-29",
+  "sha256": "03ea960f8070b54e2ee9409993525ef283267829bd9f9fc6fdc55a801cd4a451",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "MultiChef 4",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=128"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-multichef-4-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=128",
+  "pridane": "2026-12-29",
+  "sha256": "42221637e11a8fa4e5e88f34ed1f98736088931c0aeddbb951285ed9a2556958",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "MultiChef 4",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=128"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-smartslim-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/smart-slim/manual?p=21",
+  "pridane": "2026-12-29",
+  "sha256": "2b0b87e16c4573c25674319b220131490d9754d0be34f1f2cf91ee63f804b3ee",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Klarstein",
+    "model": "SmartSlim",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/smart-slim/manual?p=21"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/kluge-kc2294j-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/kluge/kc2294j/manual?p=44",
+  "pridane": "2026-12-29",
+  "sha256": "b96ce64f4c60005511d1d0e2d436f7433ca410b19f2da2d8ade0b2bd1bfd1b50",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Kluge",
+    "model": "KC2294J",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/kluge/kc2294j/manual?p=44"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/kluge-kpi6022b-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/kluge/kpi6022b/manual?p=12",
+  "pridane": "2026-12-29",
+  "sha256": "c4efa16c7090835394f22fce2f500759e6f55edbc6ea1a65896ab3b87641e45a",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Kluge",
+    "model": "KPI6022B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/kluge/kpi6022b/manual?p=12"
+   },
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Kluge",
+    "model": "KPI6015B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/kluge/kpi6015b/manual?p=12"
    }
   ]
  },
@@ -46382,6 +47985,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/teka-hbe-615-me-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/teka/hbe-615-me/manual?p=16",
+  "pridane": "2026-12-29",
+  "sha256": "62e139be66babb82d3ad2fd1825fe012b5de976260a379579c210f85141702f4",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Teka",
+    "model": "HBE 615 ME",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/teka/hbe-615-me/manual?p=16"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/teka-hlb-8510-p-bk-1.webp",
   "druh": "chybny",
   "stav": "predajca",
@@ -46412,6 +48032,23 @@
     "model": "HLB 8510 P BK",
     "poradie": 2,
     "zdroj": "https://www.nay.sk/rura-teka-hlb-8510-p-bk-maestro-pizza-cierna"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/teka-rbf-73351-fi-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/teka/rbf-73351-fi-wh/manual?p=148",
+  "pridane": "2026-12-29",
+  "sha256": "638e551689282ae9565fa0648535fe2347b7d40fff534c9bcf8e514250a3ec6f",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Teka",
+    "model": "RBF 73351 FI",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/teka/rbf-73351-fi-wh/manual?p=148"
    }
   ]
  },
@@ -46463,6 +48100,57 @@
     "model": "AKR 749/1 NB",
     "poradie": 1,
     "zdroj": "https://www.whirlpool.cz/w/vestavny-odsavac-par-whirlpool-akr-749-1-nb/859991551250"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-akz-6270-ix-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/whirlpool/akz-6270-ix/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "352270ce482bef780d5edb2b225fc85a73b68e0fc5b3d7e32558896aa3aff366",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Whirlpool",
+    "model": "AKZ 6270 IX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/whirlpool/akz-6270-ix/manual?p=2"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-akzm-8420-ix-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/whirlpool/akzm-8420-ix/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "38fb82f46c2392031fa1c2ff913d205d036aade2ae78981044b019db249b746b",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Whirlpool",
+    "model": "AKZM 8420 IX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/whirlpool/akzm-8420-ix/manual?p=4"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/whirlpool-akzm-8480-nb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/whirlpool/akzm-8480-nb/manual?p=89",
+  "pridane": "2026-12-29",
+  "sha256": "7bdd713c23989976791fcae74e2d80f71ebdaec4b98bbea65b007a3c63ccb384",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Whirlpool",
+    "model": "AKZM 8480 NB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/whirlpool/akzm-8480-nb/manual?p=89"
    }
   ]
  },
@@ -46582,6 +48270,40 @@
     "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
     "poradie": 2,
     "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/zanussi-zopkd7x1-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/zanussi/zopkd7x1/manual?p=1",
+  "pridane": "2026-12-29",
+  "sha256": "76371f60536203c6e625a26f38b9f9e23694c3fea0ae9aa748baff0b9f4792fa",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Zanussi",
+    "model": "ZOPKD7X1",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/zanussi/zopkd7x1/manual?p=1"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/zanussi-zopxx-8k1-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/zanussi/zopxx8k1/manual?p=1",
+  "pridane": "2026-12-29",
+  "sha256": "21ca912832296e08926d60128baa95257c0299014b7e944bb0a94c21e3dfdc53",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Zanussi",
+    "model": "ZOPXX 8K1",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/zanussi/zopxx8k1/manual?p=1"
    }
   ]
  },

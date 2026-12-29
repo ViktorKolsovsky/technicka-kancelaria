@@ -424,42 +424,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "ELECTROLUX",
-  "model": "KFV829K",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/48667b75-fa77-4318-bf4d-833a48c59907/E4RM3Q/260109WW4W/PDF/260109WW4W.pdf"
-    ],
-    "dotaz": "KFV829K",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELECTROLUX",
-  "model": "KFV829Z",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/48667b75-fa77-4318-bf4d-833a48c59907/E4RM3Q/260109WW4W/PDF/260109WW4W.pdf"
-    ],
-    "dotaz": "KFV829Z",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPK3560bc",
   "ine": [],
@@ -821,15 +785,6 @@
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "BEKO",
-  "model": "HCF 61620 X / HCF 91620 X / HCG 61620 X / HCG 91620 X / HCG 61320 X / HCG 71320 X",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
  },
  {
   "kategoria": "digestore",
@@ -1522,15 +1477,6 @@
  {
   "kategoria": "digestore",
   "znacka": "BEKO",
-  "model": "HCA63640B / HCA63640BH",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "BEKO",
   "model": "HCA93640BH",
   "ine": [],
   "hladane": []
@@ -1778,20 +1724,6 @@
  {
   "kategoria": "digestore",
   "znacka": "BEKO",
-  "model": "HCP61310B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "BEKO",
-  "model": "HCP61310I",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "BEKO",
   "model": "HCF61531X",
   "ine": [],
   "hladane": []
@@ -1835,7 +1767,9 @@
   "kategoria": "digestore",
   "znacka": "BEKO",
   "model": "CFB6432W",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -2121,22 +2055,6 @@
     "kde": [],
     "dotaz": "PA9000VT90",
     "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "CANDY",
-  "model": "CPY6MIBP",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/36902036-cpy6mibp"
-    ],
-    "dotaz": "CPY6MIBP",
-    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -2572,17 +2490,10 @@
   "kategoria": "varne-desky-odsavac",
   "znacka": "Elica",
   "model": "NIKOLATESLA PRIME",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
-    ],
-    "dotaz": "NIKOLATESLAPRIME",
-    "dovod": "model nie je medzi variantmi na elica.com"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2660,13 +2571,6 @@
   "kategoria": "varne-desky-odsavac",
   "znacka": "Franke",
   "model": "FHCR 755 4G TC HE XA",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "Klarstein",
-  "model": "AirJet FlexPro",
   "ine": [],
   "hladane": []
  },
@@ -2806,36 +2710,6 @@
  {
   "kategoria": "varne-desky-odsavac",
   "znacka": "AEG",
-  "model": "NCH84B03AB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/6bf33695-ebbe-483e-8655-c81e1da9c642/E4RM3Q/260318LZ8A/PDF/260318LZ8A.pdf"
-    ],
-    "dotaz": "NCH84B03AB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
-  "model": "PE9000B80",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "PE9000B80",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky-odsavac",
-  "znacka": "AEG",
   "model": "NCH74B01AB",
   "ine": [],
   "hladane": [
@@ -2876,22 +2750,6 @@
   "model": "DKEX8050IM",
   "ine": [],
   "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
-  "model": "SKE818E1DC",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/ce6e1b23-43a5-40ad-9973-77d46ef0d712/E4RM3Q/04f7b96f-0044-4ea1-8c6b-ae62aa2ee3ee/ORIGINAL/04f7b96f-0044-4ea1-8c6b-ae62aa2ee3ee.pdf"
-    ],
-    "dotaz": "SKE818E1DC",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
  },
  {
   "kategoria": "lednice",
@@ -2967,13 +2825,6 @@
   "kategoria": "lednice",
   "znacka": "Beko",
   "model": "BCNA306E4SN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Beko",
-  "model": "BCNA306E5ZSN",
   "ine": [],
   "hladane": []
  },
@@ -3101,13 +2952,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "De Dietrich",
-  "model": "DRC1775EN",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "Electrolux",
   "model": "LNS5LE18S",
   "ine": [],
@@ -3200,13 +3044,6 @@
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Kluge",
-  "model": "KC2294J",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "lednice",
@@ -3373,22 +3210,6 @@
  {
   "kategoria": "lednice",
   "znacka": "AEG",
-  "model": "ABE818E6NC",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/342e97b5-677a-4091-98f7-578f644004ce/E4RM3Q/3a28d1f9-d50c-422d-ac6d-df128b4d1150/ORIGINAL/3a28d1f9-d50c-422d-ac6d-df128b4d1150.pdf"
-    ],
-    "dotaz": "ABE818E6NC",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "AEG",
   "model": "SCE818E8TS",
   "ine": [],
   "hladane": [
@@ -3515,13 +3336,6 @@
  },
  {
   "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ENN2800AJW",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "lednice",
   "znacka": "Fagor",
   "model": "FIC-471",
   "ine": [],
@@ -3573,7 +3387,9 @@
   "kategoria": "lednice",
   "znacka": "Ikea",
   "model": "HUTTRA",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -3713,22 +3529,6 @@
   "model": "A160W Bulk",
   "ine": [],
   "hladane": []
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Teka",
-  "model": "RBF 73351 FI",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.teka.com/global/product-sitemap.xml"
-    ],
-    "dotaz": "RBF73351FI",
-    "dovod": "model nie je v zozname výrobkov Teka"
-   }
-  ]
  },
  {
   "kategoria": "lednice",
@@ -4038,20 +3838,6 @@
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
-  "model": "LNA6LE14S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "LNA6LE14S",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
   "model": "LRA7SE12S",
   "ine": [],
   "hladane": [
@@ -4182,20 +3968,6 @@
  {
   "kategoria": "lednice",
   "znacka": "Electrolux",
-  "model": "LNA7CE18S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "LNA7CE18S",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
   "model": "ENA7CE19S",
   "ine": [],
   "hladane": [
@@ -4206,27 +3978,6 @@
     "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
    }
   ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ELT9VE52U0",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [],
-    "dotaz": "ELT9VE52U0",
-    "dovod": "Exa nenašla oficiálny návod výrobcu s týmto modelom"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Electrolux",
-  "model": "ELT9VE52M0",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "lednice",
@@ -4610,49 +4361,19 @@
   "kategoria": "lednice",
   "znacka": "Bosch",
   "model": "KGE49AICA",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-17",
-    "kde": [
-     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AICA.pdf"
-    ],
-    "dotaz": "KGE49AICA",
-    "dovod": "list nemá rozmerový výkres"
-   },
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AICA.pdf"
-    ],
-    "dotaz": "KGE49AICA",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "lednice",
   "znacka": "Bosch",
   "model": "KGE49AWCA",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-17",
-    "kde": [
-     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf"
-    ],
-    "dotaz": "KGE49AWCA",
-    "dovod": "list nemá rozmerový výkres"
-   },
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf"
-    ],
-    "dotaz": "KGE49AWCA",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "lednice",
@@ -4745,114 +4466,29 @@
  {
   "kategoria": "lednice",
   "znacka": "Candy",
-  "model": "CNBQL3518EV",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901731-cnbql3518ev"
-    ],
-    "dotaz": "CNBQL3518EV",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Candy",
   "model": "CNBQT3519EW",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901737-cnbqt3519ew"
-    ],
-    "dotaz": "CNBQT3519EW",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "text"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "CNBQT3719EW",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901736-cnbqt3719ew"
-    ],
-    "dotaz": "CNBQT3719EW",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Candy",
-  "model": "CNBQT3518E",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901732-cnbqt3518e"
-    ],
-    "dotaz": "CNBQT3518E",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Candy",
-  "model": "ECNBQT3518E",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901763-ecnbqt3518e"
-    ],
-    "dotaz": "ECNBQT3518E",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Candy",
-  "model": "ECNBQL3518EV",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901762-ecnbql3518ev"
-    ],
-    "dotaz": "ECNBQL3518EV",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "text"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "ECNBQT3519EW",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/34901764-ecnbqt3519ew"
-    ],
-    "dotaz": "ECNBQT3519EW",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "text"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "lednice",
@@ -4866,70 +4502,6 @@
      "https://www.haier-europe.com/cs_CZ/products/34901565-hatl-174-de"
     ],
     "dotaz": "HATL 174 DE",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Haier",
-  "model": "HBQW7519D",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/34901784-hbqw7519d"
-    ],
-    "dotaz": "HBQW7519D",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Haier",
-  "model": "HBQW5719E",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/34901770-hbqw5719e"
-    ],
-    "dotaz": "HBQW5719E",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Haier",
-  "model": "EHBQW5519E",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/34901767-ehbqw5519e"
-    ],
-    "dotaz": "EHBQW5519E",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "lednice",
-  "znacka": "Haier",
-  "model": "EHBQW5518E",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/34901765-ehbqw5518e"
-    ],
-    "dotaz": "EHBQW5518E",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -5219,13 +4791,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Beko",
-  "model": "HDI 32400",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Beko",
   "model": "HDMC 32400 TX",
   "ine": [
    "chybny"
@@ -5243,13 +4808,6 @@
   "kategoria": "varne-desky",
   "znacka": "Beko",
   "model": "HIAW 64225 SX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Beko",
-  "model": "HIC 64401",
   "ine": [],
   "hladane": []
  },
@@ -5378,25 +4936,10 @@
   "kategoria": "varne-desky",
   "znacka": "Bosch",
   "model": "PBH6B5K60",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-17",
-    "kde": [
-     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PBH6B5K60.pdf"
-    ],
-    "dotaz": "PBH6B5K60",
-    "dovod": "list nemá rozmerový výkres"
-   },
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PBH6B5K60.pdf"
-    ],
-    "dotaz": "PBH6B5K60",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -5418,22 +4961,6 @@
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/POH6B6B10.pdf"
     ],
     "dotaz": "POH6B6B10",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CC 64 CH",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33801788-cc64ch"
-    ],
-    "dotaz": "CC64CH",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -5466,47 +4993,6 @@
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
     "dotaz": "CH64CCB",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CH 64 DVT",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CH64DVT",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CHG6LPX",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CHW6BR4WGTGH",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CHW6BR4WGTGH",
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
@@ -5651,22 +5137,6 @@
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
     "dotaz": "CTPJ644MCWIFI",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CVG6BR4WPB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CVG6BR4WPB",
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
@@ -5968,7 +5438,9 @@
   "kategoria": "varne-desky",
   "znacka": "Guzzanti",
   "model": "GZ 8303",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -6012,17 +5484,10 @@
   "kategoria": "varne-desky",
   "znacka": "Haier",
   "model": "HAHG7W5HEB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HAHG7W5HEB",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -6074,7 +5539,9 @@
   "kategoria": "varne-desky",
   "znacka": "IKEA",
   "model": "TILLREDA",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -6102,21 +5569,27 @@
   "kategoria": "varne-desky",
   "znacka": "Klarstein",
   "model": "Goldflame",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Klarstein",
   "model": "Magnichef 4",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "varne-desky",
   "znacka": "Klarstein",
   "model": "MultiChef 4",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -6130,7 +5603,9 @@
   "kategoria": "varne-desky",
   "znacka": "Kluge",
   "model": "KPI6022B",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -6372,22 +5847,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
-  "model": "CHG6BF4WPX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CHG6BF4WPX",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
   "model": "CHW6BF4WPX",
   "ine": [],
   "hladane": [
@@ -6405,17 +5864,10 @@
   "kategoria": "varne-desky",
   "znacka": "Candy",
   "model": "CI642MCBB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33803192-ci642mcbb"
-    ],
-    "dotaz": "CI642MCBB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "varne-desky",
@@ -6445,22 +5897,6 @@
      "https://www.candy-home.com/cs_CZ/products/33803207-cm6pbrx-4u2"
     ],
     "dotaz": "CM6PBRX/4U2",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CVFG6BF4PB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33803422-cvfg6bf4pb"
-    ],
-    "dotaz": "CVFG6BF4PB",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -6673,7 +6109,9 @@
   "kategoria": "varne-desky",
   "znacka": "Kluge",
   "model": "KPI6015B",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -7116,23 +6554,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Electrolux",
-  "model": "EIS82453",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/5af00478-1b5e-494b-86d8-6eb638a98f67/E4RM3Q/250722OD8V/PDF/250722OD8V.pdf",
-     "https://api.electrolux-medialibrary.com/asset/6d603ab9-1be3-486c-989a-00fac4a81591/E4RM3Q/3bf2d6c8-6663-4470-9f61-f396ac0fda88/ORIGINAL/3bf2d6c8-6663-4470-9f61-f396ac0fda88.pdf"
-    ],
-    "dotaz": "EIS82453",
-    "dovod": "list neobsahuje presné označenie modelu"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Electrolux",
   "model": "EIV9467",
   "ine": [],
   "hladane": [
@@ -7542,22 +6963,6 @@
  {
   "kategoria": "varne-desky",
   "znacka": "Candy",
-  "model": "CIH8I4CF",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33803477-cih8i4cf"
-    ],
-    "dotaz": "CIH8I4CF",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
   "model": "CIH8I4CE",
   "ine": [],
   "hladane": [
@@ -7567,38 +6972,6 @@
      "https://www.candy-home.com/cs_CZ/products/33803476-cih8i4ce"
     ],
     "dotaz": "CIH8I4CE",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CIH6I4CF",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33803479-cih6i4cf"
-    ],
-    "dotaz": "CIH6I4CF",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Candy",
-  "model": "CIH6I4CE",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33803478-cih6i4ce"
-    ],
-    "dotaz": "CIH6I4CE",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -7615,22 +6988,6 @@
      "https://www.haier-europe.com/cs_CZ/products/33803655-hab32sc"
     ],
     "dotaz": "HAB32SC",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "varne-desky",
-  "znacka": "Haier",
-  "model": "HAIH6IEMCE",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/33803470-haih6iemce"
-    ],
-    "dotaz": "HAIH6IEMCE",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -7794,22 +7151,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Candy",
-  "model": "FCP602X",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "FCP602X",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Candy",
   "model": "FCP815X E0/E",
   "ine": [],
   "hladane": [
@@ -7835,22 +7176,6 @@
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
     "dotaz": "FCT605XL",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Candy",
-  "model": "FCT615X",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "FCT615X",
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
@@ -8083,22 +7408,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Candy",
-  "model": "FCT858XRWF",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "FCT858XRWF",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Candy",
   "model": "FCTS825XL",
   "ine": [],
   "hladane": [
@@ -8235,17 +7544,10 @@
   "kategoria": "trouby",
   "znacka": "Electrolux",
   "model": "EOB7S31V",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/83f27a7f-3b37-4648-9a5a-eba1977914f8/E4RM3Q/2638442c-0158-42e8-91d0-fb801ca40069/ORIGINAL/2638442c-0158-42e8-91d0-fb801ca40069.pdf"
-    ],
-    "dotaz": "EOB7S31V",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "trouby",
@@ -8267,28 +7569,36 @@
   "kategoria": "trouby",
   "znacka": "Fagor",
   "model": "6H-114",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "trouby",
   "znacka": "Fagor",
   "model": "6H-196AX",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "trouby",
   "znacka": "Fagor",
   "model": "6H-196N",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "trouby",
   "znacka": "Fagor",
   "model": "6H-196X",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -8387,22 +7697,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Haier",
-  "model": "HWO60SM2B3BH",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/33703244-hwo60sm2b3bh"
-    ],
-    "dotaz": "HWO60SM2B3BH",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Haier",
   "model": "HWO60SM2F3BH",
   "ine": [],
   "hladane": [
@@ -8412,22 +7706,6 @@
      "https://www.haier-europe.com/cs_CZ/products.json"
     ],
     "dotaz": "HWO60SM2F3BH",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Haier",
-  "model": "HWO60SM2F9XH",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HWO60SM2F9XH",
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
@@ -8451,38 +7729,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Haier",
-  "model": "HWO60SM5F8BH",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HWO60SM5F8BH",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Haier",
-  "model": "HWO60SM5S5BH",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HWO60SM5S5BH",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Haier",
   "model": "HWO60SM6S5BH",
   "ine": [],
   "hladane": [
@@ -8492,22 +7738,6 @@
      "https://www.haier-europe.com/cs_CZ/products.json"
     ],
     "dotaz": "HWO60SM6S5BH",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Haier",
-  "model": "HWO60SM6TS9BHD",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HWO60SM6TS9BHD",
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
@@ -8594,7 +7824,9 @@
   "kategoria": "trouby",
   "znacka": "Klarstein",
   "model": "SmartSlim",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -8903,17 +8135,10 @@
   "kategoria": "trouby",
   "znacka": "Teka",
   "model": "HBE 615 ME",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.teka.com/global/product-sitemap.xml"
-    ],
-    "dotaz": "HBE615ME",
-    "dovod": "model nie je v zozname výrobkov Teka"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "trouby",
@@ -8976,22 +8201,6 @@
     ],
     "dotaz": "HRB6300VNBS",
     "dovod": "model nie je v zozname výrobkov Teka"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Whirlpool",
-  "model": "AKZ 6270 IX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-28",
-    "kde": [
-     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
-    ],
-    "dotaz": "AKZ6270IX",
-    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -9078,22 +8287,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Whirlpool",
-  "model": "AKZM 8420 IX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-28",
-    "kde": [
-     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
-    ],
-    "dotaz": "AKZM8420IX",
-    "dovod": "výrobca nemá stránku výrobku pre tento model"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Whirlpool",
   "model": "AKZM 8480 IX",
   "ine": [],
   "hladane": [
@@ -9103,22 +8296,6 @@
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
     "dotaz": "AKZM8480IX",
-    "dovod": "výrobca nemá stránku výrobku pre tento model"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Whirlpool",
-  "model": "AKZM 8480 NB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-28",
-    "kde": [
-     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
-    ],
-    "dotaz": "AKZM8480NB",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
@@ -9159,14 +8336,18 @@
   "kategoria": "trouby",
   "znacka": "Zanussi",
   "model": "ZOPKD7X1",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "trouby",
   "znacka": "Zanussi",
   "model": "ZOPXX 8K1",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -9244,22 +8425,6 @@
      "https://electrolux.bynder.com/asset/6cdffc8b-5df8-4f0b-9c5a-e67a0f7fc446/260708KVDZ-pdf.pdf"
     ],
     "dotaz": "EOF6P76BZ",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Electrolux",
-  "model": "EOF3H50BK",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/5a0ebb76-f88c-4069-90ae-ec93bf341c7c/E4RM3Q/ebaad966-1451-4f76-b27c-e38477780e5b/ORIGINAL/ebaad966-1451-4f76-b27c-e38477780e5b.pdf"
-    ],
-    "dotaz": "EOF3H50BK",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -9921,13 +9086,6 @@
  {
   "kategoria": "trouby",
   "znacka": "Dieter Knoll",
-  "model": "DKP37903BK",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Dieter Knoll",
   "model": "DKB39906MK",
   "ine": [],
   "hladane": []
@@ -9967,25 +9125,10 @@
   "kategoria": "trouby",
   "znacka": "Candy",
   "model": "CA6 NPL4K23EHBB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33704556-ca6-npl4k23ehbb"
-    ],
-    "dotaz": "CA6 NPL4K23EHBB",
-    "dovod": "list nemá rozmerový výkres"
-   },
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/33704556-ca6-npl4k23ehbb"
-    ],
-    "dotaz": "CA6NPL4K23EHBB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "trouby",
@@ -10063,17 +9206,10 @@
   "kategoria": "trouby",
   "znacka": "Haier",
   "model": "H6 ID2L4F43EABB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/33704557-h6-id2l4f43eabb"
-    ],
-    "dotaz": "H6 ID2L4F43EABB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "mikrovlnky",
@@ -10128,13 +9264,6 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "AEG",
-  "model": "MBE2658DEM",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "AEG",
   "model": "MBE2658SEM",
   "ine": [],
   "hladane": [
@@ -10184,13 +9313,6 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "Amica",
-  "model": "AMMB25E5SGVB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Amica",
   "model": "TMI 20 BDFB",
   "ine": [],
   "hladane": []
@@ -10206,7 +9328,9 @@
   "kategoria": "mikrovlnky",
   "znacka": "Beko",
   "model": "BMGB25332BG",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -10234,17 +9358,10 @@
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
   "model": "MIC G 25 GDFW",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "MICG25GDFW",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "mikrovlnky",

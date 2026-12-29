@@ -5,12 +5,15 @@ Výsledky sa ukladajú priebežne, prerušený beh sa dá spustiť znova (stiahn
 python3 nastroje/navody.py --cache /tmp/cache [--limit 20] [--znacka GORENJE]
 """
 import argparse
+import hashlib
 import html
+import json
 import io
 import re
 import subprocess
 import sys
 import tempfile
+from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 
 from PIL import Image
@@ -45,7 +48,9 @@ def text_strany(fragment):
 
 # Obsah, adresy, telefóny a obálky majú tiež veľa čísel (strany, PSČ), ale nie sú výkres.
 NIE_VYKRES = re.compile(r"www\.|@|\btel\b|\bfax\b|contents|obsah|inhalt|sommaire|indice|spis treści|\bpage\b|\bstrana\b|"
-                        r"instruction manual|user manual|návod k|installation tips|ENGLISH|DEUTSCH|ČESKY|POLSKI", re.I)
+                        r"instruction manual|user manual|návod k|installation tips|ENGLISH|DEUTSCH|ČESKY|POLSKI|"
+                        r"kwh|energ|vsebina|sadržaj|съдържание|menu|menü|gewicht|waga|peso|pizza|popcorn|"
+                        r"brenner|burner|bruciatore|injector|tryska|watt|\bW\b", re.I)
 
 
 def skore(text):
@@ -60,7 +65,17 @@ def skore(text):
     return 3 * len(koty) + 5 * text.lower().count("mm") + 10 * bool(re.search(r"\bmin\b", text.lower())) - slova
 
 
+OCR_CACHE = {}  # sha1 obrázka -> výsledok; ukladá sa do cache priečinka, aby sa pri opakovanom behu OCR neopakovalo
+
+
 def koty_ocr(obsah):
+    k = hashlib.sha1(obsah).hexdigest()
+    if k not in OCR_CACHE:
+        OCR_CACHE[k] = _koty_ocr(obsah)
+    return OCR_CACHE[k]
+
+
+def _koty_ocr(obsah):
     """Počet rôznych kót (3–4 číslice) prečítaných cez OCR z obrázka strany; pre výkresy s kótami v obrázku.
     Strana, na ktorej OCR prečíta veľa slov, je text uložený ako obrázok, nie výkres: vráti 0."""
     with tempfile.NamedTemporaryFile(suffix=".png") as f:
@@ -126,6 +141,8 @@ def main():
     a.add_argument("--znacka", default="")
     a = a.parse_args()
     st = lambda u: stiahni(u, a.cache)
+    ocr_subor = Path(a.cache) / "ocr.json"
+    OCR_CACHE.update(json.loads(ocr_subor.read_text()) if ocr_subor.is_file() else {})
     dokumenty, chybajuce = zosulad()
     znacky = {re.sub(r"\s+", "-", z["znacka"].lower()) for z in chybajuce if z["znacka"]}
     idx = {}
@@ -148,6 +165,7 @@ def main():
             uloz_vykresy(dokumenty, z["kategoria"], z["znacka"], z["model"], url, vykresy, stav="navod-web")
         if i % 5 == 0 or i == len(praca):
             zapis("dokumenty.json", dokumenty)  # priebežne, aby sa prerušením nič nestratilo
+            ocr_subor.write_text(json.dumps(OCR_CACHE))
             print(f"{i}/{len(praca)}, s výkresom {nove}", flush=True)
     hladane = {(z["kategoria"], z["znacka"], z["model"]): z["hladane"] for z in chybajuce}
     zapis("chybajuce.json", [{**z, "hladane": hladane.get((z["kategoria"], z["znacka"], z["model"]), [])} for z in zosulad()[1]])
