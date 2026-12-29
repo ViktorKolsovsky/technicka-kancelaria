@@ -119,3 +119,9 @@ _fb = _io.BytesIO(); _fs = _I.new("RGB", (400, 300), "white"); _D.Draw(_fs).rect
 assert predajci.je_vykres(_png(_k)) and not predajci.je_vykres(_fb.getvalue()), "Datart: farebný štítok nie je výkres"
 assert predajci.index_adries("<loc>https://www.nay.sk/mikrovlnna-rura-gorenje-retro-mo-4250-cli-bezova</loc>").get("mo4250cli"), "Nay: adresy sa indexujú"
 assert predajci.galeria('<div class="product-gallery-slider owl-carousel">\n<div data-src="https://image.nay.sk/foto/800/4/x.jpg">\n</div>\n</div>') == ["https://image.nay.sk/foto/800/4/x.jpg"], "Nay: galéria"
+import navody
+_ni = navody.index_navodov("<loc>https://www.manua.ls/gorenje/bhi65138b/manual</loc><loc>https://www.manua.ls/de-dietrich/dop-7350-x/manual</loc>")
+assert _ni.get(("gorenje", "bhi65138b")) and _ni.get(("de-dietrich", "dop7350x")) and ("gorenje", "bhi6513") not in _ni, "manua.ls: index"
+assert navody.skore("305 mm 260 mm 351 mm 339 mm Ø 150 493 - 693 mm 260 mm") > 0, "manua.ls: strana s kótami"
+assert navody.skore("13 14 15 16 40h 160h 17 18 16mm 19mm 20mm") == 0, "manua.ls: čísla krokov nie sú kóty"
+assert navody.skore("Per collegare il dispositivo smart, è necessaria una rete Wi-Fi domestica 2,4 GHz e uno smartphone 1. Installare 2. Nell'applicazione 3. L'applicazione vi guiderà") == 0, "manua.ls: textová strana nie"
