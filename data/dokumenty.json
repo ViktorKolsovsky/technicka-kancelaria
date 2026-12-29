@@ -33755,6 +33755,44 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-bc4s68m6d8j-s-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/bc4s68m6d8j-s/manual?p=42",
+  "pridane": "2026-12-29",
+  "sha256": "435bf2abd2363d94cc801edc3ac4f7bc23468a29841ec2aaf739ae681b502782",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "BC4S68M6D8J-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/bc4s68m6d8j-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "BC448M4D8J-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/bc448m4d8j-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "BC449M4D8J-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/bc449m4d8j-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "BC4S69M6D8J-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/bc4s69m6d8j-s/manual?p=42"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-ca20fmw7nb-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -33836,6 +33874,40 @@
     "model": "CA38FL7NWXW",
     "poradie": 1,
     "zdroj": "https://www.candy-home.com/cs_CZ/products/38900833-ca38fl7nwxw"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-ca38fmw8nb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ca38fmw8nb/manual?p=105",
+  "pridane": "2026-12-29",
+  "sha256": "4d67157cd09493a437f9a9b4f803d1e696a79cdae392b9949f7781b06c39e889",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "CA38FMW8NB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ca38fmw8nb/manual?p=105"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-ca38fmw8nb-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ca38fmw8nb/manual?p=105",
+  "pridane": "2026-12-29",
+  "sha256": "a890958b6a49b95e5a2b3035b6cbc63b544ecad491912bc746e0835d35743b2a",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "CA38FMW8NB",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/ca38fmw8nb/manual?p=105"
    }
   ]
  },
@@ -34550,6 +34622,23 @@
     "model": "CFT610/5X/1",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/odsavac-par-candy-idea-cft610-5x-1-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-ch-5b3f1b-1.webp",
+  "druh": "text",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ch-5b3f1b/manual?p=9",
+  "pridane": "2026-12-29",
+  "sha256": "3406456f7e86a3ece8951932208de0066bf78d33d9ea34cb4f10ed69867cec27",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Candy",
+    "model": "CH 5B3F1B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ch-5b3f1b/manual?p=9"
    }
   ]
  },
@@ -35419,6 +35508,30 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-mic-201-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/mic-201-ex-6/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "1a96d53799963ceb69d0ef7a7407b82f2ecd916097d1475a4cc05a9c752a9842",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MIC 201",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/mic-201-ex-6/manual?p=3"
+   },
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MIC 201 EX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/mic-201-ex-6/manual?p=3"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-mic-g-25-gdfw-1.webp",
   "druh": "chybny",
   "stav": "navod-web",
@@ -35449,6 +35562,74 @@
     "model": "MIC G 25 GDFW",
     "poradie": 2,
     "zdroj": "https://www.manua.ls/candy/micg-25g-dfw/manual?p=76"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-micg20gdfb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/micg20gdfb/manual?p=14",
+  "pridane": "2026-12-29",
+  "sha256": "e93946fba05a6a4ab60360c8b8e445327266f5291aba2d59ea9e8a45908a1812",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MICG20GDFB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/micg20gdfb/manual?p=14"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-micg25gdfb-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/micg25gdfb/manual?p=97",
+  "pridane": "2026-12-29",
+  "sha256": "736532ee7d8a663cc4ae81d5fdfac801d11f507114646f2c3a03b6ee8203195a",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MICG25GDFB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/micg25gdfb/manual?p=97"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-mis-1730-x-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/mis1730x/manual?p=99",
+  "pridane": "2026-12-29",
+  "sha256": "b6b4d10daaf152b19b8efc828ea51561ce748dfd9dd67dd8916b723b07952d63",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MIS 1730 X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/mis1730x/manual?p=99"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-mis-1730-x-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/mis1730x/manual?p=99",
+  "pridane": "2026-12-29",
+  "sha256": "51fdc99fe065f2dedd93fdeddd838a66fedf7564776b0707db9c15ee9cd3c6bb",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Candy",
+    "model": "MIS 1730 X",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/mis1730x/manual?p=99"
    }
   ]
  },
@@ -35684,6 +35865,40 @@
     "model": "OPV3560BC",
     "poradie": 1,
     "zdroj": "https://www.nay.sk/odsavac-par-concept-opv3560bc-cierny-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/de-dietrich-dme1140x-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/de-dietrich/dme1140x/manual?p=57",
+  "pridane": "2026-12-29",
+  "sha256": "fc9ee98ea4e49daa7549924727c15d464d6c5a66a1ff375349c738d985041333",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "De Dietrich",
+    "model": "DME1140X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/de-dietrich/dme1140x/manual?p=57"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/de-dietrich-dme7121x-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/de-dietrich/dme7121x/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "598f9c8933c92c040b3c56cfb99d8509f63ef66c77bd5b4229ba4e4eb41bc714",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "De Dietrich",
+    "model": "DME7121X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/de-dietrich/dme7121x/manual?p=2"
    }
   ]
  },
@@ -36035,6 +36250,40 @@
     "model": "GT7200A2SNM",
     "poradie": 3,
     "zdroj": "https://www.datart.cz/mycka-nadobi-aeg-serie-7000-gt7200a2snm"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e92sa200sx-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/e92sa200sx/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "1b4230c49c3e75f60266c478df0625eef374bd18bafc272a713d268f66cfceb9",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E92SA200SX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/e92sa200sx/manual?p=4"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-e92sa200sx-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/e92sa200sx/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "5b4905ea784ffd50ae55e97369d3fd423c919b261c5134fdb699a2cb3672fe78",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "E92SA200SX",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/electrolux/e92sa200sx/manual?p=4"
    }
   ]
  },
@@ -37255,6 +37504,40 @@
     "model": "ESG43310SX",
     "poradie": 1,
     "zdroj": "https://www.nay.sk/umyvacka-riadu-electrolux-serie-700-esg43310sx-nerez"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ess64321sx-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/ess64321sx/manual?p=5",
+  "pridane": "2026-12-29",
+  "sha256": "30de0a4d572d876fdd1a977226910701609cf8a9592038ae41ceaeba36bbecde",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "ESS64321SX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/ess64321sx/manual?p=5"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-ess64321sx-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/ess64321sx/manual?p=5",
+  "pridane": "2026-12-29",
+  "sha256": "b6bc42c0c14dc62a02c33bc8a3d77d22e2a19f79678d92b4d97822f145e9b3d5",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Electrolux",
+    "model": "ESS64321SX",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/electrolux/ess64321sx/manual?p=5"
    }
   ]
  },
@@ -39725,6 +40008,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/gorenje-cma9200ux-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/gorenje/cma9200ux/manual?p=39",
+  "pridane": "2026-12-29",
+  "sha256": "338a0ed64d371efa59e2e5970d9ee5cc4b58f9a18b2600703220bc9a33292d69",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Gorenje",
+    "model": "CMA9200UX",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/gorenje/cma9200ux/manual?p=39"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/gorenje-ec642cli-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -40031,6 +40331,30 @@
     "model": "RIU609EA1",
     "poradie": 1,
     "zdroj": "https://www.nay.sk/chladnicka-gorenje-advanced-riu609ea1"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/gorenje-wd1410bg-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/gorenje/wd1410bg/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "d29bf8a569d6204efd38f3693f444bd33954f366e72e2940a11664063743eb0c",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Gorenje",
+    "model": "WD1410BG",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/gorenje/wd1410bg/manual?p=3"
+   },
+   {
+    "kategoria": "kavovary",
+    "znacka": "Gorenje",
+    "model": "WD1410X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/gorenje/wd1410x/manual?p=3"
    }
   ]
  },
@@ -40958,6 +41282,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-huc44gdeh1-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/huc44gdeh1/manual?p=145",
+  "pridane": "2026-12-29",
+  "sha256": "2db9d5e1b8fb547746467f5a5d8a3d2c6ffb9b0bdd1bf7c813d162ecb4b3e357",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Haier",
+    "model": "HUC44GDEH1",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/huc44gdeh1/manual?p=145"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-hwo45nb2h0x1-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -41251,6 +41592,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/hisense-cm4340dbg-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/hisense/cm4340dbg/manual?p=157",
+  "pridane": "2026-12-29",
+  "sha256": "77247ff360a0c4a63bfcde2ee48d97b351f7027e89081934e9c3c7df68aa7e6e",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Hisense",
+    "model": "CM4340DBG",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/hisense/cm4340dbg/manual?p=157"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hisense-cm4340dbg-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/hisense/cm4340dbg/manual?p=157",
+  "pridane": "2026-12-29",
+  "sha256": "bf1b792fac98547140810a2f93a388e89ab9ccb89745a200286ff1b0fed26b94",
+  "modely": [
+   {
+    "kategoria": "kavovary",
+    "znacka": "Hisense",
+    "model": "CM4340DBG",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/hisense/cm4340dbg/manual?p=157"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/hisense-hi6421msc-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -41336,6 +41711,40 @@
     "model": "HMG20C5SB",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/mikrovlnna-trouba-hoover-h-microwave-500-hmg20c5sb-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hoover-hmg450b-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/hoover/hmg450b/manual?p=138",
+  "pridane": "2026-12-29",
+  "sha256": "f2f81e533fdeb74822ee86d213dc0bac4f42c099cd65eaaecab99231cef2e896",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Hoover",
+    "model": "HMG450B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/hoover/hmg450b/manual?p=138"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/hoover-hmg450b-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/hoover/hmg450b/manual?p=138",
+  "pridane": "2026-12-29",
+  "sha256": "ebf2ac0bf1a1abc84b2582be3c5025a19c5e8b61f3a062cb7946b34209bbb045",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Hoover",
+    "model": "HMG450B",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/hoover/hmg450b/manual?p=138"
    }
   ]
  },
@@ -41969,6 +42378,57 @@
     "model": "EVS 7010",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/vakuovacka-miele-evs7010-obsw-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/miele-kwtus-7054-f-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/miele/kwtus-7054-f/manual?p=44",
+  "pridane": "2026-12-29",
+  "sha256": "650b5935c288c886125f1f1acf4facfe14a19ef8050dd16d949c0c5bbb90ed73",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Miele",
+    "model": "KWTUS 7054 F",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/miele/kwtus-7054-f/manual?p=44"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/miele-kwtus-7074-f-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/miele/kwtus-7074-f/manual?p=51",
+  "pridane": "2026-12-29",
+  "sha256": "e2fde5759b9f3fea301131fc4a3133a6d15620437ce44ebf84f7f7c018acfddd",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Miele",
+    "model": "KWTUS 7074 F",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/miele/kwtus-7074-f/manual?p=51"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/miele-kwtus-7096-e-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/miele/kwtus-7096-e/manual?p=49",
+  "pridane": "2026-12-29",
+  "sha256": "aeaec379cb6911d536fe8d73f4c5d408df4ab9c8f8ffefd70b141c342e868fea",
+  "modely": [
+   {
+    "kategoria": "vinoteky",
+    "znacka": "Miele",
+    "model": "KWTUS 7096 E",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/miele/kwtus-7096-e/manual?p=49"
    }
   ]
  },
@@ -43496,6 +43956,54 @@
     "model": "I94CAQ6N0B",
     "poradie": 1,
     "zdroj": "https://media3.neff-international.com/Documents/specsheet/en-GB/I94CAQ6N0B.pdf"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/samsung-dw60a8050bb-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/samsung/dw60a8050bb/manual?p=187",
+  "pridane": "2026-12-29",
+  "sha256": "70f893463363536bd8f305fe057ea075f8e64561d16cc7185c7bbde6c70053c7",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Samsung",
+    "model": "DW60A8050BB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/samsung/dw60a8050bb/manual?p=187"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Samsung",
+    "model": "DW60A8070BB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/samsung/dw60a8070bb/manual?p=187"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/samsung-dw60a8050bb-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/samsung/dw60a8050bb/manual?p=187",
+  "pridane": "2026-12-29",
+  "sha256": "e4d6a9a20b933b2d7439c1353e68c2e1c0b58a4b191b6f4de7e1b3b9bfd64aeb",
+  "modely": [
+   {
+    "kategoria": "mycky",
+    "znacka": "Samsung",
+    "model": "DW60A8050BB",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/samsung/dw60a8050bb/manual?p=187"
+   },
+   {
+    "kategoria": "mycky",
+    "znacka": "Samsung",
+    "model": "DW60A8070BB",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/samsung/dw60a8070bb/manual?p=187"
    }
   ]
  },
@@ -48241,35 +48749,35 @@
  },
  {
   "subor": "drawings/najdene/zanussi-zht-631-b-zht-631-x-zht-631-w-1.webp",
-  "druh": "chybny",
+  "druh": "vykres",
   "stav": "navod-web",
-  "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111",
+  "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=103",
   "pridane": "2026-12-29",
-  "sha256": "dd820c2c488fc4436042529d777b7e7cbfd4f3b49238076677ac0753ff109fe7",
+  "sha256": "aa08e41d944031ddcb796f0821060dc9dd89fbea3212b84abeb2dcb171704ec3",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "ZANUSSI",
     "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
     "poradie": 1,
-    "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111"
+    "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=103"
    }
   ]
  },
  {
   "subor": "drawings/najdene/zanussi-zht-631-b-zht-631-x-zht-631-w-2.webp",
-  "druh": "chybny",
+  "druh": "vykres",
   "stav": "navod-web",
-  "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111",
+  "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=103",
   "pridane": "2026-12-29",
-  "sha256": "5a5f0e9ce213dd829f2f9bef4f192554e0dc0ba088b278c9fea25869232ed068",
+  "sha256": "4f90170fa1f13505ed2627920eb8fd35ea84994f65dba35b2a5aeb2aff21e301",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "ZANUSSI",
     "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
     "poradie": 2,
-    "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111"
+    "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=103"
    }
   ]
  },

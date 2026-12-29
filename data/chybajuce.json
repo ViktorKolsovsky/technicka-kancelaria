@@ -916,15 +916,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "ZANUSSI",
-  "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
   "znacka": "WHIRLPOOL",
   "model": "AKR 650/1 IX",
   "ine": [],
@@ -9457,54 +9448,6 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
-  "model": "CA38FMW8NB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/38900787-ca38fmw8nb"
-    ],
-    "dotaz": "CA38FMW8NB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Candy",
-  "model": "MIC 201",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "MIC201",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Candy",
-  "model": "MIC 201 EX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "MIC201EX",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Candy",
   "model": "MIC 256 EX",
   "ine": [],
   "hladane": [
@@ -9537,50 +9480,11 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "Candy",
-  "model": "MICG20GDFB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "MICG20GDFB",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Candy",
   "model": "MICG25GDFB",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/38900736-micg25gdfb"
-    ],
-    "dotaz": "MICG25GDFB",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Candy",
-  "model": "MIS 1730 X",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "MIS1730X",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "mikrovlnky",
@@ -9634,13 +9538,6 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "De Dietrich",
-  "model": "DME1140X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "De Dietrich",
   "model": "DME4310H",
   "ine": [],
   "hladane": []
@@ -9656,13 +9553,6 @@
   "kategoria": "mikrovlnky",
   "znacka": "De Dietrich",
   "model": "DME7121A",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "De Dietrich",
-  "model": "DME7121X",
   "ine": [],
   "hladane": []
  },
@@ -9846,22 +9736,6 @@
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
     "dotaz": "HMC440TVX",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Hoover",
-  "model": "HMG450B",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.hoover-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "HMG450B",
     "dovod": "model nie je v katalógu výrobcu"
    }
   ]
@@ -11200,20 +11074,6 @@
  {
   "kategoria": "mycky",
   "znacka": "Samsung",
-  "model": "DW60A8050BB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Samsung",
-  "model": "DW60A8070BB",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "mycky",
-  "znacka": "Samsung",
   "model": "DW60DG770I00",
   "ine": [],
   "hladane": []
@@ -11380,7 +11240,9 @@
   "kategoria": "mycky",
   "znacka": "Electrolux",
   "model": "E92SA200SX",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -11777,22 +11639,6 @@
  },
  {
   "kategoria": "mycky",
-  "znacka": "Electrolux",
-  "model": "ESS64321SX",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/38187cb4-e4bd-41f6-9382-587f381d0bd9/E4RM3Q/292e6608-f712-4b53-93d7-43c52fcc34c8/ORIGINAL/292e6608-f712-4b53-93d7-43c52fcc34c8.pdf"
-    ],
-    "dotaz": "ESS64321SX",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "mycky",
   "znacka": "Gorenje",
   "model": "GI520E15X",
   "ine": [],
@@ -12121,25 +11967,10 @@
   "kategoria": "mycky",
   "znacka": "Candy",
   "model": "CH 5B3F1B",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b"
-    ],
-    "dotaz": "CH 5B3F1B",
-    "dovod": "list nemá rozmerový výkres"
-   },
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b"
-    ],
-    "dotaz": "CH5B3F1B",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "text"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "pracky",
@@ -12284,70 +12115,6 @@
      "https://www.whirlpool.cz/w/integrovana-pracka-se-susickou-whirlpool-7-0-kg.-bi-wdwg-751482-eu-n/869991620880"
     ],
     "dotaz": "BIWDWG751482EUN",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "BC4S68M6D8J-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/31801217-bc4s68m6d8j-s"
-    ],
-    "dotaz": "BC4S68M6D8J-S",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "BC448M4D8J-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/31801220-bc448m4d8j-s"
-    ],
-    "dotaz": "BC448M4D8J-S",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "BC449M4D8J-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/31801215-bc449m4d8j-s"
-    ],
-    "dotaz": "BC449M4D8J-S",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "BC4S69M6D8J-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/31801212-bc4s69m6d8j-s"
-    ],
-    "dotaz": "BC4S69M6D8J-S",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -12520,24 +12287,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Hisense",
-  "model": "CM4340DBG",
-  "ine": [
-   "foto"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Gorenje",
-  "model": "WD1410BG",
-  "ine": [
-   "foto"
-  ],
-  "hladane": []
  },
  {
   "kategoria": "kavovary",
@@ -12768,13 +12517,6 @@
  },
  {
   "kategoria": "kavovary",
-  "znacka": "Gorenje",
-  "model": "CMA9200UX",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
   "znacka": "Teka",
   "model": "CLC 855 GM BX",
   "ine": [],
@@ -12864,13 +12606,6 @@
   "kategoria": "kavovary",
   "znacka": "Concept",
   "model": "OZ4022bc",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "kavovary",
-  "znacka": "Gorenje",
-  "model": "WD1410X",
   "ine": [],
   "hladane": []
  },
@@ -13042,17 +12777,10 @@
   "kategoria": "vinoteky",
   "znacka": "Haier",
   "model": "HUC44GDEH1",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/34901646-huc44gdeh1"
-    ],
-    "dotaz": "HUC44GDEH1",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "vinoteky",
@@ -13109,22 +12837,10 @@
  {
   "kategoria": "vinoteky",
   "znacka": "Miele",
-  "model": "KWTUS 7054 F",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Miele",
   "model": "KWTUS 7074 F",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "vinoteky",
-  "znacka": "Miele",
-  "model": "KWTUS 7096 E",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
