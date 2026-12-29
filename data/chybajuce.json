@@ -23,24 +23,6 @@
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
-  "model": "LFG716X / LFG716R / LFG716W / YFG716R",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/9fadfd31-a709-42e6-baea-cb6d77df8248/E4RM3Q/d8165161-951e-45e0-be04-7de2fb643d56/ORIGINAL/d8165161-951e-45e0-be04-7de2fb643d56.pdf"
-    ],
-    "dotaz": "LFG716X",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELECTROLUX",
   "model": "LFG516X",
   "ine": [],
   "hladane": [
@@ -73,24 +55,6 @@
  {
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
-  "model": "LFP416X",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/225077a7-9f5e-449a-9cb6-69369e86cd5e/E4RM3Q/cbd61abf-8fbf-4445-b413-592dd5157dd7/ORIGINAL/cbd61abf-8fbf-4445-b413-592dd5157dd7.pdf"
-    ],
-    "dotaz": "LFP416X",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELECTROLUX",
   "model": "LFP536X",
   "ine": [],
   "hladane": [
@@ -101,24 +65,6 @@
     ],
     "dotaz": "LFP536X",
     "dovod": "list neobsahuje presné označenie modelu"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELECTROLUX",
-  "model": "LFV626K / LFV436K",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/412353d7-1f67-4a5f-b759-81ec60a78bd9/E4RM3Q/806e33a7-9b4d-435e-91e9-9e7c60942d35/ORIGINAL/806e33a7-9b4d-435e-91e9-9e7c60942d35.pdf"
-    ],
-    "dotaz": "LFV626K",
-    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -150,24 +96,6 @@
      "https://api.electrolux-medialibrary.com/asset/858f0c75-3b52-4ee4-8c70-92f9c482ff34/E4RM3Q/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e/ORIGINAL/7cb2f0fb-b8bc-4584-9819-fd0ccb69825e.pdf"
     ],
     "dotaz": "LFV619K",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "ELECTROLUX",
-  "model": "LFV439K",
-  "ine": [
-   "neurcene"
-  ],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/8fc9b079-965e-4b12-b74f-50364d415ea6/E4RM3Q/019bb39a-786c-45a7-b786-8d0af8fa92b3/ORIGINAL/019bb39a-786c-45a7-b786-8d0af8fa92b3.pdf"
-    ],
-    "dotaz": "LFV439K",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
