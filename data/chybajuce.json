@@ -9,13 +9,6 @@
  {
   "kategoria": "digestore",
   "znacka": "GORENJE",
-  "model": "BHI65138B",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "GORENJE",
   "model": "WHT66236B",
   "ine": [],
   "hladane": []
@@ -31,7 +24,9 @@
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFG716X / LFG716R / LFG716W / YFG716R",
-  "ine": [],
+  "ine": [
+   "neurcene"
+  ],
   "hladane": [
    {
     "kedy": "2026-12-18",
@@ -181,17 +176,10 @@
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT529X",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/d5fc9d73-a872-4cd2-be70-1e630b193231/E4RM3Q/61f7ebef-76e6-42b3-856f-7373782916b7/ORIGINAL/61f7ebef-76e6-42b3-856f-7373782916b7.pdf"
-    ],
-    "dotaz": "LFT529X",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "digestore",
@@ -277,17 +265,10 @@
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "LFT526X",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://api.electrolux-medialibrary.com/asset/d5fc9d73-a872-4cd2-be70-1e630b193231/E4RM3Q/61f7ebef-76e6-42b3-856f-7373782916b7/ORIGINAL/61f7ebef-76e6-42b3-856f-7373782916b7.pdf"
-    ],
-    "dotaz": "LFT526X",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "digestore",
@@ -517,7 +498,9 @@
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "KFV829K",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": [
    {
     "kedy": "2026-12-18",
@@ -533,7 +516,9 @@
   "kategoria": "digestore",
   "znacka": "ELECTROLUX",
   "model": "KFV829Z",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": [
    {
     "kedy": "2026-12-18",
@@ -633,21 +618,27 @@
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPV3260",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPI3052BC",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPI3052",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -668,39 +659,18 @@
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPP1060 / OPP1060BC",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPP1260BC / OPP1260WH",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "CONCEPT",
-  "model": "OPP2060",
   "ine": [
    "chybny"
   ],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "CONCEPT",
-  "model": "OPP2260",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "CONCEPT",
-  "model": "OPI3060BC",
-  "ine": [],
   "hladane": []
  },
  {
@@ -787,13 +757,6 @@
     "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "GORENJE",
-  "model": "WHC623E16X",
-  "ine": [],
-  "hladane": []
  },
  {
   "kategoria": "digestore",
@@ -935,14 +898,9 @@
   "kategoria": "digestore",
   "znacka": "BEKO",
   "model": "HCF 61620 X / HCF 91620 X / HCG 61620 X / HCG 91620 X / HCG 61320 X / HCG 71320 X",
-  "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "digestore",
-  "znacka": "GUZZANTI",
-  "model": "GZ-600 / GZ 600B",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1077,7 +1035,9 @@
   "kategoria": "digestore",
   "znacka": "ZANUSSI",
   "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1204,7 +1164,9 @@
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPO4590SS",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1615,7 +1577,9 @@
   "kategoria": "digestore",
   "znacka": "CANDY",
   "model": "CBT60RBG",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": [
    {
     "kedy": "2026-12-18",
@@ -1631,7 +1595,9 @@
   "kategoria": "digestore",
   "znacka": "BEKO",
   "model": "HCA63640B / HCA63640BH",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1664,38 +1630,6 @@
  },
  {
   "kategoria": "digestore",
-  "znacka": "TEKA",
-  "model": "DBB 60",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.teka.com/global/product/dbb-60_40460400/"
-    ],
-    "dotaz": "DBB60",
-    "dovod": "stránka výrobku nemá presne toto označenie"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "TEKA",
-  "model": "DBB 90",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.teka.com/global/product/dbb-90_40460440/"
-    ],
-    "dotaz": "DBB90",
-    "dovod": "stránka výrobku nemá presne toto označenie"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
   "znacka": "SIEMENS",
   "model": "LF457CA60",
   "ine": [],
@@ -1717,14 +1651,18 @@
   "kategoria": "digestore",
   "znacka": "AMICA",
   "model": "OKC 613RW",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
   "kategoria": "digestore",
   "znacka": "AMICA",
   "model": "OMC6751B",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1851,7 +1789,9 @@
   "kategoria": "digestore",
   "znacka": "CONCEPT",
   "model": "OPP1250BC",
-  "ine": [],
+  "ine": [
+   "chybny"
+  ],
   "hladane": []
  },
  {
@@ -1883,22 +1823,6 @@
     ],
     "dotaz": "GFL57651EOSBK",
     "dovod": "model nie je v zozname výrobkov Teka"
-   }
-  ]
- },
- {
-  "kategoria": "digestore",
-  "znacka": "TEKA",
-  "model": "TL 6310",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.teka.com/global/product/tl-6310_40474250/"
-    ],
-    "dotaz": "TL6310",
-    "dovod": "stránka výrobku nemá presne toto označenie"
    }
   ]
  },

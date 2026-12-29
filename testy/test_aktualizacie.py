@@ -125,3 +125,5 @@ assert _ni.get(("gorenje", "bhi65138b")) and _ni.get(("de-dietrich", "dop7350x")
 assert navody.skore("305 mm 260 mm 351 mm 339 mm Ø 150 493 - 693 mm 260 mm") > 0, "manua.ls: strana s kótami"
 assert navody.skore("13 14 15 16 40h 160h 17 18 16mm 19mm 20mm") == 0, "manua.ls: čísla krokov nie sú kóty"
 assert navody.skore("Per collegare il dispositivo smart, è necessaria una rete Wi-Fi domestica 2,4 GHz e uno smartphone 1. Installare 2. Nell'applicazione 3. L'applicazione vi guiderà") == 0, "manua.ls: textová strana nie"
+assert navody.skore("CONTENTS ENGLISH 03-19 DEUTSCH 20-37 ESPAÑOL 38-55 FRANÇAIS 56-72 POLSKI 73-92 104 126 143") == 0, "manua.ls: obsah nie je výkres"
+assert navody.skore("Amica S.A. ul. Mickiewicza 52 64-510 Wronki tel. 67 25 46 100 fax 67 25 40 320 www.amica.pl 59387 0259") == 0, "manua.ls: adresa nie je výkres"

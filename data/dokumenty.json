@@ -14066,6 +14066,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/amica-okc-613rw-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/amica/okc-613-rw/manual?p=92",
+  "pridane": "2026-12-29",
+  "sha256": "a941e49302425914d21d550ba35568eba8dacb3bc936eea2cc6e21f6281e0329",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AMICA",
+    "model": "OKC 613RW",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/amica/okc-613-rw/manual?p=92"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/amica-omc6751b-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/amica/omc6751b/manual?p=66",
+  "pridane": "2026-12-29",
+  "sha256": "5749e67049e9d17f844d85e33ce0308ad84532d1f2d8d45e25c4d41179821fd1",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "AMICA",
+    "model": "OMC6751B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/amica/omc6751b/manual?p=66"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/amica-sp-62-ab-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -14137,6 +14171,40 @@
     "model": "WBA 4060 DB",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/vinoteka-amica-wba-4060-db-cerna.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hca63640b-hca63640bh-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hca63640b/manual?p=2",
+  "pridane": "2026-12-29",
+  "sha256": "faa7bc4b1b8a049410fd05bdeb26dce9df8df28bb7765da4720c01c32b8fa921",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "BEKO",
+    "model": "HCA63640B / HCA63640BH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/hca63640b/manual?p=2"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/beko-hcf-61620-x-hcf-91620-x-hcg-61620-x-hcg-91620-x-hcg-61320-x-hcg-71320-x-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/hcg61620x/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "bc575aafe23caeb8258250307d54fe82fd4427013dc5df5d425923b2eb57e119",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "BEKO",
+    "model": "HCF 61620 X / HCF 91620 X / HCG 61620 X / HCG 91620 X / HCG 61320 X / HCG 71320 X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/hcg61620x/manual?p=3"
    }
   ]
  },
@@ -33836,6 +33904,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-cbt60rbg-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cbt60rbg/manual?p=114",
+  "pridane": "2026-12-29",
+  "sha256": "27f2f60d55e391be0ef6ce78108a0423ce9d9c661d8513904315975e71842d1d",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CANDY",
+    "model": "CBT60RBG",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cbt60rbg/manual?p=114"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-cbt625-2w-1-cbt625-2x-1-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -34522,36 +34607,169 @@
   ]
  },
  {
-  "subor": "drawings/najdene/concept-opp2060-1.webp",
+  "subor": "drawings/najdene/concept-opi3052bc-1.webp",
   "druh": "chybny",
-  "stav": "predajca",
-  "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2060-nerez",
-  "pridane": "2026-12-28",
-  "sha256": "74dea4e6ed6c21a337aeb883c8ede2e7bb05eec45fd5912dc3cb714cb4c94ecc",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opi3052bc/manual?p=33",
+  "pridane": "2026-12-29",
+  "sha256": "22a67e91c9b9a21624506978f4eecd12a88d6483a2937ff88e58cc20903a54dd",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPI3052BC",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opi3052bc/manual?p=33"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPI3052",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opi3052/manual?p=33"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opi3060bc-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opi3060bc/manual?p=39",
+  "pridane": "2026-12-29",
+  "sha256": "e00c8780da2405d85c6ce8cbed52389c0a4befc32782bec3a842aa3c13c31232",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPI3060BC",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opi3060bc/manual?p=39"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opi3060bc-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opi3060bc/manual?p=39",
+  "pridane": "2026-12-29",
+  "sha256": "80b26e5e1d6bc202dda860942065de21738e9a3cb0cd79f9e24f97a9ca272b2f",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPI3060BC",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/concept/opi3060bc/manual?p=39"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opo4590ss-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opo4590ss/manual?p=74",
+  "pridane": "2026-12-29",
+  "sha256": "d3423d15e6844c1e51a51b13967ea0e37e523e1f4141c257e7b93c9ca507141c",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPO4590SS",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opo4590ss/manual?p=74"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPP1250BC",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opp1250bc/manual?p=64"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opp1060-opp1060bc-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opp1060bc/manual?p=52",
+  "pridane": "2026-12-29",
+  "sha256": "743199ec71d3aebe197b2c7023f7b4ff890cc163e46c0f9ae321e8b631140a77",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPP1060 / OPP1060BC",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opp1060bc/manual?p=52"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opp1260bc-opp1260wh-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opp1260bc/manual?p=64",
+  "pridane": "2026-12-29",
+  "sha256": "60bc47b7c6065d57fdb49f5d63ca10be0774e235ba7304a000f97da66331200b",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPP1260BC / OPP1260WH",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opp1260bc/manual?p=64"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opp2060-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opp2060/manual?p=70",
+  "pridane": "2026-12-29",
+  "sha256": "cfcfbe63fb1d4dc5cd0e60847a8a2a3b533a7197856f84bf9358f14fb821a4ed",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "CONCEPT",
     "model": "OPP2060",
     "poradie": 1,
-    "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2060-nerez"
+    "zdroj": "https://www.manua.ls/concept/opp2060/manual?p=70"
    }
   ]
  },
  {
   "subor": "drawings/najdene/concept-opp2260-1.webp",
-  "druh": "chybny",
-  "stav": "predajca",
-  "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2260-nerez",
-  "pridane": "2026-12-28",
-  "sha256": "4f0eab34c6808d5862dccab1dc534ca4c93433b32823f950181aed4e7367b0ff",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opp2260/manual?p=64",
+  "pridane": "2026-12-29",
+  "sha256": "35dc6f95aaad63b08e53442be68ed6c6c890d7b045f655ffea750c2c0c855871",
   "modely": [
    {
     "kategoria": "digestore",
     "znacka": "CONCEPT",
     "model": "OPP2260",
     "poradie": 1,
-    "zdroj": "https://www.nay.sk/odsavac-par-concept-opp2260-nerez"
+    "zdroj": "https://www.manua.ls/concept/opp2260/manual?p=64"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/concept-opv3260-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/concept/opv3260/manual?p=46",
+  "pridane": "2026-12-29",
+  "sha256": "cc6bef8058dc9139dfdaa50cdb7618e37e9eadd6f2448d6c29787f956f922a87",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "CONCEPT",
+    "model": "OPV3260",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/concept/opv3260/manual?p=46"
    }
   ]
  },
@@ -36076,6 +36294,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-kfv829k-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/kfv829k/manual?p=140",
+  "pridane": "2026-12-29",
+  "sha256": "51ae0051aaa696265cc05d6b84e6b03574dbd9684141221c6730cca4ab22f553",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "KFV829K",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/kfv829k/manual?p=140"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-kfv829z-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/kfv829z/manual?p=140",
+  "pridane": "2026-12-29",
+  "sha256": "24d2799c8e9555d1616665d13f9ace3ab1f8fe4c2bfc2201f1f5725f4f499868",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "KFV829Z",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/kfv829z/manual?p=140"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-kgg6426k-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -36694,6 +36946,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/electrolux-lfg716x-lfg716r-lfg716w-yfg716r-1.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-29",
+  "sha256": "d8b1bd2668aba7ac9bad136e34d1ba8295e7133b4269c928ec416c8f2774fa89",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFG716X / LFG716R / LFG716W / YFG716R",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/lfg716x/manual?p=117"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lfg716x-lfg716r-lfg716w-yfg716r-2.webp",
+  "druh": "neurcene",
+  "stav": "na-kontrolu",
+  "zdroj": null,
+  "pridane": "2026-12-29",
+  "sha256": "a65aeb59d63a0d37c9e65ea719179668835e2d04b2c33bc686cd4e6bb6eb63ba",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFG716X / LFG716R / LFG716W / YFG716R",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/electrolux/lfg716x/manual?p=117"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/electrolux-lfp226s-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -36765,6 +37051,30 @@
     "model": "LFP616X",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/odsavac-par-electrolux-600-flex-lfp616x-nerez.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/electrolux-lft529x-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/electrolux/lft529x/manual?p=125",
+  "pridane": "2026-12-29",
+  "sha256": "6b71f307363d35780490aca511eebf51b4c1bc03221b429ccb9df67e23cffb3d",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFT529X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/lft529x/manual?p=125"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "ELECTROLUX",
+    "model": "LFT526X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/electrolux/lft526x/manual?p=125"
    }
   ]
  },
@@ -37855,6 +38165,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/gorenje-bhi65138b-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/gorenje/bhi65138b/manual?p=120",
+  "pridane": "2026-12-29",
+  "sha256": "79206345a8129c08611402f03d331e3ef6d98eafae1d05b52e21aa42c738f413",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "GORENJE",
+    "model": "BHI65138B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/gorenje/bhi65138b/manual?p=120"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/gorenje-bm201sg3bg-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -38562,6 +38889,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/gorenje-whc623e16x-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/gorenje/whc623e16x/manual?p=4",
+  "pridane": "2026-12-29",
+  "sha256": "9615ad7b0293b419e2edfb3a2568fff949274dd3a0a1f20bc54f55657968bd17",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "GORENJE",
+    "model": "WHC623E16X",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/gorenje/whc623e16x/manual?p=4"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/guzzanti-gsl-60is1-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -38592,6 +38936,23 @@
     "model": "GZ 441 / GZ 442",
     "poradie": 1,
     "zdroj": "https://www.datart.cz/odsavac-par-guzzanti-gz-441-cerny.html"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/guzzanti-gz-600-gz-600b-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/guzzanti/gz-600b/manual?p=3",
+  "pridane": "2026-12-29",
+  "sha256": "98fcb0e65c5ea86996806d7384a81bc433cce9fe2f6690accdfcc0d036731cd0",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "GUZZANTI",
+    "model": "GZ-600 / GZ 600B",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/guzzanti/gz-600b/manual?p=3"
    }
   ]
  },
@@ -45895,6 +46256,30 @@
   ]
  },
  {
+  "subor": "drawings/najdene/teka-dbb-60-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/teka/dbb-60/manual?p=117",
+  "pridane": "2026-12-29",
+  "sha256": "33e54e4caccc54ace9045ee9e5d905b2a2f3685d65fefc51eddbbab1fc3d6507",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "TEKA",
+    "model": "DBB 60",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/teka/dbb-60/manual?p=117"
+   },
+   {
+    "kategoria": "digestore",
+    "znacka": "TEKA",
+    "model": "DBB 90",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/teka/dbb-90/manual?p=117"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/teka-dbb-70-ss-40460420-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -46031,6 +46416,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/teka-tl-6310-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/teka/tl-6310/manual?p=45",
+  "pridane": "2026-12-29",
+  "sha256": "fb7b2a16d9988fa0c2cceba11abdecfcb85f9c773cd47f07631a1b70ab1149e3",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "TEKA",
+    "model": "TL 6310",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/teka/tl-6310/manual?p=45"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/whirlpool-akr-62f-lt-k-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -46146,6 +46548,40 @@
     "model": "WHVP 62F LT W",
     "poradie": 1,
     "zdroj": "https://www.whirlpool.cz/w/zavesny-odsavac-par-whirlpool-whvp-62f-lt-w/859991639540"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/zanussi-zht-631-b-zht-631-x-zht-631-w-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111",
+  "pridane": "2026-12-29",
+  "sha256": "dd820c2c488fc4436042529d777b7e7cbfd4f3b49238076677ac0753ff109fe7",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ZANUSSI",
+    "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/zanussi-zht-631-b-zht-631-x-zht-631-w-2.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111",
+  "pridane": "2026-12-29",
+  "sha256": "5a5f0e9ce213dd829f2f9bef4f192554e0dc0ba088b278c9fea25869232ed068",
+  "modely": [
+   {
+    "kategoria": "digestore",
+    "znacka": "ZANUSSI",
+    "model": "ZHT 631 B / ZHT 631 X / ZHT 631 W",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/zanussi/zht631x/manual?p=111"
    }
   ]
  },

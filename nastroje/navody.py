@@ -43,12 +43,19 @@ def text_strany(fragment):
     return html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", fragment))).strip()
 
 
+# Obsah, adresy, telefóny a obálky majú tiež veľa čísel (strany, PSČ), ale nie sú výkres.
+NIE_VYKRES = re.compile(r"www\.|@|\btel\b|\bfax\b|contents|obsah|inhalt|sommaire|indice|spis treści|\bpage\b|\bstrana\b|"
+                        r"instruction manual|user manual|návod k|installation tips|ENGLISH|DEUTSCH|ČESKY|POLSKI", re.I)
+
+
 def skore(text):
     """Strana s rozmerovým výkresom: aspoň 4 rôzne kóty s 3–4 číslicami (čísla krokov a skrutky majú 1–2)
     a málo súvislého textu. 0 = nie je."""
     koty = set(re.findall(r"(?<![\d.,])\d{3,4}(?![\d.,]\d)", text))
     slova = len(re.findall(r"[^\W\d_]{4,}", text))
-    if len(koty) < 4 or slova > 40:
+    if len(koty) < 4 or slova > 40 or NIE_VYKRES.search(text):
+        return 0
+    if len(koty) < 6 and not re.search(r"\bmm\b|\bmin\b|\bmax\b", text.lower()):
         return 0
     return 3 * len(koty) + 5 * text.lower().count("mm") + 10 * bool(re.search(r"\bmin\b", text.lower())) - slova
 
@@ -59,7 +66,7 @@ def koty_ocr(obsah):
     with tempfile.NamedTemporaryFile(suffix=".png") as f:
         Image.open(io.BytesIO(obsah)).convert("L").resize((1200, 1702)).save(f.name)
         t = subprocess.run(["tesseract", f.name, "-", "--psm", "11"], capture_output=True, text=True, timeout=60).stdout
-    if len(re.findall(r"[^\W\d_]{4,}", t)) > 25:
+    if len(re.findall(r"[^\W\d_]{4,}", t)) > 25 or NIE_VYKRES.search(t):
         return 0
     return len(set(re.findall(r"(?<![\d.,])\d{3,4}(?![\d.,]\d)", t)))
 
