@@ -1,0 +1,17 @@
+{
+ "kedy": "2027-01-01T20:33",
+ "vyrobca": "Bosch",
+ "kategoria": "vsetky",
+ "uloha": "vsetko",
+ "nove_modely": 0,
+ "modely_s_novym_vykresom": 0,
+ "ulozene_vykresy": 0,
+ "doplnene_parametre": 0,
+ "na_schvalenie": 0,
+ "nenajdene": 3,
+ "skontrolovane": 470,
+ "chyby": [
+  "Bosch DWB65CC60: HTTP Error 502: Bad Gateway"
+ ],
+ "bez_vykresu_spolu": 1173
+}

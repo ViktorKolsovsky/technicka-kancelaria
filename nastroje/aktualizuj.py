@@ -144,7 +144,11 @@ def uloz_vykresy(dokumenty, kategoria, znacka, model, url, vykresy, stav="overen
         h = hashlib.sha256(b).hexdigest()
         z = podla_obsahu.get(h)
         if not z:
-            cesta = f"drawings/najdene/{slug(znacka + ' ' + model)}-{n}.webp"
+            # Obsadené meno (aj starý vyradený obrázok) sa nikdy neprepíše, vezme sa ďalšie voľné.
+            obsadene = {d["subor"] for d in dokumenty}
+            k = n
+            while (cesta := f"drawings/najdene/{slug(znacka + ' ' + model)}-{k}.webp") in obsadene or (KOREN / cesta).exists():
+                k += 1
             (KOREN / cesta).parent.mkdir(exist_ok=True)
             (KOREN / cesta).write_bytes(b)
             z = {"subor": cesta, "druh": "vykres", "stav": stav, "zdroj": url, "pridane": DNES, "sha256": h, "modely": []}

@@ -13969,5 +13969,23 @@
   "source": "https://www.haier-europe.com/cs_CZ/products/33703464-hwo45nm6sxb2",
   "verify": false,
   "note": null
+ },
+ {
+  "brand": "Candy",
+  "model": "CA6 NP5B3LHTB",
+  "has": true,
+  "a": 595,
+  "b": 595,
+  "c": 568,
+  "tags": [
+   "Standard 590"
+  ],
+  "f": {
+   "t": "s"
+  },
+  "rows": [],
+  "source": "https://www.candy-home.com/cs_CZ/products/33703917-ca6-np5b3lhtb",
+  "verify": false,
+  "note": null
  }
 ]

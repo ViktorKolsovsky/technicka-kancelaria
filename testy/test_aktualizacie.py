@@ -128,3 +128,12 @@ assert navody.skore("Per collegare il dispositivo smart, è necessaria una rete 
 assert navody.skore("CONTENTS ENGLISH 03-19 DEUTSCH 20-37 ESPAÑOL 38-55 FRANÇAIS 56-72 POLSKI 73-92 104 126 143") == 0, "manua.ls: obsah nie je výkres"
 assert navody.skore("Amica S.A. ul. Mickiewicza 52 64-510 Wronki tel. 67 25 46 100 fax 67 25 40 320 www.amica.pl 59387 0259") == 0, "manua.ls: adresa nie je výkres"
 assert navody.skore("Menu Gewicht Scherm A-1 Pizza 200 g 400 250 350 450 600 Popcorn 100") == 0, "manua.ls: tabuľka programov nie je výkres"
+# obsadené meno súboru (aj vyradený obrázok) sa nikdy neprepíše
+import tempfile as _tf
+_povodny_koren = a.KOREN
+with _tf.TemporaryDirectory() as _t:
+    a.KOREN = Path(_t); (a.KOREN / "drawings").mkdir()
+    _doc = [{"subor": "drawings/najdene/x-y-1.webp", "druh": "chybny", "sha256": "stary", "modely": []}]
+    a.uloz_vykresy(_doc, "trouby", "X", "Y", "u", [b"novy"])
+    assert _doc[0]["druh"] == "chybny" and _doc[1]["subor"] == "drawings/najdene/x-y-2.webp", "výkres: nové meno, starý záznam ostáva"
+a.KOREN = _povodny_koren

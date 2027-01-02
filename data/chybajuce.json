@@ -599,6 +599,14 @@
     ],
     "dotaz": "5720",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "5720",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -610,6 +618,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "5721",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -631,6 +647,14 @@
     ],
     "dotaz": "OK613X",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "OK613X",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -642,6 +666,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/ot-631-x/"
+    ],
+    "dotaz": "OT631X",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/ot-631-x/"
     ],
@@ -783,6 +815,14 @@
     ],
     "dotaz": "HHT6300/2X",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HHT6300/2X",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -849,6 +889,14 @@
     ],
     "dotaz": "INKASMARTHCXA52",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.faberspa.com/en/products/hood-inka-smart-hc-x-a52"
+    ],
+    "dotaz": "INKASMARTHCXA52",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -873,6 +921,14 @@
     ],
     "dotaz": "INKAPLUSHIP",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "INKAPLUSHIP",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -892,6 +948,14 @@
    },
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "INKALUX",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.faberspa.com/en/products.json"
     ],
@@ -922,6 +986,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKR650/1IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -964,6 +1036,14 @@
     ],
     "dotaz": "CBT625/2X",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CBT625/2X",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -987,6 +1067,14 @@
     ],
     "dotaz": "RHT6300/2LIN",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "RHT6300/2LIN",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -998,6 +1086,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HGM900X",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
@@ -1056,6 +1152,14 @@
     ],
     "dotaz": "BOXINADVPLUSBLMAT/A/60",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINADVPLUSBLMAT/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1067,6 +1171,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "HIDDENADVANCEPLUSPRF0180299A",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -1088,6 +1200,14 @@
     ],
     "dotaz": "HAIKUDRYBLRO/A/60",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "HAIKUDRYBLRO/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1099,6 +1219,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "ELEMENTISLANDBLMAT/A/120PRF0194715",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -1120,6 +1248,14 @@
     ],
     "dotaz": "REEFISLANDPRF0150290",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "REEFISLANDPRF0150290",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1131,6 +1267,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DBB90HP(40460472)",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -1168,6 +1312,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/D95DAP8N0B.pdf"
+    ],
+    "dotaz": "D95DAP8N0B",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://media3.neff-international.com/Documents/specsheet/en-GB/D95DAP8N0B.pdf"
     ],
@@ -1318,6 +1470,14 @@
     ],
     "dotaz": "ADELE",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "ADELE",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1329,6 +1489,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "APLOMB",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -1350,6 +1518,14 @@
     ],
     "dotaz": "BOXINIX/A/60",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINIX/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1360,7 +1536,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "IKONALIGHT",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "digestore",
@@ -1370,6 +1555,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "MAJESTICNODRIPBL/A/60",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -1386,6 +1579,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "SHEEN-S",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -1462,6 +1663,14 @@
     ],
     "dotaz": "CBT60RBG",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CBT60RBG",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -1506,6 +1715,22 @@
      "https://media3.bsh-group.com/Documents/specsheet/de-DE/LF457CA60.pdf",
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/LF457CA60.pdf",
      "https://media3.bosch-home.com/Documents/specsheet/de-DE/LF457CA60.pdf"
+    ],
+    "dotaz": "LF457CA60",
+    "dovod": "výrobca list na oficiálnej adrese nemá"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/LF457CA60.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/de-DE/LF457CA60.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/en-GB/LF457CA60.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/LF457CA60.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/de-DE/LF457CA60.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/en-GB/LF457CA60.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/cs-CZ/LF457CA60.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/de-DE/LF457CA60.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/LF457CA60.pdf"
     ],
     "dotaz": "LF457CA60",
     "dovod": "výrobca list na oficiálnej adrese nemá"
@@ -1564,6 +1789,14 @@
     ],
     "dotaz": "CBT6130/3X",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901045-cbt6130-3x"
+    ],
+    "dotaz": "CBT6130/3X",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -1580,6 +1813,14 @@
     ],
     "dotaz": "CCE116/1X",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901015-cce116-1x"
+    ],
+    "dotaz": "CCE116/1X",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -1591,6 +1832,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CCE160X",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -1672,6 +1921,14 @@
     ],
     "dotaz": "DOS60.2VNBS",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DOS60.2VNBS",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -1683,6 +1940,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "GFL57651EOSBK",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -1783,6 +2048,14 @@
     ],
     "dotaz": "AKR520WH",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKR520WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -1848,6 +2121,14 @@
     ],
     "dotaz": "BOXINLX/IX/A/90",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINLX/IX/A/90",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1864,6 +2145,14 @@
     ],
     "dotaz": "BOXINLX",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "BOXINLX",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -1875,6 +2164,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901641-cpy5mbg"
+    ],
+    "dotaz": "CPY5MBG",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/36901641-cpy5mbg"
     ],
@@ -2062,6 +2359,14 @@
     ],
     "dotaz": "CBG640/2X",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36900928-cbg640-2x"
+    ],
+    "dotaz": "CBG640/2X",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -2078,6 +2383,14 @@
     ],
     "dotaz": "CCE160XGG",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901719-cce160xgg"
+    ],
+    "dotaz": "CCE160XGG",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -2089,6 +2402,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/36901737-cbt625-2b-1"
+    ],
+    "dotaz": "CBT625/2B/1",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/36901737-cbt625-2b-1"
     ],
@@ -2152,6 +2473,14 @@
     ],
     "dotaz": "NIKOLATESLAALPHAB",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAALPHAB",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2163,6 +2492,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAFITBL/A/72",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -2184,6 +2521,14 @@
     ],
     "dotaz": "NIKOLATESLALIBRAWH/F/83",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLALIBRAWH/F/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2195,6 +2540,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAONEEVO",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -2216,6 +2569,14 @@
     ],
     "dotaz": "NIKOLATESLASWITCHGLOWBL/F/83",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLASWITCHGLOWBL/F/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2227,6 +2588,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLASWITCHWH/A/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -2248,6 +2617,14 @@
     ],
     "dotaz": "NIKOLATESLAUNPLUGGEDBL/A/90",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAUNPLUGGEDBL/A/90",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2259,6 +2636,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAUNPLUGGEDBLIX/F/90",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -2394,6 +2779,14 @@
     ],
     "dotaz": "NIKOLATESLABL/A/83",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLABL/A/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2405,6 +2798,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLABL/A/83STREAM",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -2426,6 +2827,14 @@
     ],
     "dotaz": "NIKOLATESLAHPBL/A/83",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAHPBL/A/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2437,6 +2846,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAHPBL/F/83",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
     ],
@@ -2458,6 +2875,14 @@
     ],
     "dotaz": "NIKOLATESLAONEHT",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAONEHT",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2474,6 +2899,14 @@
     ],
     "dotaz": "NIKOLATESLAONERAW",
     "dovod": "model nie je medzi variantmi na elica.com"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAONERAW",
+    "dovod": "model nie je medzi variantmi na elica.com"
    }
   ]
  },
@@ -2484,7 +2917,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.elica.com/storage/sitemap/sitemap_www.elica.com_GB.xml"
+    ],
+    "dotaz": "NIKOLATESLAPRIME",
+    "dovod": "model nie je medzi variantmi na elica.com"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky-odsavac",
@@ -2502,6 +2944,14 @@
    },
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "FCH84KL",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.faberspa.com/en/products.json"
     ],
@@ -2531,6 +2981,14 @@
     ],
     "dotaz": "GALILEO",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.faberspa.com/en/products.json"
+    ],
+    "dotaz": "GALILEO",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -2550,6 +3008,14 @@
    },
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-f830"
+    ],
+    "dotaz": "GALILEOSTRIPESF83",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.faberspa.com/en/products/hob-extractor-galileo-stripes-f830"
     ],
@@ -2839,6 +3305,14 @@
     ],
     "dotaz": "BCBF192F",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBF192F",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -2850,6 +3324,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBS172FTNPU",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -2871,6 +3353,14 @@
     ],
     "dotaz": "BCBS174TT/N",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBS174TT/N",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -2887,6 +3377,14 @@
     ],
     "dotaz": "CRU160NE",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CRU160NE",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -2898,6 +3396,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CRU164NE",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -3033,6 +3539,14 @@
     ],
     "dotaz": "HATL174",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HATL174",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -3052,6 +3566,14 @@
    },
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322aev/"
+    ],
+    "dotaz": "GBBS322AEV",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322aev/"
     ],
@@ -3081,6 +3603,14 @@
     ],
     "dotaz": "GBBS322ASW",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.lg.com/cz/chladnicky/kombinovane-chladnicky/gbbs322asw/"
+    ],
+    "dotaz": "GBBS322ASW",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -3100,6 +3630,14 @@
    },
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-chladnicky/gtfn256set/"
+    ],
+    "dotaz": "GTFN256SET",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.lg.com/cz/vestavne-spotrebice/vestavne-chladnicky/gtfn256set/"
     ],
@@ -3149,6 +3687,14 @@
     ],
     "dotaz": "ART65031",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART65031",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -3165,6 +3711,14 @@
     ],
     "dotaz": "ART66102",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART66102",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -3176,6 +3730,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART66112",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -3292,6 +3854,14 @@
     ],
     "dotaz": "BCBF174FT/N",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBF174FT/N",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -3303,6 +3873,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "BCBS184NPU",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -3424,6 +4002,14 @@
     ],
     "dotaz": "VC122",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vestavna-chladnicka-vc-122/"
+    ],
+    "dotaz": "VC122",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -3435,6 +4021,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-chladnicka-vc-181/"
+    ],
+    "dotaz": "VC181",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/vestavna-chladnicka-vc-181/"
     ],
@@ -3456,6 +4050,14 @@
     ],
     "dotaz": "VC182",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vc-182/"
+    ],
+    "dotaz": "VC182",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -3467,6 +4069,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VC1820",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -3488,6 +4098,14 @@
     ],
     "dotaz": "VC1822",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VC1822",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -3499,6 +4117,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VCN1832",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -3534,6 +4160,14 @@
     ],
     "dotaz": "TKJ3130",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "TKJ3130",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -3545,6 +4179,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "ART9811SF2",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -4168,6 +4810,14 @@
     ],
     "dotaz": "VCMDC3244",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VCMDC3244",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -4273,6 +4923,14 @@
     ],
     "dotaz": "KGE36ALCA",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36ALCA.pdf"
+    ],
+    "dotaz": "KGE36ALCA",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4292,6 +4950,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36AWCA.pdf"
+    ],
+    "dotaz": "KGE36AWCA",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE36AWCA.pdf"
     ],
@@ -4321,6 +4987,14 @@
     ],
     "dotaz": "KGE39ALCA",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39ALCA.pdf"
+    ],
+    "dotaz": "KGE39ALCA",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4345,6 +5019,14 @@
     ],
     "dotaz": "KGE39AWCA",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE39AWCA.pdf"
+    ],
+    "dotaz": "KGE39AWCA",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4355,7 +5037,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AICA.pdf"
+    ],
+    "dotaz": "KGE49AICA",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4364,7 +5055,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/KGE49AWCA.pdf"
+    ],
+    "dotaz": "KGE49AWCA",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
@@ -4374,6 +5074,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901391-cbl5519evw"
+    ],
+    "dotaz": "CBL5519EVW",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/34901391-cbl5519evw"
     ],
@@ -4403,6 +5111,14 @@
     ],
     "dotaz": "CFBD2450/2EH",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901570-cfbd-2450-2eh"
+    ],
+    "dotaz": "CFBD2450/2EH",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4414,6 +5130,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901602-cmls68ew"
+    ],
+    "dotaz": "CMLS68EW",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/34901602-cmls68ew"
     ],
@@ -4435,6 +5159,14 @@
     ],
     "dotaz": "CM4SE68W",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901601-cm4se68w"
+    ],
+    "dotaz": "CM4SE68W",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4451,6 +5183,14 @@
     ],
     "dotaz": "CMS518EW",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901586-cms518ew"
+    ],
+    "dotaz": "CMS518EW",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4459,6 +5199,7 @@
   "znacka": "Candy",
   "model": "CNBQT3519EW",
   "ine": [
+   "chybny",
    "text"
   ],
   "hladane": []
@@ -4470,13 +5211,23 @@
   "ine": [
    "text"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901736-cnbqt3719ew"
+    ],
+    "dotaz": "CNBQT3719EW",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "lednice",
   "znacka": "Candy",
   "model": "ECNBQT3519EW",
   "ine": [
+   "chybny",
    "text"
   ],
   "hladane": []
@@ -4493,6 +5244,14 @@
      "https://www.haier-europe.com/cs_CZ/products/34901565-hatl-174-de"
     ],
     "dotaz": "HATL 174 DE",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901565-hatl-174-de"
+    ],
+    "dotaz": "HATL174DE",
     "dovod": "list nemá rozmerový výkres"
    }
   ]
@@ -4930,7 +5689,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PBH6B5K60.pdf"
+    ],
+    "dotaz": "PBH6B5K60",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -4953,6 +5721,14 @@
     ],
     "dotaz": "POH6B6B10",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/POH6B6B10.pdf"
+    ],
+    "dotaz": "POH6B6B10",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -4964,6 +5740,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803263-ceh6dxectt-1"
+    ],
+    "dotaz": "CEH6DXECTT/1",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/33803263-ceh6dxectt-1"
     ],
@@ -4985,6 +5769,14 @@
     ],
     "dotaz": "CH64CCB",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CH64CCB",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -4996,6 +5788,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHW6BR4WGTWA",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -5017,6 +5817,14 @@
     ],
     "dotaz": "CIB633CTP",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIB633CTP",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -5028,6 +5836,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CID30/1",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -5049,6 +5865,14 @@
     ],
     "dotaz": "CID30/G3",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CID30/G3",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -5060,6 +5884,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIS642SCTT/1",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -5081,6 +5913,14 @@
     ],
     "dotaz": "CIS642SCTT/4U",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIS642SCTT/4U",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -5092,6 +5932,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803206-csg6b-4u2"
+    ],
+    "dotaz": "CSG6B/4U2",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/33803206-csg6b-4u2"
     ],
@@ -5113,6 +5961,14 @@
     ],
     "dotaz": "CTP32SC/E1",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CTP32SC/E1",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -5124,6 +5980,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CTPJ644MCWIFI",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -5468,6 +6332,14 @@
     ],
     "dotaz": "HAH64EXCP",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33803015-hah64excp"
+    ],
+    "dotaz": "HAH64EXCP",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -5478,7 +6350,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HAHG7W5HEB",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -5488,6 +6369,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HGV64SMTCGB",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
@@ -5504,6 +6393,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products/33801928-hh64dct"
+    ],
+    "dotaz": "HH64DCT",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products/33801928-hh64dct"
     ],
@@ -5620,6 +6517,14 @@
     ],
     "dotaz": "KVN6403AF",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.lg.com/cz/sitemap.xml"
+    ],
+    "dotaz": "KVN6403AF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -5631,6 +6536,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDI61FF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -5652,6 +6565,14 @@
     ],
     "dotaz": "VDIS658FF",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vdis-658-ff/"
+    ],
+    "dotaz": "VDIS658FF",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -5663,6 +6584,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDP645GW7",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -5698,6 +6627,14 @@
     ],
     "dotaz": "E/60.24GAIAL",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "E/60.24GAIAL",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -5714,6 +6651,14 @@
     ],
     "dotaz": "JZC64322ABCKB",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "JZC64322ABCKB",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -5725,6 +6670,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/varna-deska-whirlpool-akt-8090-ne/869990964280"
+    ],
+    "dotaz": "AKT8090NE",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/w/varna-deska-whirlpool-akt-8090-ne/869990964280"
     ],
@@ -5848,6 +6801,14 @@
     ],
     "dotaz": "CHW6BF4WPX",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CHW6BF4WPX",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -5858,7 +6819,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803192-ci642mcbb"
+    ],
+    "dotaz": "CI642MCBB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "varne-desky",
@@ -5868,6 +6838,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "CIB633V4TP",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -5884,6 +6862,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803207-cm6pbrx-4u2"
+    ],
+    "dotaz": "CM6PBRX/4U2",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/33803207-cm6pbrx-4u2"
     ],
@@ -6010,6 +6996,14 @@
     ],
     "dotaz": "AIH6IESCE",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "AIH6IESCE",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -6021,6 +7015,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HA2MTSJP58MB1",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.haier-europe.com/cs_CZ/products.json"
     ],
@@ -6042,6 +7044,14 @@
     ],
     "dotaz": "HDI30",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HDI30",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -6053,6 +7063,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HHG6DDVX",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
@@ -6141,6 +7159,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIT332FF",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -6884,6 +7910,14 @@
     ],
     "dotaz": "VDIMS78HC",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VDIMS78HC",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -6903,6 +7937,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61RBB5E.pdf"
+    ],
+    "dotaz": "PIE61RBB5E",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PIE61RBB5E.pdf"
     ],
@@ -6932,6 +7974,14 @@
     ],
     "dotaz": "PUE61RBB5E",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/PUE61RBB5E.pdf"
+    ],
+    "dotaz": "PUE61RBB5E",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -6943,6 +7993,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803209-ch64ccb-4u2"
+    ],
+    "dotaz": "CH64CCB/4U2",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/33803209-ch64ccb-4u2"
     ],
@@ -6964,6 +8022,14 @@
     ],
     "dotaz": "CIH8I4CE",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33803476-cih8i4ce"
+    ],
+    "dotaz": "CIH8I4CE",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -6975,6 +8041,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33803655-hab32sc"
+    ],
+    "dotaz": "HAB32SC",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.haier-europe.com/cs_CZ/products/33803655-hab32sc"
     ],
@@ -7152,6 +8226,14 @@
     ],
     "dotaz": "FCP815XE0/E",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCP815XE0/E",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -7163,6 +8245,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCT605XL",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -7377,6 +8467,22 @@
     ],
     "dotaz": "HBC24D553",
     "dovod": "výrobca list na oficiálnej adrese nemá"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/de-DE/HBC24D553.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/en-GB/HBC24D553.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/de-DE/HBC24D553.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/en-GB/HBC24D553.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/cs-CZ/HBC24D553.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/de-DE/HBC24D553.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/HBC24D553.pdf"
+    ],
+    "dotaz": "HBC24D553",
+    "dovod": "výrobca list na oficiálnej adrese nemá"
    }
   ]
  },
@@ -7393,6 +8499,14 @@
     ],
     "dotaz": "FCT825BL",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCT825BL",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -7404,6 +8518,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "FCTS825XL",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products.json"
     ],
@@ -7682,6 +8804,14 @@
     ],
     "dotaz": "HWO45NM6SXB1",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO45NM6SXB1",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -7693,6 +8823,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM2F3BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.haier-europe.com/cs_CZ/products.json"
     ],
@@ -7714,6 +8852,14 @@
     ],
     "dotaz": "HWO60SM5B9BH",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM5B9BH",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -7725,6 +8871,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO60SM6S5BH",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.haier-europe.com/cs_CZ/products.json"
     ],
@@ -7746,6 +8900,14 @@
     ],
     "dotaz": "HBC450SV",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HBC450SV",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -7757,6 +8919,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HOA1X",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
@@ -7778,6 +8948,14 @@
     ],
     "dotaz": "HOC3T3188B",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HOC3T3188B",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -7789,6 +8967,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HOC5S7478WFS",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
@@ -7809,15 +8995,6 @@
   "znacka": "Klarstein",
   "model": "Illuminosa Smart",
   "ine": [],
-  "hladane": []
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Klarstein",
-  "model": "SmartSlim",
-  "ine": [
-   "chybny"
-  ],
   "hladane": []
  },
  {
@@ -7910,6 +9087,14 @@
     ],
     "dotaz": "VT312AX",
     "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vt-312-ax/"
+    ],
+    "dotaz": "VT312AX",
+    "dovod": "stránka neobsahuje presné označenie modelu"
    }
   ]
  },
@@ -7921,6 +9106,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vt-522-cx/"
+    ],
+    "dotaz": "VT522CX",
+    "dovod": "stránka neobsahuje presné označenie modelu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/vt-522-cx/"
     ],
@@ -7942,6 +9135,14 @@
     ],
     "dotaz": "VT538BX",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vestavna-trouba-vt-538-bx/"
+    ],
+    "dotaz": "VT538BX",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -7953,6 +9154,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VT548AX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -7974,6 +9183,14 @@
     ],
     "dotaz": "VT548BX",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vestavna-trouba-vt-548-bx/"
+    ],
+    "dotaz": "VT548BX",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -7985,6 +9202,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTCS556BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -8006,6 +9231,14 @@
     ],
     "dotaz": "VTPS555BXB",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTPS555BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -8017,6 +9250,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS545DX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -8038,6 +9279,14 @@
     ],
     "dotaz": "VTS785BXB",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS785BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -8049,6 +9298,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS786BXB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -8119,6 +9376,14 @@
     ],
     "dotaz": "HBB725",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HBB725",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -8129,7 +9394,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HBE615ME",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   }
+  ]
  },
  {
   "kategoria": "trouby",
@@ -8139,6 +9413,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/hlb-840_41560070/"
+    ],
+    "dotaz": "HLB840",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product/hlb-840_41560070/"
     ],
@@ -8160,6 +9442,14 @@
     ],
     "dotaz": "HLB85-G1PBM",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HLB85-G1PBM",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -8171,6 +9461,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HLB880",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -8192,6 +9490,14 @@
     ],
     "dotaz": "HRB6300VNBS",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "HRB6300VNBS",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -8203,6 +9509,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96220WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -8224,6 +9538,14 @@
     ],
     "dotaz": "AKZ96230WH",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96230WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -8235,6 +9557,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96270IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -8256,6 +9586,14 @@
     ],
     "dotaz": "AKZ96290NB",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ96290NB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -8267,6 +9605,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZ99480NB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -8288,6 +9634,14 @@
     ],
     "dotaz": "AKZM8480IX",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AKZM8480IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -8304,6 +9658,14 @@
     ],
     "dotaz": "OAKZ97961SPNB",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "OAKZ97961SPNB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -8315,6 +9677,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "W11IOM14MS2H",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -8896,6 +10266,14 @@
     ],
     "dotaz": "VTS545BX",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VTS545BX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -9109,17 +10487,16 @@
     ],
     "dotaz": "HQG572EM3",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/HQG572EM3.pdf"
+    ],
+    "dotaz": "HQG572EM3",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
- },
- {
-  "kategoria": "trouby",
-  "znacka": "Candy",
-  "model": "CA6 NPL4K23EHBB",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
  },
  {
   "kategoria": "trouby",
@@ -9137,6 +10514,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900722-p-ci25xci642c-e"
+    ],
+    "dotaz": "PCI25XCI642C/E",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/33900722-p-ci25xci642c-e"
     ],
@@ -9166,6 +10551,14 @@
     ],
     "dotaz": "FCP605XL/ECH64C",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900720-f-cp605xl-ech64c"
+    ],
+    "dotaz": "FCP605XL/ECH64C",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -9190,6 +10583,14 @@
     ],
     "dotaz": "FCP602X/ECH64CC",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/33900713-f-cp602x-ech64cc"
+    ],
+    "dotaz": "FCP602X/ECH64CC",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -9200,7 +10601,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/33704557-h6-id2l4f43eabb"
+    ],
+    "dotaz": "H6ID2L4F43EABB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -9318,15 +10728,6 @@
  {
   "kategoria": "mikrovlnky",
   "znacka": "Beko",
-  "model": "BMGB25332BG",
-  "ine": [
-   "chybny"
-  ],
-  "hladane": []
- },
- {
-  "kategoria": "mikrovlnky",
-  "znacka": "Beko",
   "model": "BMGB25333DX",
   "ine": [],
   "hladane": []
@@ -9352,7 +10753,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MICG25GDFW",
+    "dovod": "model nie je v katalógu výrobcu"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -9458,6 +10868,14 @@
     ],
     "dotaz": "MIC256EX",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIC256EX",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -9474,6 +10892,14 @@
     ],
     "dotaz": "MIC20GDFBA",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "MIC20GDFBA",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -9484,7 +10910,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900736-micg25gdfb"
+    ],
+    "dotaz": "MICG25GDFB",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "mikrovlnky",
@@ -9689,6 +11124,14 @@
     ],
     "dotaz": "HWO38MG2BHXBD",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO38MG2BHXBD",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -9700,6 +11143,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO38MG6HXBD",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.haier-europe.com/cs_CZ/products.json"
     ],
@@ -9721,6 +11172,14 @@
     ],
     "dotaz": "HWO45NB6B0B1",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HWO45NB6B0B1",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -9737,6 +11196,14 @@
     ],
     "dotaz": "HMC440TVX",
     "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HMC440TVX",
+    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -9748,6 +11215,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.hoover-home.com/cs_CZ/products.json"
+    ],
+    "dotaz": "HMGV28GDFB",
+    "dovod": "model nie je v katalógu výrobcu"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.hoover-home.com/cs_CZ/products.json"
     ],
@@ -9812,6 +11287,14 @@
     ],
     "dotaz": "MG7Z2593B",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593b/"
+    ],
+    "dotaz": "MG7Z2593B",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -9831,6 +11314,14 @@
    },
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593d/"
+    ],
+    "dotaz": "MG7Z2593D",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.lg.com/cz/vestavne-spotrebice/vestavne-mikrovlnne-trouby/mg7z2593d/"
     ],
@@ -9860,6 +11351,14 @@
     ],
     "dotaz": "MH6535NBS",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.lg.com/cz/mikrovlnne-trouby/mh6535nbs/"
+    ],
+    "dotaz": "MH6535NBS",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -9884,6 +11383,14 @@
     ],
     "dotaz": "MS2595CIS",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.lg.com/cz/sitemap.xml"
+    ],
+    "dotaz": "MS2595CIS",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -9895,6 +11402,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vestavna-mikrovlnna-trouba-vmt-452-x/"
+    ],
+    "dotaz": "VMT452X",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/vestavna-mikrovlnna-trouba-vmt-452-x/"
     ],
@@ -9960,6 +11475,14 @@
     ],
     "dotaz": "MLS820BIS",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "MLS820BIS",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -9971,6 +11494,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AMW423/IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -9992,6 +11523,14 @@
     ],
     "dotaz": "AMW730IX",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AMW730IX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -10003,6 +11542,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "AMW730WH",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -10024,6 +11571,14 @@
     ],
     "dotaz": "W11IMW161",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "W11IMW161",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -10035,6 +11590,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WMW47HMB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -10161,6 +11724,14 @@
     ],
     "dotaz": "FFL023MS2",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/FFL023MS2.pdf"
+    ],
+    "dotaz": "FFL023MS2",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10180,6 +11751,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400014-cmw725gdb-011"
+    ],
+    "dotaz": "CMW725GDB011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/37400014-cmw725gdb-011"
     ],
@@ -10209,6 +11788,14 @@
     ],
     "dotaz": "CMW523SDB011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400015-cmw523sdb-011"
+    ],
+    "dotaz": "CMW523SDB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10228,6 +11815,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400016-cmw723gdb-011"
+    ],
+    "dotaz": "CMW723GDB011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/37400016-cmw723gdb-011"
     ],
@@ -10257,6 +11852,14 @@
     ],
     "dotaz": "CMW323GDS011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400024-cmw323gds-011"
+    ],
+    "dotaz": "CMW323GDS011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10276,6 +11879,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400010-cmw320smb-011"
+    ],
+    "dotaz": "CMW320SMB011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/37400010-cmw320smb-011"
     ],
@@ -10305,6 +11916,14 @@
     ],
     "dotaz": "CMW320SMW011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400013-cmw320smw-011"
+    ],
+    "dotaz": "CMW320SMW011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10324,6 +11943,14 @@
    },
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400012-cmw320sdb-011"
+    ],
+    "dotaz": "CMW320SDB011",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/37400012-cmw320sdb-011"
     ],
@@ -10353,6 +11980,14 @@
     ],
     "dotaz": "CMW520SMB011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400011-cmw520smb-011"
+    ],
+    "dotaz": "CMW520SMB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10377,6 +12012,14 @@
     ],
     "dotaz": "CMW520GDB011",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/37400007-cmw520gdb-011"
+    ],
+    "dotaz": "CMW520GDB011",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10388,6 +12031,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000257-cmxg20dr"
+    ],
+    "dotaz": "CMXG20DR",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38000257-cmxg20dr"
     ],
@@ -10409,6 +12060,14 @@
     ],
     "dotaz": "CMXG22DW",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000263-cmxg22dw"
+    ],
+    "dotaz": "CMXG22DW",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10420,6 +12079,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000260-cmxw22dw"
+    ],
+    "dotaz": "CMXW22DW",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38000260-cmxw22dw"
     ],
@@ -10441,6 +12108,14 @@
     ],
     "dotaz": "CMGA25TNDB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000974-cmga25tndb"
+    ],
+    "dotaz": "CMGA25TNDB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10452,6 +12127,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000977-cmwa23tndb"
+    ],
+    "dotaz": "CMWA23TNDB",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38000977-cmwa23tndb"
     ],
@@ -10473,6 +12156,14 @@
     ],
     "dotaz": "CMGA23TNDB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000975-cmga23tndb"
+    ],
+    "dotaz": "CMGA23TNDB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10484,6 +12175,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000980-cmw20tnmb"
+    ],
+    "dotaz": "CMW20TNMB",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38000980-cmw20tnmb"
     ],
@@ -10505,6 +12204,14 @@
     ],
     "dotaz": "CMW20SMB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000999-cmw20smb"
+    ],
+    "dotaz": "CMW20SMB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10516,6 +12223,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000992-cmwa20sdlw"
+    ],
+    "dotaz": "CMWA20SDLW",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38000992-cmwa20sdlw"
     ],
@@ -10537,6 +12252,14 @@
     ],
     "dotaz": "CMWA20SDLB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38000990-cmwa20sdlb"
+    ],
+    "dotaz": "CMWA20SDLB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10548,6 +12271,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38001001-cmw20smw"
+    ],
+    "dotaz": "CMW20SMW",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38001001-cmw20smw"
     ],
@@ -10569,6 +12300,14 @@
     ],
     "dotaz": "CA38FMW8NG",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900785-ca38fmw8ng"
+    ],
+    "dotaz": "CA38FMW8NG",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10580,6 +12319,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900788-ca38flmw7nb"
+    ],
+    "dotaz": "CA38FLMW7NB",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/38900788-ca38flmw7nb"
     ],
@@ -10601,6 +12348,14 @@
     ],
     "dotaz": "CA38F2K7NXBB",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/38900832-ca38f2k7nxbb"
+    ],
+    "dotaz": "CA38F2K7NXBB",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10612,6 +12367,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/38900686-hwo45nb4b0b1"
+    ],
+    "dotaz": "HWO45NB4B0B1",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.haier-europe.com/cs_CZ/products/38900686-hwo45nb4b0b1"
     ],
@@ -10717,6 +12480,14 @@
     ],
     "dotaz": "WIC3C23PFE",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WIC3C23PFE",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -10768,6 +12539,14 @@
     ],
     "dotaz": "IM632",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/mycky-im-632/"
+    ],
+    "dotaz": "IM632",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10779,6 +12558,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM6475",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -10800,6 +12587,14 @@
     ],
     "dotaz": "IM651",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/mycky-im-651/"
+    ],
+    "dotaz": "IM651",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10811,6 +12606,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM6687",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -10832,6 +12635,14 @@
     ],
     "dotaz": "IM690",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/mycky-im-690/"
+    ],
+    "dotaz": "IM690",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10843,6 +12654,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IMB6686",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -10864,6 +12683,14 @@
     ],
     "dotaz": "VM540X",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/mycky-vm-540-x/"
+    ],
+    "dotaz": "VM540X",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10880,6 +12707,14 @@
     ],
     "dotaz": "VM632X",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vm-632-x/"
+    ],
+    "dotaz": "VM632X",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -10891,6 +12726,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VM6465X",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -10919,6 +12762,14 @@
     ],
     "dotaz": "DFI74960",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DFI74960",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -10930,6 +12781,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW455S",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -10951,6 +12810,14 @@
     ],
     "dotaz": "DW605S",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW605S",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -10962,6 +12829,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW840FI",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -10983,6 +12858,14 @@
     ],
     "dotaz": "DW855FI",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "DW855FI",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -10994,6 +12877,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WIO3T133PE6.5",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],
@@ -11036,6 +12927,14 @@
     ],
     "dotaz": "IM641",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/im-641/"
+    ],
+    "dotaz": "IM641",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -11052,6 +12951,14 @@
     ],
     "dotaz": "VM532X",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/vm-532-x/"
+    ],
+    "dotaz": "VM532X",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -11063,6 +12970,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/vm-631-x/"
+    ],
+    "dotaz": "VM631X",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/vm-631-x/"
     ],
@@ -11945,7 +13860,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "IM6463",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   }
+  ]
  },
  {
   "kategoria": "mycky",
@@ -11955,6 +13879,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.mora.cz/sitemap.xml"
+    ],
+    "dotaz": "VM6475CX",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.mora.cz/sitemap.xml"
     ],
@@ -11970,7 +13902,16 @@
   "ine": [
    "text"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/32901915-ch-5b3f1b"
+    ],
+    "dotaz": "CH5B3F1B",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "pracky",
@@ -12084,6 +14025,22 @@
     ],
     "dotaz": "WIW28542EU",
     "dovod": "výrobca list na oficiálnej adrese nemá"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://media3.bosch-home.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
+     "https://media3.bosch-home.com/Documents/specsheet/en-GB/WIW28542EU.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
+     "https://media3.bsh-group.com/Documents/specsheet/en-GB/WIW28542EU.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/cs-CZ/WIW28542EU.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/de-DE/WIW28542EU.pdf",
+     "https://media3.neff-international.com/Documents/specsheet/en-GB/WIW28542EU.pdf"
+    ],
+    "dotaz": "WIW28542EU",
+    "dovod": "výrobca list na oficiálnej adrese nemá"
    }
   ]
  },
@@ -12095,6 +14052,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/w/whirlpool-vestavna-pracka-s-prednim-plnenim-vestavna-pracka-whirlpool-8-0-kg.-bi-wmwg-81485e-eu/869991664650"
+    ],
+    "dotaz": "BIWMWG81485EEU",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/w/whirlpool-vestavna-pracka-s-prednim-plnenim-vestavna-pracka-whirlpool-8-0-kg.-bi-wmwg-81485e-eu/869991664650"
     ],
@@ -12116,70 +14081,14 @@
     ],
     "dotaz": "BIWDWG751482EUN",
     "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "BC4S485M4D8-S",
-  "ine": [],
-  "hladane": [
+   },
    {
-    "kedy": "2026-12-18",
+    "kedy": "2027-01-01",
     "kde": [
-     "https://www.candy-home.com/cs_CZ/products/31801158-bc4s485m4d8-s"
+     "https://www.whirlpool.cz/w/integrovana-pracka-se-susickou-whirlpool-7-0-kg.-bi-wdwg-751482-eu-n/869991620880"
     ],
-    "dotaz": "BC4S485M4D8-S",
+    "dotaz": "BIWDWG751482EUN",
     "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "BC4S695M6D8-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products/31801164-bc4s695m6d8-s"
-    ],
-    "dotaz": "BC4S695M6D8-S",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "CBW 48TWME-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CBW48TWME-S",
-    "dovod": "model nie je v katalógu výrobcu"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Candy",
-  "model": "CBW 27D1E-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.candy-home.com/cs_CZ/products.json"
-    ],
-    "dotaz": "CBW27D1E-S",
-    "dovod": "model nie je v katalógu výrobcu"
    }
   ]
  },
@@ -12196,6 +14105,14 @@
     ],
     "dotaz": "BCTDH7A2TE-S",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/31900556-bctd-h7a2te-s"
+    ],
+    "dotaz": "BCTDH7A2TE-S",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12203,33 +14120,10 @@
   "kategoria": "pracky",
   "znacka": "Haier",
   "model": "BHA6SD696M6DB9-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/31801163-bha6sd696m6db9-s"
-    ],
-    "dotaz": "BHA6SD696M6DB9-S",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
- },
- {
-  "kategoria": "pracky",
-  "znacka": "Haier",
-  "model": "HWDQ90B416FWBB-S",
-  "ine": [],
-  "hladane": [
-   {
-    "kedy": "2026-12-18",
-    "kde": [
-     "https://www.haier-europe.com/cs_CZ/products/31801018-hwdq90b416fwbb-s"
-    ],
-    "dotaz": "HWDQ90B416FWBB-S",
-    "dovod": "list nemá rozmerový výkres"
-   }
-  ]
+  "ine": [
+   "chybny"
+  ],
+  "hladane": []
  },
  {
   "kategoria": "pracky",
@@ -12528,6 +14422,14 @@
     ],
     "dotaz": "CLC855GMBX",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMBX",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -12539,6 +14441,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMBK",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -12560,6 +14470,14 @@
     ],
     "dotaz": "CLC855GMSM",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMSM",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -12576,6 +14494,14 @@
     ],
     "dotaz": "CLC855GMST",
     "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC855GMST",
+    "dovod": "model nie je v zozname výrobkov Teka"
    }
   ]
  },
@@ -12587,6 +14513,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product-sitemap.xml"
+    ],
+    "dotaz": "CLC85-G1GM",
+    "dovod": "model nie je v zozname výrobkov Teka"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product-sitemap.xml"
     ],
@@ -12680,6 +14614,14 @@
     ],
     "dotaz": "CCVB15/1",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901202-ccvb-15-1"
+    ],
+    "dotaz": "CCVB15/1",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12696,6 +14638,14 @@
     ],
     "dotaz": "CCVB30/1",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901207-ccvb-30-1"
+    ],
+    "dotaz": "CCVB30/1",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12707,6 +14657,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.candy-home.com/cs_CZ/products/34901209-ccvb-60d-1"
+    ],
+    "dotaz": "CCVB60D/1",
+    "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.candy-home.com/cs_CZ/products/34901209-ccvb-60d-1"
     ],
@@ -12780,7 +14738,16 @@
   "ine": [
    "chybny"
   ],
-  "hladane": []
+  "hladane": [
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.haier-europe.com/cs_CZ/products/34901646-huc44gdeh1"
+    ],
+    "dotaz": "HUC44GDEH1",
+    "dovod": "list nemá rozmerový výkres"
+   }
+  ]
  },
  {
   "kategoria": "vinoteky",
@@ -12804,6 +14771,15 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.liebherr.com/sitemap-cs-cz.xml",
+     "https://www.liebherr.com/sitemap-de-de.xml"
+    ],
+    "dotaz": "UWTES1672",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.liebherr.com/sitemap-cs-cz.xml",
      "https://www.liebherr.com/sitemap-de-de.xml"
@@ -12863,6 +14839,14 @@
     ],
     "dotaz": "RVI10024GBK",
     "dovod": "stránka výrobku nemá presne toto označenie"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.teka.com/global/product/rvi-10024-gbk_113600009/"
+    ],
+    "dotaz": "RVI10024GBK",
+    "dovod": "stránka výrobku nemá presne toto označenie"
    }
   ]
  },
@@ -12874,6 +14858,14 @@
   "hladane": [
    {
     "kedy": "2026-12-18",
+    "kde": [
+     "https://www.teka.com/global/product/rvi-20046-gbk_113600011/"
+    ],
+    "dotaz": "RVI20046GBK",
+    "dovod": "stránka výrobku nemá presne toto označenie"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.teka.com/global/product/rvi-20046-gbk_113600011/"
     ],
@@ -12895,6 +14887,14 @@
     ],
     "dotaz": "WHW60D2B",
     "dovod": "list nemá rozmerový výkres"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/w/vestavna-vinoteka-whirlpool-whw60d2b/859991711960"
+    ],
+    "dotaz": "WHW60D2B",
+    "dovod": "list nemá rozmerový výkres"
    }
   ]
  },
@@ -12911,6 +14911,14 @@
     ],
     "dotaz": "WHWBU30S2HB",
     "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WHWBU30S2HB",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
    }
   ]
  },
@@ -12922,6 +14930,14 @@
   "hladane": [
    {
     "kedy": "2026-12-28",
+    "kde": [
+     "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
+    ],
+    "dotaz": "WHWBU60D2B",
+    "dovod": "výrobca nemá stránku výrobku pre tento model"
+   },
+   {
+    "kedy": "2027-01-01",
     "kde": [
      "https://www.whirlpool.cz/wp-sitemaps/sitemap.xml"
     ],

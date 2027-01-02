@@ -14379,6 +14379,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/beko-bmgb25332bg-3.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/beko/bmgb25332bg/manual?p=162",
+  "pridane": "2027-01-01",
+  "sha256": "18d9f1d9bc7f8fcf07a197f5c85c806e831e8c000e3f15f0ca21dfee327a52e0",
+  "modely": [
+   {
+    "kategoria": "mikrovlnky",
+    "znacka": "Beko",
+    "model": "BMGB25332BG",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/beko/bmgb25332bg/manual?p=162"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/beko-cfb6432w-1.webp",
   "druh": "chybny",
   "stav": "navod-web",
@@ -33789,6 +33806,34 @@
     "model": "BC4S69M6D8J-S",
     "poradie": 1,
     "zdroj": "https://www.manua.ls/candy/bc4s69m6d8j-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "BC4S485M4D8-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/bc4s485m4d8-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "BC4S695M6D8-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/bc4s695m6d8-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "CBW 48TWME-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cbw-48twme-s/manual?p=42"
+   },
+   {
+    "kategoria": "pracky",
+    "znacka": "Candy",
+    "model": "CBW 27D1E-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/cbw-27d1e-s/manual?p=42"
    }
   ]
  },
@@ -34228,6 +34273,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/candy-ca6-np5b3lhtb-1.webp",
+  "druh": "vykres",
+  "stav": "predajca",
+  "zdroj": "https://www.nay.sk/rura-candy-ca6-np5b3lhtb-cierna",
+  "pridane": "2027-01-01",
+  "sha256": "f1368332f57ffa06170acbdbe4b0c743274e350c937e731a6a52bc4633f2c571",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "CA6 NP5B3LHTB",
+    "poradie": 1,
+    "zdroj": "https://www.nay.sk/rura-candy-ca6-np5b3lhtb-cierna"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/candy-ca6-np5b3ytb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -34397,6 +34459,23 @@
     "model": "CA6 NPL4K23EHBB",
     "poradie": 2,
     "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=134"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-ca6-npl4k23ehbb-3.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=144",
+  "pridane": "2027-01-01",
+  "sha256": "b51bf7300fb106a51439f6fc1158c29b8bf86f3730ce5f1f3c771c27cb39b960",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Candy",
+    "model": "CA6 NPL4K23EHBB",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/candy/ca6-npl4k23ehbb/manual?p=144"
    }
   ]
  },
@@ -35136,6 +35215,30 @@
   "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167",
   "pridane": "2026-12-29",
   "sha256": "559778746c632cddb64bbc4ca873539a21f83d47ef69e768e92f6bd268f57937",
+  "modely": [
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "CNBQT3519EW",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167"
+   },
+   {
+    "kategoria": "lednice",
+    "znacka": "Candy",
+    "model": "ECNBQT3519EW",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/candy/ecnbqt3519ew/manual?p=167"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/candy-cnbqt3519ew-3.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/candy/cnbqt3519ew/manual?p=167",
+  "pridane": "2027-01-01",
+  "sha256": "aaa05e12eb2043303fae538386cf22f906fec704b3985da5a45fceb0b8fc0b4f",
   "modely": [
    {
     "kategoria": "lednice",
@@ -40444,6 +40547,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-bha6sd696m6db9-s-1.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/bha6sd696m6db9-s/manual?p=2",
+  "pridane": "2027-01-01",
+  "sha256": "6bf964a9c9dbacc4f6f31de0f94c411194b61cd59fa670601b63d3bf62e1bbcd",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Haier",
+    "model": "BHA6SD696M6DB9-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/bha6sd696m6db9-s/manual?p=2"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-h38dmwid26nb-1.webp",
   "druh": "vykres",
   "stav": "overene",
@@ -41299,6 +41419,23 @@
   ]
  },
  {
+  "subor": "drawings/najdene/haier-hwdq90b416fwbb-s-1.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/haier/hwdq90b416fwbb-s/manual?p=42",
+  "pridane": "2027-01-01",
+  "sha256": "f707060243b8377df2dde4fa7e6b1e8846366865fef127ccf3ee0ab1be901e52",
+  "modely": [
+   {
+    "kategoria": "pracky",
+    "znacka": "Haier",
+    "model": "HWDQ90B416FWBB-S",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/haier/hwdq90b416fwbb-s/manual?p=42"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/haier-hwo45nb2h0x1-1.webp",
   "druh": "vykres",
   "stav": "predajca",
@@ -41902,6 +42039,40 @@
   ]
  },
  {
+  "subor": "drawings/najdene/klarstein-multichef-4-3.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=160",
+  "pridane": "2027-01-01",
+  "sha256": "84758fc190a2a3f177c7a6a287acbfcbe49e35165f9a2fb3238ac883dcf01cce",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "MultiChef 4",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=160"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-multichef-4-4.webp",
+  "druh": "chybny",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=160",
+  "pridane": "2027-01-01",
+  "sha256": "416a9c1572ca5a6808c905a276bf779af0626b6fdee4cd0a38847d687909a96c",
+  "modely": [
+   {
+    "kategoria": "varne-desky",
+    "znacka": "Klarstein",
+    "model": "MultiChef 4",
+    "poradie": 2,
+    "zdroj": "https://www.manua.ls/klarstein/multichef-4/manual?p=160"
+   }
+  ]
+ },
+ {
   "subor": "drawings/najdene/klarstein-smartslim-1.webp",
   "druh": "chybny",
   "stav": "navod-web",
@@ -41915,6 +42086,23 @@
     "model": "SmartSlim",
     "poradie": 1,
     "zdroj": "https://www.manua.ls/klarstein/smart-slim/manual?p=21"
+   }
+  ]
+ },
+ {
+  "subor": "drawings/najdene/klarstein-smartslim-2.webp",
+  "druh": "vykres",
+  "stav": "navod-web",
+  "zdroj": "https://www.manua.ls/klarstein/smart-slim/manual?p=114",
+  "pridane": "2027-01-01",
+  "sha256": "552b910034756ab4a0d484186ed14ad2980061531b956bbeb13664c66a2d7e34",
+  "modely": [
+   {
+    "kategoria": "trouby",
+    "znacka": "Klarstein",
+    "model": "SmartSlim",
+    "poradie": 1,
+    "zdroj": "https://www.manua.ls/klarstein/smart-slim/manual?p=114"
    }
   ]
  },
